@@ -36,7 +36,7 @@ export const portfolioData: PortfolioItem[] = [
   },
   {
     id: 'project-kka-radar-kediri',
-    title: 'Project KKA Radar Kediri',
+    title: 'Project KKA Radar Kediri 2026',
     category: 'web',
     categoryLabel: 'Website & Portal',
     badge: 'Portal Edukasi',
