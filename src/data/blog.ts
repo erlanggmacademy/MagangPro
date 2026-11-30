@@ -66,6 +66,803 @@ export const blogCategories = [
 ];
 
 export const blogPosts: BlogPost[] = [
+
+  // post-48: tugas-anak-magang-web-development (Pillar, 30 November 2026)
+  {
+    id: "post-48",
+    slug: "tugas-anak-magang-web-development",
+    title: "Tugas Anak Magang Web Development dari HTML Dasar sampai Proyek Website",
+    metaTitle: "Tugas Anak Magang Web Development dari HTML sampai Proyek",
+    excerpt: "Kenali tugas anak magang web development, mulai HTML, CSS, JavaScript, WordPress, hingga proyek website nyata di PixxelPro Digital Malang. Daftar sekarang.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T17:00:00+07:00",
+    readTime: "14 menit baca",
+    featured: true,
+    image: "/images/blog/tugas-anak-magang-web-development-html-css.webp",
+    imageAlt: "Siswa SMK magang web development menulis kode HTML dan CSS di laptop didampingi mentor di PixxelPro Digital Malang",
+    secondImage: {
+      src: "/images/blog/proyek-website-nyata-magang-web-development.webp",
+      alt: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata",
+      caption: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata.",
+    },
+    readAlso: {
+      title: "Kegiatan Anak RPL saat PKL di Digital Agency: Tugas, Proyek, dan Keterampilan",
+      slug: "kegiatan-anak-rpl-saat-pkl",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "tugas anak magang web development",
+      "magang web development",
+      "tugas magang programmer",
+      "magang WordPress",
+      "portofolio website magang",
+      "PixxelPro Digital Malang",
+    ],
+    intro: "Tugas anak magang web development umumnya dimulai dari HTML dan CSS dasar, naik ke JavaScript, Git, dan WordPress, lalu ditutup dengan proyek website nyata.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Tugas anak magang web development bergerak bertahap dari HTML dan CSS dasar, JavaScript, Git, WordPress, hingga proyek website nyata.",
+          "HTML/CSS dipakai 61,9 persen responden Stack Overflow Developer Survey 2025, sehingga menjadi fondasi sebelum tugas lanjutan.",
+          "Magang WordPress relevan karena WordPress dipakai 59,1 persen website dengan CMS yang diketahui menurut W3Techs per Juli 2026.",
+          "Hasil tugas sebaiknya didokumentasikan sebagai portofolio yang bisa ditunjukkan saat melamar kerja.",
+          "PixxelPro Digital di Malang membuka program magang untuk siswa SMK dan mahasiswa, termasuk jurusan RPL, dengan pelaksanaan sesuai kesepakatan.",
+        ],
+      },
+      {
+        heading: "Apa yang dikerjakan anak magang programmer di minggu pertama?",
+        body: [
+          "Anak magang programmer di minggu pertama umumnya mengerjakan HTML dan CSS dasar, seperti menyusun halaman statis, menata tampilan, dan memahami cara browser membaca kode.",
+          "Pada tahap awal, mentor biasanya ingin memastikan peserta paham fondasi sebelum menyentuh proyek yang sebenarnya.",
+          "Fondasi itu adalah HTML untuk struktur halaman dan CSS untuk tampilan. Menurut<a href=\"https://survey.stackoverflow.co/2025/technology\" target=\"_blank\" rel=\"noopener noreferrer\">Stack Overflow Developer Survey 2025</a>, HTML/CSS dipakai oleh 61,9 persen responden dan JavaScript oleh 66 persen. Angka ini menunjukkan bahwa ketiga bahasa tersebut memang menjadi bahasa dasar yang paling sering ditemui di dunia web.",
+          "Minggu pertama magang web development juga biasanya diisi pengenalan lingkungan kerja. Peserta memasang editor kode, belajar membuka folder proyek, memahami cara memeriksa halaman lewat developer tools di browser, dan mengenal aturan penamaan file yang rapi.",
+        ],
+      },
+      {
+        heading: "Bagaimana HTML dasar dilatih lewat tugas sederhana?",
+        body: [
+          "Tugas HTML dasar biasanya berupa pembuatan halaman profil, halaman artikel, atau halaman daftar layanan. Peserta belajar memakai judul, paragraf, daftar, tautan, gambar, dan formulir dengan tag yang tepat. Peserta juga diperkenalkan pada HTML semantik, misalnya header, nav, main, section, dan footer, supaya halaman mudah dipahami pengguna maupun mesin pencari.",
+          "Mentor umumnya memeriksa dua hal, yaitu apakah halaman tampil benar dan apakah struktur kodenya rapi. Dokumentasi<a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML\" target=\"_blank\" rel=\"noopener noreferrer\">MDN Web Docs tentang HTML</a> menjadi rujukan yang lazim dipakai untuk memeriksa fungsi setiap tag.",
+        ],
+      },
+      {
+        heading: "Bagaimana CSS dan tampilan responsif dipelajari?",
+        body: [
+          "CSS mengajarkan peserta mengatur warna, jenis huruf, jarak, tata letak flexbox, grid, dan media query. Tugas yang umum adalah mengubah gambar rancangan statis menjadi halaman yang tetap rapi di ponsel maupun laptop.",
+          "Latihan yang efektif adalah meniru sebuah rancangan sederhana sampai selisih tampilannya sangat kecil. Dari latihan itu peserta terbiasa membaca jarak, ukuran huruf, dan proporsi dengan teliti, kebiasaan yang sangat dihargai pada proyek klien.",
+        ],
+      },
+      {
+        heading: "Tugas apa yang menanti setelah HTML dan CSS dikuasai?",
+        body: [
+          "Setelah HTML dan CSS dikuasai, tugas anak magang web development naik ke JavaScript untuk interaksi, Git untuk kerja tim, dan perbaikan bug.",
+          "Tahap menengah adalah saat peserta mulai membuat halaman yang bereaksi terhadap pengguna. Di sini tugas tidak lagi sekadar menata tampilan, tetapi juga memastikan fitur berjalan benar dan kodenya bisa dikerjakan bersama orang lain.",
+        ],
+      },
+      {
+        heading: "Apa saja latihan JavaScript untuk peserta magang?",
+        body: [
+          "Latihan JavaScript untuk peserta magang biasanya berupa menu navigasi yang bisa dibuka di ponsel, validasi formulir kontak, penggeser gambar, filter daftar, dan pengambilan data sederhana dari sebuah API. Setiap latihan kecil melatih cara berpikir logis, yaitu memecah masalah menjadi langkah-langkah yang bisa diuji.",
+          "Peserta tidak dituntut menguasai semua kerangka kerja. Pada tahap magang, kemampuan menulis JavaScript murni yang jelas dan mudah dibaca lebih berguna daripada mengenal banyak pustaka secara dangkal.",
+        ],
+      },
+      {
+        heading: "Mengapa Git dan GitHub menjadi tugas penting?",
+        body: [
+          "Git adalah sistem pencatat versi kode yang menjadi standar kerja tim pengembang website. Dengan Git, peserta bisa menyimpan riwayat perubahan, membuat cabang untuk fitur baru, dan menggabungkan pekerjaan tanpa menimpa hasil rekan lain.",
+          "Tugas Git di tingkat magang biasanya berupa membuat repositori, melakukan commit dengan pesan yang jelas, membuka pull request, dan menyelesaikan konflik sederhana. Kebiasaan ini membuat hasil kerja peserta tercatat rapi dan mudah ditunjukkan sebagai portofolio.",
+        ],
+      },
+      {
+        heading: "Bagaimana peserta menangani bug dan revisi?",
+        body: [
+          "Perbaikan bug dan revisi adalah bagian nyata dari pekerjaan pengembang website. Peserta diminta membaca laporan masalah, mereproduksinya, mencari penyebab lewat developer tools, lalu memperbaikinya dan menguji ulang di beberapa ukuran layar.",
+          "Tugas ini melatih ketelitian dan komunikasi, sebab peserta perlu menjelaskan apa yang diubah dan mengapa kepada mentor atau rekan satu tim.",
+        ],
+      },
+      {
+        heading: "Apakah magang WordPress termasuk tugas web development?",
+        body: [
+          "Magang WordPress termasuk tugas web development karena peserta membangun, menyesuaikan, dan merawat website nyata memakai CMS yang digunakan 59,1 persen website dengan CMS dikenal.",
+          "W3Techs mencatat WordPress dipakai oleh 59,1 persen dari seluruh website yang sistem manajemen kontennya diketahui, per 24 Juli 2026. Laporan Search Engine Journal yang mengutip W3Techs pada 23 November 2026 menyebut WordPress berada di 38,4 persen dari semua website, turun dari 43,2 persen setahun sebelumnya. Pangsanya memang menyusut, tetapi WordPress tetap menjadi sistem pembuat website yang paling banyak dijumpai.",
+          "Karena itulah banyak peserta magang web development menerima tugas WordPress. Tugasnya meliputi memasang dan mengatur WordPress, memilih tema, menyusun halaman dengan page builder, memasang plugin yang dibutuhkan, mengelola konten, dan melakukan pemeliharaan rutin. Bagi siswa yang ingin mendalami topik ini,<a href=\"/blog/magang-wordpress-untuk-pemula\">artikel magang WordPress untuk pemula</a> membahas tugasnya lebih rinci.",
+          "Magang WordPress tidak menggantikan belajar kode. Peserta yang paham HTML, CSS, dan sedikit PHP atau JavaScript biasanya lebih cepat memecahkan masalah tampilan dan fungsi yang tidak bisa diselesaikan hanya dengan pengaturan di dasbor.",
+        ],
+      },
+      {
+        heading: "Bagaimana proyek website nyata dikerjakan oleh anak magang?",
+        body: [
+          "Proyek website nyata pada umumnya berjalan dari pemahaman kebutuhan, rancangan halaman, pembuatan, pengujian, hingga serah terima, dan peserta magang terlibat sesuai kemampuannya.",
+          "PixxelPro Digital menjalankan program magang yang bertujuan memberi peserta pengalaman mengerjakan proyek digital nyata sekaligus membangun portofolio. Sebagai penyedia jasa pembuatan website, PixxelPro Digital menempatkan pembuatan website sebagai salah satu bidang kerjanya, sehingga peserta dapat belajar dari alur kerja yang sesungguhnya. Tugas yang tepat tetap ditentukan saat pelaksanaan, sesuai kesepakatan dan kebutuhan proyek yang berjalan.",
+        ],
+      },
+      {
+        heading: "Bagaimana alur proyek website dari brief sampai serah terima?",
+        body: [
+          "Alur proyek website umumnya terdiri dari lima tahap. Tahap pertama adalah memahami brief, yaitu tujuan website, target pengunjung, dan halaman yang dibutuhkan. Tahap kedua adalah menyusun rancangan atau wireframe halaman. Tahap ketiga adalah membangun halaman dengan kode atau WordPress. Tahap keempat adalah pengujian di berbagai perangkat dan browser. Tahap kelima adalah revisi dan serah terima.",
+          "Peserta magang pemula biasanya mulai dari bagian yang risikonya rendah, misalnya membangun satu halaman atau satu komponen, lalu mengambil tanggung jawab yang lebih besar seiring meningkatnya kemampuan.",
+        ],
+      },
+      {
+        heading: "Bagaimana peserta dari jurusan berbeda berkolaborasi?",
+        body: [
+          "Proyek website jarang dikerjakan satu orang. Peserta jurusan Rekayasa Perangkat Lunak lazim menangani kode dan fungsi. Peserta Multimedia dan Desain Komunikasi Visual menyiapkan aset visual serta rancangan tampilan. Peserta Bisnis Digital dapat membantu menyusun konten, struktur halaman, dan kebutuhan SEO. Peserta Teknik Komputer dan Jaringan dapat belajar tentang domain, hosting, dan keamanan dasar website.",
+          "Kolaborasi lintas jurusan ini membuat peserta memahami bahwa website yang baik lahir dari kerja sama, bukan hanya dari kode yang benar.",
+        ],
+      },
+      {
+        heading: "Kesalahan apa yang sering terjadi pada anak magang web development?",
+        body: [
+          "Kesalahan umum anak magang web development meliputi melewati dasar, menyalin kode tanpa paham, mengabaikan tampilan ponsel, tidak memakai Git, dan enggan bertanya kepada mentor.",
+          "Kesalahan pertama adalah melompat ke kerangka kerja populer sebelum paham HTML, CSS, dan JavaScript murni. Akibatnya, ketika kode bermasalah, peserta tidak tahu bagian mana yang harus diperiksa.",
+          "Kesalahan kedua adalah menyalin kode dari internet tanpa memahami cara kerjanya. Kode salinan sering membawa gaya atau fungsi yang bentrok dengan bagian lain, dan peserta kesulitan memperbaikinya ketika mentor bertanya alasan sebuah baris ditulis.",
+          "Kesalahan ketiga adalah menguji website hanya di layar laptop. Sebagian besar pengunjung membuka website lewat ponsel, sehingga tampilan di layar kecil harus selalu diperiksa. Kesalahan lain yang sering muncul adalah tidak memakai Git sehingga riwayat pekerjaan hilang, serta ragu bertanya sehingga masalah kecil membengkak menjadi keterlambatan.",
+          "Peserta yang terbiasa mencatat kendala harian, mencoba memecahkannya terlebih dahulu, lalu bertanya dengan menyertakan hasil percobaannya biasanya berkembang jauh lebih cepat.",
+        ],
+      },
+      {
+        heading: "Bagaimana mempersiapkan diri sebelum magang web development?",
+        body: [
+          "Persiapan sebelum magang web development yang efektif adalah berlatih membuat tiga halaman sederhana, menyiapkan akun GitHub, dan terbiasa membaca dokumentasi resmi.",
+          "Persiapan tidak harus rumit. Peserta cukup menyiapkan laptop dengan editor kode, membuat akun GitHub, dan menyelesaikan beberapa latihan kecil, seperti halaman profil, halaman layanan, dan halaman kontak dengan formulir. Tiga halaman itu sudah cukup untuk menunjukkan pemahaman dasar kepada mentor.",
+          "Stack Overflow Developer Survey 2025 mencatat dokumentasi teknis sebagai sumber belajar coding yang paling banyak dipakai, yaitu 68 persen responden. Kebiasaan membaca dokumentasi resmi seperti MDN Web Docs akan sangat membantu peserta mandiri dalam mencari jawaban.",
+          "Peserta juga sebaiknya mencoba memasang WordPress di komputer sendiri, menyiapkan daftar pertanyaan untuk mentor, dan menetapkan target belajar mingguan. Sikap proaktif dan rajin bertanya sering dinilai sama pentingnya dengan kemampuan teknis.",
+        ],
+      },
+      {
+        heading: "Bagaimana hasil magang diubah menjadi portofolio website?",
+        body: [
+          "Hasil magang web development diubah menjadi portofolio dengan memilih proyek terbaik, menuliskan masalah dan solusinya, lalu menampilkannya lewat repositori GitHub atau website pribadi.",
+          "Portofolio yang kuat memuat tiga hal, yaitu tautan atau tangkapan layar hasil kerja, penjelasan peran peserta, dan teknologi yang dipakai. Cerita singkat tentang masalah yang dipecahkan membuat portofolio jauh lebih meyakinkan daripada sekadar daftar proyek.",
+          "Hasil kerja untuk klien perlu ditampilkan dengan izin dan tanpa membuka data rahasia. Pembahasan lengkap tentang jenis proyek, cara mendokumentasikannya, dan etika penayangannya ada pada artikel<a href=\"/blog/proyek-website-untuk-portofolio\">proyek website untuk portofolio anak magang</a>.",
+        ],
+      },
+      {
+        heading: "Siapa yang cocok magang di PixxelPro Digital dan bagaimana cara mendaftar?",
+        body: [
+          "PixxelPro Digital di Malang menerima peserta magang siswa SMK dan mahasiswa dari Bisnis Digital, RPL, Multimedia, DKV, dan TKJ, termasuk peserta dari luar kota.",
+          "PixxelPro Digital bergerak di bidang layanan digital profesional, meliputi digital marketing, jasa pembuatan website, SEO, social media marketing, branding online, copywriting, dan jurnalistik. Perusahaan ini sekaligus menjadi wadah pengembangan keterampilan dan pengalaman kerja bagi siswa SMK dan mahasiswa.",
+          "Program magang bertujuan memberi pengalaman kerja nyata, mengembangkan keterampilan sesuai jurusan, membangun portofolio, dan meningkatkan kesiapan menghadapi dunia kerja. Sistem pelaksanaannya mengikuti kesepakatan, dan peserta dari luar Malang Raya juga terbuka untuk bergabung.",
+          "Siswa atau mahasiswa yang tertarik dapat mengenal program lebih jauh melalui<a href=\"/\">situs resmi PixxelPro Digital</a> dan menghubungi tim untuk membahas jurusan, jadwal, serta bidang yang diminati. Bagi sekolah dan kampus yang mencari mitra magang, jalur komunikasi yang sama dapat dipakai untuk berdiskusi.",
+        ],
+      },
+    ],
+    conclusion: "Tugas anak magang web development berkembang dari HTML dan CSS dasar menuju proyek website nyata, dan hasilnya paling bernilai bila didokumentasikan sebagai portofolio.",
+    conclusionClosing: "Ringkasnya, mulailah dari HTML dan CSS, lanjutkan ke JavaScript dan Git, kenali WordPress, lalu ambil bagian dalam proyek website nyata. Catat setiap pekerjaan, rajin bertanya, dan simpan hasil terbaik untuk portofolio. Bagi siswa SMK dan mahasiswa yang ingin merasakan proyek digital nyata, PixxelPro Digital di Malang membuka program magang sesuai kesepakatan. Kunjungi<a href=\"/\">situs resmi PixxelPro Digital</a> untuk mengenal program dan menghubungi tim. Topik lanjutan tersedia pada artikel<a href=\"/blog/kegiatan-pkl-web-development\">kegiatan PKL web development untuk siswa SMK jurusan RPL</a>.",
+    faqs: [
+      {
+        question: "Apakah anak magang web development harus sudah jago coding?",
+        answer: "Tidak harus. Peserta magang web development cukup memahami dasar HTML dan CSS serta mau belajar. Mentor biasanya menyesuaikan tugas dengan kemampuan awal, lalu meningkatkan tingkat kesulitannya secara bertahap.",
+      },
+      {
+        question: "Apa yang dikerjakan anak magang programmer setiap hari?",
+        answer: "Aktivitas harian anak magang programmer umumnya meliputi mengerjakan tugas halaman atau fitur, memperbaiki bug, memperbarui kode di Git, berdiskusi dengan mentor, dan mencatat kemajuan. Isi pastinya bergantung pada proyek yang sedang berjalan.",
+      },
+      {
+        question: "Apakah magang WordPress cukup untuk bekerja sebagai web developer?",
+        answer: "Magang WordPress adalah bekal yang baik, tetapi lebih kuat bila dipadukan dengan pemahaman HTML, CSS, dan JavaScript. Kombinasi keduanya membuat peserta mampu menangani pekerjaan berbasis CMS maupun kode manual.",
+      },
+      {
+        question: "Proyek website apa yang cocok untuk portofolio pemula?",
+        answer: "Proyek yang cocok untuk pemula antara lain website profil pribadi, halaman pendaratan untuk usaha kecil, blog sederhana, dan fitur interaktif kecil berbasis JavaScript. Proyek dengan penjelasan yang jelas lebih bernilai daripada proyek besar yang tidak terdokumentasi.",
+      },
+      {
+        question: "Apakah PixxelPro Digital menerima peserta magang dari luar kota?",
+        answer: "Ya. PixxelPro Digital menerima peserta magang dari wilayah Malang Raya dan juga terbuka bagi peserta dari luar kota. Teknis pelaksanaannya dibahas dan disepakati bersama tim.",
+      },
+      {
+        question: "Jurusan apa saja yang bisa mengikuti magang di PixxelPro Digital?",
+        answer: "Program magang PixxelPro Digital terutama menerima peserta dari jurusan Bisnis Digital, Rekayasa Perangkat Lunak, Multimedia, Desain Komunikasi Visual, dan Teknik Komputer dan Jaringan.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar Magang Web Development",
+      title: "Siap Belajar Web Development Langsung dari Proyek Nyata?",
+      desc: "Gabung program magang di PixxelPro Digital Malang. Belajar HTML, CSS, JavaScript, WordPress, dan kerjakan proyek website nyata di bawah bimbingan mentor.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20web%20development%20dan%20ingin%20konsultasi.",
+    },
+  },
+
+  // post-47: magang-pixxelpro-digital-wfh-wfo (Pillar, 30 November 2026)
+  {
+    id: "post-47",
+    slug: "magang-pixxelpro-digital-wfh-wfo",
+    title: "Magang di PixxelPro Digital Bisa WFH atau WFO? Ini Sistemnya",
+    metaTitle: "Magang di PixxelPro Digital: WFH atau WFO? Ini Sistemnya",
+    excerpt: "Cari tahu sistem magang PixxelPro Digital yang fleksibel WFH atau WFO sesuai tugas dan kesepakatan. Kenali prosesnya sebelum mendaftar.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T15:00:00+07:00",
+    readTime: "13 menit baca",
+    featured: true,
+    image: "/images/blog/magang-wfh-pixxelpro-peserta-magang-mengikuti-meeting-online.webp",
+    imageAlt: "Peserta magang PixxelPro Digital mengikuti meeting online dari rumah dengan laptop di meja kerja yang rapi",
+    secondImage: {
+      src: "/images/blog/magang-wfo-pixxelpro-bimbingan-dan-diskusi-bersama-mentor-di-kantor.webp",
+      alt: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang",
+      caption: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang.",
+    },
+    readAlso: {
+      title: "Perbedaan Magang, PKL, dan Internship Beserta Tujuannya",
+      slug: "perbedaan-magang-pkl-internship",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "magang PixxelPro Digital WFH atau WFO",
+      "magang WFH",
+      "magang WFO",
+      "magang hybrid Malang",
+      "sistem magang PixxelPro Digital",
+      "PixxelPro Digital",
+    ],
+    intro: "Magang PixxelPro Digital dapat dilakukan dengan sistem WFH atau WFO sesuai kesepakatan dan jenis tugas, sementara peserta tetap dibimbing mentor serta mengikuti ketentuan program.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "WFH atau WFO disesuaikan dengan tugas dan kesepakatan.",
+          "Peserta tetap mendapatkan bimbingan mentor.",
+          "Koordinasi, laporan, dan penyelesaian tugas tetap wajib.",
+          "Hari Minggu merupakan hari libur dalam informasi program.",
+          "Peserta luar Malang dapat membahas opsi WFH.",
+        ],
+      },
+      {
+        heading: "Apakah magang di PixxelPro Digital bisa dilakukan WFH atau WFO?",
+        body: [
+          "Magang PixxelPro Digital dapat dijalankan dengan sistem WFH atau WFO, sesuai kesepakatan peserta dan pihak program serta kebutuhan tugas. Peserta tidak harus menganggap satu sistem berlaku untuk semua pekerjaan. Pengaturan dibuat dengan mempertimbangkan aktivitas yang perlu dilakukan, koordinasi, dan arahan mentor.",
+          "Peserta dapat menjalankan pekerjaan dari rumah ketika tugas memungkinkan dikerjakan secara online. Sebaliknya, pekerjaan atau aktivitas yang membutuhkan kehadiran dan koordinasi langsung dapat dijadwalkan secara WFO. Dengan sistem yang fleksibel, peserta tetap memiliki tanggung jawab untuk mengikuti arahan, menyelesaikan tugas, dan menjaga komunikasi.",
+        ],
+      },
+      {
+        heading: "Apa perbedaan WFH dan WFO dalam program magang?",
+        body: [
+          "WFH adalah Work From Home, yaitu menjalankan pekerjaan dari rumah atau lokasi pribadi yang disepakati. WFO adalah Work From Office, yaitu menjalankan aktivitas kerja dengan hadir di kantor.",
+          "Dalam praktik magang digital agency, WFH dapat digunakan untuk pekerjaan yang membutuhkan laptop, akses internet, dan koordinasi digital, seperti membuat konten, mengolah materi, riset, atau menyelesaikan tugas online. WFO dapat lebih sesuai untuk aktivitas yang memerlukan diskusi langsung, pendampingan, briefing, atau kegiatan tertentu di kantor.",
+          "Kedua sistem tetap mengutamakan target dan proses belajar. Lokasi kerja bukan satu-satunya ukuran produktivitas. Peserta perlu memahami instruksi, mengelola waktu, menyampaikan progres, dan mengumpulkan hasil sesuai ketentuan.",
+        ],
+      },
+      {
+        heading: "Bagaimana sistem magang PixxelPro Digital ditentukan?",
+        body: [
+          "Sistem magang PixxelPro Digital disesuaikan dengan jenis tugas, kebutuhan kegiatan, kesiapan peserta, dan kesepakatan bersama. Karena itu, jadwal WFH dan WFO dapat berbeda sesuai pekerjaan yang dijalankan.",
+          "Saat tugas memungkinkan dikerjakan jarak jauh, peserta dapat menjalankan WFH. Apabila tugas memerlukan kehadiran, diskusi langsung, atau kegiatan kantor, WFO dapat menjadi pilihan. Peserta sebaiknya membahas pengaturan ini sejak awal agar memahami jadwal dan ekspektasi.",
+          "Kesepakatan sistem kerja perlu mencakup cara menerima tugas, waktu koordinasi, media komunikasi, bentuk laporan, serta bagaimana peserta mengabarkan kendala. Hal tersebut membantu kegiatan magang berjalan lebih tertib tanpa salah memahami fleksibilitas sebagai kebebasan untuk tidak berkomunikasi.",
+        ],
+      },
+      {
+        heading: "Apa saja tugas magang digital agency yang memungkinkan WFH?",
+        body: [
+          "Tugas digital agency yang berbasis perangkat dan internet umumnya dapat dikerjakan dari jarak jauh, selama instruksi, akses kerja, dan proses review tersedia.",
+          "Contoh pekerjaan yang memungkinkan WFH antara lain menyusun ide konten, membuat kalender konten, menulis caption, melakukan riset topik, menyiapkan materi desain, mengedit video, mempelajari optimasi digital, serta membuat laporan tugas. Penugasan aktual tetap bergantung pada bidang, tingkat kemampuan, dan kebutuhan mentor.",
+          "Peserta perlu memastikan file tersimpan dengan rapi, menggunakan format yang diminta, dan memberikan kabar ketika tugas selesai atau membutuhkan bantuan. Bekerja dari rumah juga membutuhkan ruang kerja yang cukup nyaman, koneksi internet yang memadai, serta pengelolaan waktu.",
+        ],
+      },
+      {
+        heading: "Kapan peserta magang perlu menjalankan WFO?",
+        body: [
+          "WFO dapat diperlukan ketika aktivitas lebih efektif dilakukan dengan kehadiran langsung, misalnya briefing, diskusi, praktik, atau koordinasi yang ditentukan program.",
+          "Kehadiran di kantor dapat membantu peserta memahami alur kerja, berinteraksi dengan tim, memperoleh arahan, dan menerima feedback secara langsung. WFO juga dapat menjadi pilihan untuk aktivitas yang memang membutuhkan fasilitas atau proses tatap muka.",
+          "Peserta sebaiknya tidak menentukan WFO atau WFH secara sepihak. Jadwal perlu disesuaikan melalui komunikasi dengan pihak program atau mentor agar kegiatan berjalan sesuai kebutuhan.",
+        ],
+      },
+      {
+        heading: "Apakah peserta magang tetap dibimbing mentor saat WFH?",
+        body: [
+          "Peserta tetap mendapatkan bimbingan mentor dalam program magang, termasuk ketika tugas dilakukan secara WFH, dengan koordinasi sesuai mekanisme yang disepakati.",
+          "Bimbingan dapat mencakup pemberian instruksi, penjelasan tugas, review hasil, feedback, dan arahan perbaikan. Peserta dapat menyampaikan pertanyaan melalui kanal komunikasi yang digunakan program serta melaporkan progres agar mentor mengetahui perkembangan pekerjaan.",
+          "Agar bimbingan efektif, peserta sebaiknya mengirim pertanyaan secara jelas, menyertakan konteks atau contoh hasil, dan tidak menunggu sampai tenggat ketika mengalami kendala. Proaktif berkomunikasi merupakan bagian dari pembelajaran profesional.",
+        ],
+      },
+      {
+        heading: "Bagaimana koordinasi dan pelaporan tugas ketika WFH?",
+        body: [
+          "Koordinasi WFH dilakukan dengan komunikasi yang teratur, pembaruan progres, dan penyampaian hasil sesuai format serta waktu yang disepakati.",
+          "Peserta dapat membiasakan diri mengonfirmasi tugas setelah menerima instruksi, mencatat deadline, mengirim progres ketika diperlukan, serta menyampaikan hasil melalui media yang ditentukan. Apabila mengalami hambatan, informasikan sejak awal dengan menjelaskan kendala dan upaya yang sudah dilakukan.",
+          "Pelaporan yang baik tidak harus panjang. Informasi inti meliputi tugas yang dikerjakan, status pekerjaan, hasil atau file, kendala, dan kebutuhan tindak lanjut. Kebiasaan tersebut membantu mentor memantau proses sekaligus melatih tanggung jawab peserta.",
+        ],
+      },
+      {
+        heading: "Apakah peserta dari luar Malang bisa mengikuti magang?",
+        body: [
+          "Peserta dari luar Malang dapat menanyakan opsi WFH karena sistem magang dapat disesuaikan melalui kesepakatan dan jenis tugas yang memungkinkan dikerjakan jarak jauh.",
+          "Bagi calon peserta yang tinggal di luar Malang, sistem WFH dapat menjadi pertimbangan untuk mengurangi kebutuhan perjalanan atau tempat tinggal sementara. Namun, jangan mengasumsikan seluruh kegiatan otomatis berlangsung online. Ada kemungkinan aktivitas tertentu memerlukan WFO sesuai kebutuhan program.",
+          "Sampaikan lokasi domisili, ketersediaan, dan kebutuhan sistem kerja saat berkomunikasi atau mendaftar. Mintalah penjelasan mengenai aktivitas yang dapat dilakukan dari rumah, kemungkinan agenda tatap muka, serta bentuk koordinasi. Kejelasan sejak awal membantu calon peserta menilai apakah program sesuai kondisi mereka.",
+        ],
+      },
+      {
+        heading: "Apakah ada hari libur selama magang PixxelPro Digital?",
+        body: [
+          "Dalam pengaturan program yang dijelaskan, hari Minggu merupakan hari libur; peserta tetap perlu mengikuti jadwal dan ketentuan program pada hari kerja.",
+          "Hari libur membantu peserta menjaga waktu istirahat dan mengatur keseimbangan aktivitas. Peserta dapat menggunakan waktu tersebut untuk beristirahat, menyusun rencana belajar pribadi, atau mempersiapkan tugas berikutnya tanpa menganggap hari libur sebagai jadwal kerja rutin.",
+          "Jika terdapat perubahan jadwal atau kebutuhan khusus, peserta sebaiknya mengonfirmasi kepada pihak program. Informasi jadwal resmi dan kesepakatan individu tetap menjadi acuan.",
+        ],
+      },
+      {
+        heading: "Apa yang perlu disiapkan sebelum memilih sistem magang?",
+        body: [
+          "Calon peserta perlu menyiapkan informasi domisili, perangkat kerja, koneksi internet, waktu yang tersedia, dan preferensi sistem kerja sebelum membahas WFH atau WFO.",
+          "Pertimbangkan apakah perangkat yang digunakan mendukung tugas, apakah koneksi cukup stabil, dan apakah peserta dapat bekerja dengan fokus dari rumah. Untuk WFO, pertimbangkan jarak, transportasi, dan kesiapan mengikuti aktivitas di kantor.",
+          "Selain kebutuhan teknis, siapkan sikap belajar, kemampuan mengatur waktu, keterbukaan menerima feedback, serta kebiasaan mengabarkan progres. Fleksibilitas sistem kerja akan berjalan lebih baik ketika peserta memahami tanggung jawabnya.",
+        ],
+      },
+      {
+        heading: "Bagaimana cara menyepakati WFH atau WFO sebelum mendaftar?",
+        body: [
+          "Cara terbaik menyepakati sistem kerja adalah menyampaikan kebutuhan secara jelas dan menanyakan ketentuan program sebelum peserta memulai kegiatan magang.",
+          "Calon peserta dapat menjelaskan lokasi tinggal, alasan membutuhkan WFH atau WFO, bidang tugas yang diminati, dan ketersediaan waktu. Tanyakan pula apakah ada kegiatan yang wajib hadir, bagaimana jadwal ditetapkan, serta bagaimana mentor memberi arahan dan menilai hasil.",
+          "Hindari hanya menanyakan apakah program 'bisa WFH'. Tanyakan bentuk fleksibilitasnya agar jawaban lebih spesifik: apakah WFH untuk tugas tertentu, apakah ada jadwal WFO, dan bagaimana jika tugas berubah. Kesepakatan yang jelas membantu kedua pihak mengelola ekspektasi.",
+        ],
+      },
+      {
+        heading: "Mengapa sistem fleksibel bisa menjadi pertimbangan memilih magang?",
+        body: [
+          "Sistem WFH dan WFO yang disesuaikan dapat membantu calon peserta mempertimbangkan program berdasarkan kebutuhan belajar, akses lokasi, dan cara kerja yang sesuai.",
+          "WFH dapat memberi kesempatan berlatih mandiri dan mengelola pekerjaan digital. WFO dapat memberi pengalaman komunikasi langsung, diskusi tim, dan memahami aktivitas kantor. Jika program memungkinkan penyesuaian, peserta dapat memperoleh pengalaman dari dua pola kerja sesuai penugasan.",
+          "Fleksibilitas bukan berarti semua pekerjaan bebas dilakukan kapan saja. Peserta tetap perlu mengikuti tenggat, jadwal koordinasi, aturan, dan arahan mentor. Nilai program juga ditentukan oleh tugas yang dipelajari dan feedback yang diterima, bukan hanya lokasi.",
+        ],
+      },
+      {
+        heading: "Kesalahan yang perlu dihindari saat menjalani magang WFH atau WFO",
+        body: [
+          "Kesalahan umum peserta adalah menganggap WFH berarti tidak perlu memberi kabar, menunda tugas, atau memilih lokasi kerja tanpa persetujuan.",
+          "Saat WFH, peserta perlu menghindari komunikasi yang terlambat, file yang tidak tertata, dan kebiasaan menunggu mentor mengingatkan. Saat WFO, peserta perlu hadir sesuai kesepakatan, mengikuti briefing, dan memanfaatkan kesempatan bertanya atau berdiskusi.",
+          "Kesalahan lain adalah tidak memahami deadline, tidak menyampaikan kendala, dan mengabaikan feedback. Jika ada instruksi yang belum jelas, tanyakan lebih awal. Jika pekerjaan belum selesai, berikan update yang jujur dan jelaskan langkah penyelesaian.",
+        ],
+      },
+      {
+        heading: "Bagaimana melanjutkan ke pendaftaran magang PixxelPro Digital?",
+        body: [
+          "Calon peserta yang tertarik dapat melanjutkan dengan mencari informasi pendaftaran PixxelPro Digital dan mengonfirmasi sistem kerja yang sesuai kebutuhannya.",
+          "Saat menghubungi pihak program, sampaikan minat bidang magang, domisili, ketersediaan, dan preferensi WFH atau WFO. Gunakan komunikasi yang sopan dan ringkas, serta tanyakan proses pendaftaran, persyaratan, jadwal, dan mekanisme bimbingan.",
+          "Pastikan informasi yang diterima berasal dari kanal resmi program. Jangan mengirim dokumen pribadi melalui kanal yang belum terverifikasi. Setelah memperoleh penjelasan, calon peserta dapat menilai kesesuaian program dan memutuskan untuk melanjutkan pendaftaran.",
+        ],
+      },
+    ],
+    conclusion: "Magang PixxelPro Digital memiliki opsi WFH maupun WFO yang disesuaikan dengan tugas dan kesepakatan, sehingga calon peserta dapat membahas sistem kerja sebelum memulai.",
+    conclusionClosing: "Peserta tetap perlu mengikuti arahan mentor, menyelesaikan tugas, berkoordinasi, dan melaporkan progres. Minggu merupakan hari libur dalam informasi program yang diberikan. Calon peserta dari luar Malang sebaiknya menjelaskan domisili serta kebutuhan sistem kerja saat menghubungi pihak program.",
+    faqs: [
+      {
+        question: "Apakah magang PixxelPro Digital bisa full WFH?",
+        answer: "Sistem WFH dapat digunakan untuk tugas yang memungkinkan dikerjakan jarak jauh, tetapi pelaksanaan penuh WFH perlu disepakati terlebih dahulu dan tidak otomatis berlaku untuk semua aktivitas.",
+      },
+      {
+        question: "Apakah peserta boleh memilih WFH atau WFO sendiri?",
+        answer: "Peserta dapat menyampaikan preferensi, tetapi sistem kerja ditentukan melalui kesepakatan dengan pihak program dan mempertimbangkan jenis tugas serta kebutuhan kegiatan.",
+      },
+      {
+        question: "Apakah WFH berarti tidak ada mentor?",
+        answer: "Tidak. Peserta tetap dibimbing mentor dan perlu berkoordinasi, menerima arahan, serta menyelesaikan tugas sesuai ketentuan program.",
+      },
+      {
+        question: "Apakah hari Minggu merupakan hari libur?",
+        answer: "Dalam informasi program yang diberikan, hari Minggu merupakan hari libur. Peserta tetap perlu mengonfirmasi jadwal resmi dan ketentuan yang berlaku.",
+      },
+      {
+        question: "Apakah peserta luar Malang bisa mendaftar?",
+        answer: "Peserta dari luar Malang dapat menanyakan opsi WFH dan kesesuaian tugas jarak jauh saat proses komunikasi atau pendaftaran. Pengaturannya perlu disepakati terlebih dahulu.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Sistem Magang Fleksibel",
+      title: "Ingin Magang dengan Sistem Fleksibel WFH atau WFO?",
+      desc: "Dapatkan pengalaman magang digital agency yang terstruktur dengan bimbingan mentor profesional di PixxelPro Digital Malang.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20sistem%20magang%20WFH/WFO.",
+    },
+  },
+
+  // post-46: syarat-magang-digital-agency (Pillar, 30 November 2026)
+  {
+    id: "post-46",
+    slug: "syarat-magang-digital-agency",
+    title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
+    metaTitle: "Syarat Magang Digital Agency 2026: Panduan Lengkap",
+    excerpt: "Pelajari syarat magang digital agency 2026 untuk siswa SMK dan mahasiswa: berkas, skill, tahap seleksi, dan tips lolos. Baca panduan lengkapnya sekarang.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T13:00:00+07:00",
+    readTime: "15 menit baca",
+    featured: true,
+    image: "/images/blog/pilar-syarat-magang-digital-agency.webp",
+    imageAlt: "Meja kerja digital agency modern dengan berkas lamaran dan laptop untuk pendaftaran magang",
+    secondImage: {
+      src: "/images/blog/pilar-syarat-magang-digital-agency-2.webp",
+      alt: "Berkas lamaran magang tertata rapi di meja kantor digital agency",
+      caption: "Berkas lamaran magang tertata rapi di meja kantor digital agency.",
+    },
+    readAlso: {
+      title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
+      slug: "syarat-pkl-siswa-smk",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "syarat magang digital agency",
+      "magang digital agency",
+      "syarat magang siswa SMK",
+      "syarat magang mahasiswa",
+      "berkas pendaftaran magang",
+      "PixxelPro Digital",
+    ],
+    intro: "Syarat magang digital agency umumnya meliputi status pelajar atau mahasiswa aktif, surat pengantar dari institusi, CV, portofolio sederhana, dan kesiapan mengikuti seleksi.",
+    sections: [
+      {
+        heading: "Apa itu magang di digital agency?",
+        body: [
+          "Magang di digital agency adalah program kerja praktik singkat di perusahaan jasa pemasaran dan kreatif digital, tempat peserta belajar langsung menangani proyek klien nyata.",
+          "Digital agency adalah perusahaan yang menyediakan layanan seperti desain grafis, pembuatan website, pengelolaan media sosial, produksi konten, SEO, dan iklan digital. Peserta magang biasanya ditempatkan pada salah satu divisi tersebut, sehingga tugasnya berhubungan langsung dengan kebutuhan klien.",
+          "Program ini umumnya diikuti oleh siswa SMK melalui Praktik Kerja Lapangan (PKL), mahasiswa melalui magang atau kerja praktik kampus, serta lulusan baru yang ingin menambah pengalaman. Durasi, jam kerja, dan skema kompensasi dapat bervariasi di setiap agency.",
+        ],
+      },
+      {
+        heading: "Mengapa magang di digital agency penting bagi pelajar dan mahasiswa?",
+        body: [
+          "Magang penting karena pasar kerja muda sangat kompetitif: BPS mencatat tingkat pengangguran usia 15-24 tahun sebesar 17,37 persen pada Mei 2026.",
+          "Menurut Badan Pusat Statistik (BPS) melalui Survei Angkatan Kerja Nasional (Sakernas), tingkat pengangguran terbuka nasional pada Mei 2026 berada di angka 4,65 persen. Pada periode yang sama, lulusan SMK mencatat tingkat pengangguran tertinggi di antara semua jenjang pendidikan, yaitu 7,68 persen.",
+          "Angka tersebut menunjukkan bahwa ijazah saja sering belum cukup. Pengalaman kerja nyata, portofolio, dan jejaring profesional membantu pelamar muda tampil lebih siap di mata perekrut.",
+          "Digital agency menjadi pilihan menarik karena industrinya bergerak cepat dan memakai keterampilan yang dipelajari siswa SMK jurusan kreatif maupun mahasiswa komunikasi, desain, dan teknologi informasi.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat umum magang digital agency?",
+        body: [
+          "Syarat umum magang digital agency terdiri dari tiga kelompok: syarat administratif, syarat kemampuan dasar, dan syarat sikap serta komitmen waktu.",
+          "Setiap digital agency menetapkan persyaratan sendiri, tetapi polanya umumnya serupa. Pelamar perlu menyiapkan ketiga kelompok syarat berikut sebelum mendaftar.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat administratif magang?",
+        body: [
+          "Syarat administratif adalah dokumen yang membuktikan status dan kesiapan pelamar untuk mengikuti magang.",
+        ],
+        list: [
+          "Status pelajar SMK aktif, mahasiswa aktif, atau lulusan baru bila agency membuka kuota tersebut.",
+          "Surat pengantar magang atau PKL dari sekolah atau kampus.",
+          "Curriculum vitae (CV) yang rapi dan diperbarui.",
+          "Pindaian kartu pelajar, kartu tanda mahasiswa, atau identitas diri.",
+          "Rapor atau transkrip nilai sementara bila diminta.",
+          "Portofolio atau tautan karya untuk posisi kreatif dan teknis.",
+        ],
+      },
+      {
+        heading: "Kemampuan dasar apa yang dibutuhkan?",
+        body: [
+          "Kemampuan dasar menyesuaikan posisi yang dilamar. Untuk desain grafis, pelamar umumnya diminta menguasai aplikasi seperti Canva, Figma, atau Adobe Photoshop. Untuk konten dan media sosial, kemampuan menulis, riset topik, dan pemahaman platform seperti Instagram dan TikTok menjadi nilai tambah. Untuk pengembangan web, pemahaman HTML, CSS, dan dasar JavaScript sering dijadikan acuan.",
+          "Kemampuan komunikasi tertulis dan penggunaan bahasa Indonesia yang baik berlaku di hampir semua posisi.",
+        ],
+      },
+      {
+        heading: "Sikap dan komitmen waktu seperti apa yang dinilai?",
+        body: [
+          "Digital agency bekerja dengan tenggat klien yang ketat. Karena itu, perekrut menilai ketepatan waktu, kemauan belajar, kemampuan menerima masukan, dan kesediaan mengikuti jadwal magang sesuai kesepakatan.",
+          "Pelamar yang menyebutkan tanggal mulai, durasi, dan ketersediaan hari kerja dengan jelas biasanya lebih mudah diproses oleh tim rekrutmen.",
+        ],
+      },
+      {
+        heading: "Apa perbedaan syarat magang untuk siswa SMK dan mahasiswa?",
+        body: [
+          "Siswa SMK umumnya mengikuti PKL dengan surat dari sekolah dan jurnal kegiatan, sedangkan mahasiswa mengikuti magang dengan surat dari kampus dan laporan akademik.",
+          "Perbedaan utama terletak pada lembaga yang menerbitkan surat pengantar, bentuk laporan akhir, dan ekspektasi kemampuan. Siswa SMK biasanya dibimbing guru pembimbing dan mengisi jurnal PKL.",
+          "Mahasiswa biasanya memiliki dosen pembimbing dan menyusun laporan magang sesuai pedoman program studi.",
+        ],
+      },
+      {
+        heading: "Bagaimana syarat magang di PixxelPro Digital?",
+        body: [
+          "Syarat magang PixxelPro Digital sebaiknya dipastikan melalui pengumuman resmi perusahaan, karena kuota, posisi, dan ketentuan dapat berubah pada setiap periode pendaftaran.",
+          "PixxelPro Digital adalah digital agency, sehingga pelamar dapat memakai pola persyaratan umum industri sebagai acuan awal.",
+          "Pelamar perlu menyiapkan surat pengantar dari institusi, CV, portofolio, dan data identitas, lalu memeriksa apakah PixxelPro Digital membuka posisi yang sesuai dengan jurusan atau bidang studi.",
+          "Hindari mengandalkan informasi dari pihak ketiga yang sumbernya tidak jelas. Konfirmasi kuota, durasi, sistem kerja (di kantor, jarak jauh, atau hibrida), dan ada tidaknya uang saku langsung kepada PixxelPro Digital melalui kanal resmi perusahaan.",
+        ],
+      },
+      {
+        heading: "Bagaimana cara menyiapkan portofolio untuk magang digital agency?",
+        body: [
+          "Portofolio untuk magang digital agency sebaiknya berisi 3 sampai 5 karya terbaik yang relevan dengan posisi, lengkap dengan penjelasan singkat tentang tujuan dan peran pelamar.",
+          "Karya tidak harus berasal dari klien profesional. Tugas sekolah, tugas kuliah, proyek pribadi, atau karya latihan dapat dipakai selama hasilnya rapi dan dijelaskan dengan jujur.",
+          "Gunakan satu tautan yang mudah dibuka, misalnya Google Drive, Behance, GitHub, atau situs pribadi, dan pastikan akses tautan tidak dikunci. Untuk posisi konten, lampirkan contoh tulisan atau rancangan konten. Untuk posisi web, lampirkan tautan proyek atau repositori kode.",
+        ],
+      },
+      {
+        heading: "Bagaimana tahapan seleksi magang di digital agency?",
+        body: [
+          "Seleksi magang di digital agency umumnya terdiri dari penyaringan berkas, penilaian portofolio atau tugas, wawancara, dan pengumuman hasil melalui email atau pesan resmi.",
+        ],
+        list: [
+          "Penyaringan berkas: tim rekrutmen memeriksa kelengkapan dokumen dan kecocokan jurusan dengan posisi.",
+          "Penilaian portofolio atau tugas: pelamar menunjukkan karya atau mengerjakan tugas singkat sesuai posisi.",
+          "Wawancara: pelamar menjelaskan motivasi, pengalaman, dan ketersediaan waktu.",
+          "Pengumuman dan administrasi: peserta yang lolos menerima konfirmasi, lalu mengurus surat balasan dan kesepakatan magang.",
+        ],
+        bodyAfter: [
+          "Tahapan dapat lebih singkat atau lebih panjang tergantung ukuran agency dan jumlah pelamar.",
+        ],
+      },
+      {
+        heading: "Posisi magang apa saja yang tersedia di digital agency?",
+        body: [
+          "Posisi magang di digital agency umumnya mencakup desain grafis, content writer, social media specialist, web developer, video editor, dan digital marketing, tergantung kebutuhan perusahaan.",
+          "Posisi kreatif",
+          "Desain grafis dan video editor membutuhkan portofolio visual serta penguasaan aplikasi desain dan penyuntingan video.",
+          "Posisi konten dan pemasaran",
+          "Content writer, social media specialist, dan digital marketing membutuhkan kemampuan menulis, pemahaman audiens, dan kemampuan membaca data dasar performa konten.",
+          "Posisi teknis",
+          "Web developer membutuhkan pemahaman dasar HTML, CSS, JavaScript, dan logika pemrograman yang ditunjukkan melalui proyek kecil atau repositori kode.",
+        ],
+      },
+      {
+        heading: "Kapan waktu terbaik mendaftar magang digital agency?",
+        body: [
+          "Waktu terbaik mendaftar magang digital agency umumnya beberapa minggu sebelum periode magang dimulai, dengan menyesuaikan jadwal akademik sekolah atau kampus dan pengumuman resmi agency.",
+          "Surat pengantar dari sekolah atau kampus membutuhkan waktu proses, sehingga pelamar perlu mengurusnya lebih awal. Agency juga membutuhkan waktu untuk menyaring berkas dan mengatur wawancara.",
+          "Pantau akun resmi agency secara berkala. Beberapa agency membuka pendaftaran sepanjang tahun, sedangkan agency lain hanya membuka pada periode tertentu.",
+        ],
+      },
+      {
+        heading: "Apa kesalahan umum saat mendaftar magang digital agency?",
+        body: [
+          "Kesalahan umum pendaftar magang meliputi berkas tidak lengkap, portofolio tidak relevan, surat pengantar salah alamat, dan tidak menyebutkan ketersediaan waktu dengan jelas.",
+        ],
+        list: [
+          "Mengirim satu CV yang sama untuk semua posisi tanpa penyesuaian.",
+          "Melampirkan portofolio yang tidak relevan atau tautan yang tidak bisa dibuka.",
+          "Memakai surat pengantar yang belum ditandatangani atau memuat nama perusahaan yang keliru.",
+          "Mengirim email tanpa subjek yang jelas, tanpa salam pembuka, atau dengan nama berkas asal-asalan.",
+          "Tidak membaca pengumuman resmi sehingga melewatkan batas waktu pendaftaran.",
+        ],
+      },
+      {
+        heading: "Bagaimana tips agar lolos seleksi magang digital agency?",
+        body: [
+          "Tips lolos seleksi magang adalah menyesuaikan CV dengan posisi, menampilkan portofolio relevan, mengirim berkas lengkap tepat waktu, dan menunjukkan motivasi belajar yang jelas.",
+        ],
+        list: [
+          "Pelajari layanan dan jenis klien agency sebelum mendaftar.",
+          "Pilih 3 sampai 5 karya terbaik, bukan semua karya.",
+          "Tulis pesan lamaran singkat yang menyebut posisi dan alasan memilih agency tersebut.",
+          "Beri nama berkas dengan rapi, misalnya CV_NamaLengkap_Posisi.pdf.",
+          "Siapkan jawaban wawancara tentang proyek yang pernah dikerjakan.",
+          "Periksa email dan nomor kontak secara berkala selama masa seleksi.",
+        ],
+      },
+      {
+        heading: "Apa manfaat dan batasan magang di digital agency?",
+        body: [
+          "Manfaat magang di digital agency mencakup pengalaman proyek nyata, portofolio, dan jejaring, sedangkan batasannya meliputi durasi terbatas, beban tenggat, dan kompensasi yang bervariasi.",
+          "Manfaat utama adalah kesempatan memakai keterampilan dalam proyek nyata, mendapat umpan balik dari praktisi, dan menambah karya untuk portofolio. Peserta juga memahami alur kerja agency, mulai dari brief klien hingga revisi dan penyerahan hasil.",
+          "Batasannya perlu dipahami sejak awal. Magang tidak menjamin pekerjaan tetap setelah program selesai, tugas dapat bersifat berulang, dan kompensasi tidak selalu tersedia. Peserta sebaiknya memastikan hak dan kewajiban secara tertulis sebelum mulai.",
+        ],
+      },
+    ],
+    conclusion: "Siapkan surat pengantar, CV, portofolio, dan identitas, sesuaikan dengan posisi, lalu konfirmasi ketentuan resmi sebelum mengirim lamaran magang ke digital agency mana pun.",
+    conclusionList: [
+      "Syarat magang digital agency terdiri dari syarat administratif, kemampuan dasar, dan sikap serta komitmen waktu.",
+      "Siswa SMK dan mahasiswa memerlukan surat pengantar dari institusi masing-masing.",
+      "Portofolio singkat dan relevan lebih efektif daripada kumpulan karya yang panjang.",
+      "Informasi resmi dari agency, termasuk PixxelPro Digital, menjadi acuan utama sebelum mendaftar.",
+    ],
+    faqs: [
+      {
+        question: "Apakah magang di digital agency harus punya portofolio?",
+        answer: "Tidak selalu, tetapi untuk posisi kreatif dan teknis portofolio sangat membantu. Pelamar yang belum memiliki karya profesional dapat memakai proyek sekolah, tugas kuliah, atau karya pribadi yang dikerjakan dengan rapi.",
+      },
+      {
+        question: "Apakah siswa SMK kelas 10 boleh magang di digital agency?",
+        answer: "Umumnya PKL mengikuti jadwal kurikulum sekolah, sehingga pelamar perlu memastikan waktu pelaksanaannya kepada pihak sekolah. Digital agency juga dapat menetapkan batas jenjang atau semester sendiri.",
+      },
+      {
+        question: "Apakah magang di digital agency selalu dibayar?",
+        answer: "Tidak selalu. Skema kompensasi magang di digital agency bervariasi, mulai dari uang saku, tunjangan transportasi, hingga tanpa bayaran. Pelamar sebaiknya menanyakan hal ini kepada agency sebelum menerima tawaran.",
+      },
+      {
+        question: "Apakah surat pengantar magang wajib dilampirkan?",
+        answer: "Untuk program yang terkait kurikulum sekolah atau kampus, surat pengantar umumnya wajib karena membuktikan status peserta dan mendukung administrasi. Ketentuan untuk lulusan baru dapat berbeda pada setiap agency.",
+      },
+      {
+        question: "Berapa lama durasi magang di digital agency?",
+        answer: "Durasi magang di digital agency bervariasi karena ditentukan oleh kebijakan agency dan ketentuan sekolah atau kampus. Pelamar sebaiknya mengonfirmasi durasi dan tanggal mulai sebelum mengirim lamaran.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar Magang Digital Agency",
+      title: "Siapkan Berkas dan Daftarkan Dirimu Sekarang!",
+      desc: "Pelajari keterampilan digital nyata bersama mentor berpengalaman di PixxelPro Digital Malang. Kuota terbatas setiap periode.",
+      btnLabel: "Daftar via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20mendaftar%20magang%20digital%20agency.",
+    },
+  },
+
+  // post-45: syarat-pkl-siswa-smk (Cluster, 30 November 2026)
+  {
+    id: "post-45",
+    slug: "syarat-pkl-siswa-smk",
+    title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
+    metaTitle: "Syarat PKL Siswa SMK di Digital Agency 2026",
+    excerpt: "Ketahui syarat PKL siswa SMK di digital agency: surat pengantar, jurusan yang cocok, portofolio, dan cara daftar di PixxelPro Digital Malang. Pelajari di sini.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T11:00:00+07:00",
+    readTime: "13 menit baca",
+    featured: false,
+    image: "/images/blog/syarat-pkl-siswa-smk-01.webp",
+    imageAlt: "Siswa SMK berkonsultasi mengenai persyaratan PKL di digital agency",
+    secondImage: {
+      src: "/images/blog/syarat-pkl-siswa-smk-02.webp",
+      alt: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency",
+      caption: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency.",
+    },
+    readAlso: {
+      title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
+      slug: "syarat-magang-digital-agency",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "syarat PKL siswa SMK",
+      "PKL digital agency",
+      "syarat PKL SMK",
+      "surat pengantar PKL SMK",
+      "jurusan SMK PKL agency",
+      "PixxelPro Digital",
+    ],
+    intro: "Syarat PKL siswa SMK di digital agency umumnya mencakup surat pengantar sekolah, CV, rapor, kemampuan dasar sesuai jurusan, dan persetujuan orang tua serta pihak sekolah.",
+    sections: [
+      {
+        heading: "Apa itu PKL siswa SMK di digital agency?",
+        body: [
+          "PKL siswa SMK di digital agency adalah Praktik Kerja Lapangan, yaitu kegiatan belajar di dunia kerja nyata pada perusahaan jasa kreatif dan pemasaran digital.",
+          "Praktik Kerja Lapangan merupakan bagian dari pendidikan vokasi di SMK. Siswa menerapkan kompetensi jurusan di perusahaan, mengerjakan tugas yang dibimbing praktisi, lalu melaporkan hasilnya kepada sekolah.",
+          "Digital agency menjadi tempat PKL yang cocok bagi siswa dengan minat pada desain, video, pemrograman, atau pemasaran digital. Siswa dapat melihat alur kerja proyek klien dari tahap brief hingga hasil akhir. Durasi dan jadwal PKL ditentukan oleh sekolah dan kesepakatan dengan perusahaan.",
+        ],
+      },
+      {
+        heading: "Mengapa PKL penting bagi siswa SMK?",
+        body: [
+          "PKL penting karena lulusan SMK mencatat tingkat pengangguran terbuka tertinggi, yaitu 7,68 persen pada Mei 2026 menurut BPS, di atas rata-rata nasional 4,65 persen.",
+          "Data Survei Angkatan Kerja Nasional (Sakernas) Mei 2026 dari BPS juga mencatat tingkat pengangguran lulusan SMA sebesar 6,17 persen. Selisih ini menunjukkan bahwa kompetensi jurusan perlu dibuktikan melalui pengalaman, bukan hanya ijazah.",
+          "PKL memberi siswa kesempatan membangun portofolio, mengenal budaya kerja, dan memahami standar kualitas industri.",
+          "Pengalaman tersebut membantu siswa menjelaskan kemampuan nyata saat melamar kerja atau melanjutkan kuliah.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat PKL siswa SMK di digital agency?",
+        body: [
+          "Syarat PKL siswa SMK di digital agency terdiri dari syarat administratif dari sekolah, syarat kemampuan sesuai jurusan, dan syarat sikap serta komitmen selama kegiatan berlangsung.",
+          "Setiap agency dan sekolah dapat menetapkan ketentuan berbeda. Daftar berikut menggambarkan pola yang umum.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat administratif PKL?",
+        body: [
+          "Syarat administratif PKL adalah dokumen yang menunjukkan bahwa siswa resmi diizinkan sekolah untuk mengikuti PKL di perusahaan tujuan.",
+        ],
+        list: [
+          "Surat pengantar PKL dari sekolah yang ditujukan kepada agency.",
+          "Curriculum vitae (CV) yang berisi data diri, jurusan, dan keterampilan.",
+          "Salinan rapor atau daftar nilai terbaru bila diminta.",
+          "Pindaian kartu pelajar atau kartu identitas.",
+          "Surat izin atau persetujuan orang tua atau wali.",
+          "Portofolio atau tautan karya untuk jurusan kreatif dan teknologi.",
+        ],
+      },
+      {
+        heading: "Kemampuan apa yang perlu dimiliki siswa SMK?",
+        body: [
+          "Agency umumnya tidak mengharapkan kemampuan tingkat ahli dari siswa PKL, tetapi mengharapkan dasar yang sesuai jurusan.",
+          "Siswa desain perlu mengenal aplikasi seperti Canva atau Figma. Siswa pemrograman perlu memahami dasar HTML dan CSS. Siswa pemasaran atau bisnis digital perlu memahami dasar media sosial dan penulisan konten.",
+          "Kemauan belajar tetap menjadi nilai penting karena banyak keterampilan baru dipelajari langsung dalam proyek.",
+        ],
+      },
+      {
+        heading: "Sikap seperti apa yang diharapkan selama PKL?",
+        body: [
+          "Siswa PKL diharapkan hadir tepat waktu, berpakaian rapi, berkomunikasi sopan, dan mengerjakan tugas sesuai tenggat. Siswa juga perlu menjaga kerahasiaan data klien dan menaati aturan kerja agency.",
+          "Sikap profesional sering menjadi alasan agency memberi kepercayaan tugas yang lebih besar kepada siswa.",
+        ],
+      },
+      {
+        heading: "Jurusan SMK apa yang cocok untuk PKL di digital agency?",
+        body: [
+          "Jurusan SMK yang cocok untuk PKL di digital agency meliputi Desain Komunikasi Visual, Rekayasa Perangkat Lunak, Animasi, Broadcasting, dan Bisnis Digital atau Pemasaran.",
+        ],
+        list: [
+          "Desain Komunikasi Visual dan Animasi: mengerjakan materi desain, ilustrasi, dan konten visual.",
+          "Rekayasa Perangkat Lunak: membantu pengembangan dan pemeliharaan website.",
+          "Broadcasting dan Multimedia: menyunting video dan merancang konten audio visual.",
+          "Bisnis Digital dan Pemasaran: menyusun jadwal konten, riset audiens, dan laporan performa dasar.",
+        ],
+        bodyAfter: [
+          "Jurusan lain tetap dapat mendaftar bila memiliki keterampilan yang relevan, misalnya administrasi perkantoran untuk membantu dokumentasi dan administrasi proyek. Keputusan akhir ada pada agency dan kebutuhan divisi.",
+        ],
+      },
+      {
+        heading: "Bagaimana alur mendaftar PKL di digital agency?",
+        body: [
+          "Alur mendaftar PKL di digital agency dimulai dari memilih agency, mengurus surat pengantar sekolah, mengirim berkas, mengikuti seleksi, dan menandatangani kesepakatan PKL.",
+        ],
+        list: [
+          "Pilih agency yang bidang layanannya sesuai jurusan dan periksa pengumuman resminya.",
+          "Minta surat pengantar PKL kepada sekolah, biasanya melalui guru pembimbing atau bagian hubungan industri.",
+          "Siapkan CV, portofolio, rapor, dan data identitas dalam format PDF.",
+          "Kirim berkas melalui email atau formulir resmi agency sebelum batas waktu.",
+          "Ikuti wawancara atau tes singkat bila agency meminta.",
+          "Setelah diterima, urus surat balasan dan kesepakatan PKL antara sekolah dan agency.",
+        ],
+      },
+      {
+        heading: "Apa yang dikerjakan siswa SMK selama PKL di digital agency?",
+        body: [
+          "Siswa SMK selama PKL di digital agency umumnya mengerjakan tugas pendukung proyek, seperti desain materi, penyuntingan video, penulisan konten, pengujian website, dan pencatatan laporan harian.",
+          "Pada minggu awal, siswa biasanya mengenal alur kerja, alat yang dipakai, dan standar kualitas agency. Setelah itu siswa mendapat tugas kecil yang dibimbing oleh mentor. Seiring waktu, tanggung jawab dapat bertambah sesuai kemampuan.",
+          "Selama PKL siswa juga mengisi jurnal kegiatan yang nantinya dilaporkan kepada guru pembimbing. Catatan harian yang rapi memudahkan penyusunan laporan akhir dan penilaian dari sekolah maupun agency.",
+        ],
+      },
+      {
+        heading: "Apa kesalahan umum siswa SMK saat mencari tempat PKL?",
+        body: [
+          "Kesalahan umum siswa SMK saat mencari tempat PKL meliputi mendaftar terlalu mepet, memakai surat pengantar yang keliru, dan mengirim portofolio yang tidak sesuai jurusan.",
+        ],
+        list: [
+          "Mendaftar mendekati tanggal mulai sehingga kuota sudah penuh.",
+          "Mengirim berkas tanpa tanda tangan dan stempel sekolah pada surat pengantar.",
+          "Menulis email lamaran tanpa menyebut jurusan, durasi, dan tanggal mulai.",
+          "Tidak mengonfirmasi ketentuan resmi agency, termasuk PixxelPro Digital, sebelum mengirim berkas.",
+          "Mengabaikan balasan email dari agency sehingga jadwal wawancara terlewat.",
+        ],
+      },
+    ],
+    conclusion: "Siswa SMK yang ingin PKL di digital agency perlu menyiapkan surat pengantar sekolah, CV, portofolio, dan izin orang tua, lalu mendaftar lebih awal.",
+    conclusionList: [
+      "Mulailah dari surat pengantar sekolah karena prosesnya membutuhkan waktu.",
+      "Sesuaikan CV dan portofolio dengan jurusan dan posisi yang dituju.",
+      "Konfirmasi syarat, durasi, dan jadwal kepada agency melalui kanal resmi.",
+    ],
+    faqs: [
+      {
+        question: "Apakah PKL di digital agency wajib memakai surat pengantar sekolah?",
+        answer: "Umumnya ya. Surat pengantar sekolah membuktikan bahwa siswa resmi dikirim untuk PKL dan menjadi dasar kesepakatan antara sekolah dan agency.",
+      },
+      {
+        question: "Apakah siswa SMK jurusan non-kreatif boleh PKL di digital agency?",
+        answer: "Boleh, selama agency membuka posisi yang sesuai dengan keterampilan siswa. Jurusan seperti administrasi perkantoran atau akuntansi dapat membantu dokumentasi dan administrasi, tergantung kebutuhan agency.",
+      },
+      {
+        question: "Apakah siswa PKL di digital agency mendapat uang saku?",
+        answer: "Tidak selalu. Pemberian uang saku atau tunjangan ditentukan oleh kebijakan masing-masing agency, sehingga siswa perlu menanyakannya sebelum PKL dimulai.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar PKL Siswa SMK",
+      title: "Cari Tempat PKL SMK yang Tepat di Malang?",
+      desc: "PixxelPro Digital menerima siswa SMK jurusan RPL, TKJ, DKV, Multimedia, dan Bisnis Digital untuk program PKL dengan bimbingan terstruktur.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20dan%20tertarik%20dengan%20program%20PKL.",
+    },
+  },
+
+
   {
     id: 'post-39',
     slug: 'magang-social-media-mahasiswa',
@@ -74,8 +871,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Magang social media mahasiswa mengajarkan perencanaan konten, pengelolaan komunitas, dan evaluasi performa. Pelajari peran, tantangan, dan tips sukses.',
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
-    date: '04 Desember 2026',
-    isoDate: '2026-12-04T12:00:00+07:00',
+    date: '28 November 2026',
+    isoDate: '2026-11-28T17:00:00+07:00',
     readTime: '12 menit baca',
     featured: false,
     image: '/images/blog/magang-social-media-produksi-video.webp',
@@ -277,8 +1074,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Magang digital marketing untuk mahasiswa komunikasi dan manajemen di Malang. Pelajari tugas, keterampilan, dan cara memilih tempat magang yang tepat.',
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
-    date: '04 Desember 2026',
-    isoDate: '2026-12-04T10:00:00+07:00',
+    date: '28 November 2026',
+    isoDate: '2026-11-28T15:00:00+07:00',
     readTime: '13 menit baca',
     featured: false,
     image: '/images/blog/magang-digital-marketing-presentasi-strategi.webp',
@@ -454,8 +1251,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Ingin tahu kegiatan anak RPL saat PKL? Pelajari tugas harian, fase kerja, cara mengisi logbook, dan tips agar PKL penuh pengalaman. Simak selengkapnya.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
-    date: '04 Desember 2026',
-    isoDate: '2026-12-04T08:00:00+07:00',
+    date: '28 November 2026',
+    isoDate: '2026-11-28T13:00:00+07:00',
     readTime: '12 menit baca',
     featured: false,
     image: '/images/blog/kegiatan-anak-rpl-saat-pkl-1.webp',
@@ -625,1769 +1422,6 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
-    id: 'post-36',
-    slug: 'portofolio-pkl-dkv-desain-grafis',
-    title: 'Cara Membangun Portofolio Desain Grafis Selama PKL DKV',
-    metaTitle: 'Cara Membuat Portofolio PKL DKV yang Meyakinkan',
-    excerpt: 'Pelajari cara menyusun portofolio PKL DKV dari karya desain, proses kreatif, hingga studi kasus. Bangun bukti kompetensi secara jujur dan terarah.',
-    category: 'Panduan Magang',
-    categorySlug: 'panduan-magang',
-    date: '03 Desember 2026',
-    isoDate: '2026-12-03T12:00:00+07:00',
-    readTime: '10 menit baca',
-    featured: false,
-    image: '/images/blog/peserta-pkl-dkv-menyusun-portofolio-desain-grafis.webp',
-    imageAlt: 'peserta-pkl-dkv-menyusun-portofolio-desain-grafis',
-    secondImage: {
-      src: '/images/blog/mentor-meninjau-presentasi-studi-kasus-desain-magang-dkv.webp',
-      alt: 'mentor-meninjau-presentasi-studi-kasus-desain-magang-dkv',
-      caption: 'Mentor meninjau presentasi studi kasus desain magang DKV.',
-    },
-    readAlso: {
-      title: 'Magang DKV dan Praktik Desain Konten Media Sosial di Malang',
-      slug: 'magang-dkv-desain-konten-media-sosial',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'portofolio PKL DKV',
-      'portofolio desain grafis SMK',
-      'contoh portofolio anak DKV',
-      'studi kasus desain',
-      'karya magang desain',
-      'cara membuat portofolio desain pemula',
-      'PixxelPro Digital',
-    ],
-    intro: 'Portofolio PKL DKV adalah kumpulan karya terpilih yang memperlihatkan kemampuan desain, proses kreatif, dan kontribusi peserta selama praktik kerja.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Portofolio menunjukkan bukti kompetensi, bukan sekadar kumpulan gambar.',
-          'Pilih karya yang relevan dan jelaskan brief, proses, keputusan, serta peran pribadi.',
-          'Pastikan izin publikasi diperoleh sebelum menampilkan karya dari proyek klien.',
-        ],
-      },
-      {
-        heading: 'Apa itu portofolio PKL DKV?',
-        body: [
-          'Portofolio PKL DKV adalah kumpulan karya terpilih yang menunjukkan kemampuan, proses berpikir, dan kontribusi peserta selama menjalani praktik kerja. Portofolio membantu guru, mentor, atau calon pemberi kerja memahami kemampuan peserta melalui bukti yang konkret.',
-          'Portofolio bukan sekadar folder berisi gambar akhir. Karya perlu disertai konteks singkat, seperti tujuan desain, audiens, media, peran pribadi, perangkat yang digunakan, dan tantangan yang diselesaikan. Penjelasan tersebut membantu pembaca menilai proses, bukan hanya estetika.',
-          'Tidak semua pekerjaan selama PKL otomatis boleh dipublikasikan. Peserta harus memeriksa izin penggunaan karya, aset, nama klien, dan data internal. Jika belum memperoleh izin, gunakan versi latihan atau studi kasus fiktif yang tidak membocorkan informasi proyek.',
-        ],
-      },
-      {
-        heading: 'Karya apa yang layak dimasukkan ke portofolio?',
-        body: [
-          'Pilih karya yang menunjukkan variasi kompetensi dan kualitas pengerjaan, bukan hanya jumlah. Untuk peserta DKV, karya dapat mencakup poster, feed media sosial, flyer, identitas visual, ilustrasi, atau wireframe jika memang dikerjakan dan boleh ditampilkan.',
-          'Desain feed dan carousel: Tampilkan tujuan konten, target audiens, pesan utama, serta bagaimana hierarki visual membantu pembaca mengikuti informasi. Jika menampilkan satu rangkaian carousel, sertakan beberapa slide yang mewakili alur dan konsistensi desain.',
-          'Flyer atau poster digital: Jelaskan konteks penggunaan, ukuran media, informasi utama, dan alasan pemilihan komposisi. Pastikan teks yang ditampilkan tetap terbaca dan elemen visual tidak mengganggu pesan.',
-        ],
-      },
-      {
-        heading: 'Identitas visual dan wireframe dalam portofolio',
-        body: [
-          'Jika membuat konsep identitas visual, tampilkan elemen yang memang menjadi bagian dari tugas, seperti logo, warna, tipografi, dan contoh penerapan. Jangan mengklaim sebagai identitas final sebuah perusahaan jika karya hanya berupa eksplorasi atau latihan.',
-          'Wireframe dapat menunjukkan kemampuan menyusun struktur informasi dan alur pengguna. Jelaskan masalah yang ingin diselesaikan, siapa pengguna yang dituju, dan alasan penempatan elemen. Hindari menampilkan data akun atau informasi sensitif pada tangkapan layar.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menyusun studi kasus desain dalam portofolio?',
-        body: [
-          'Studi kasus yang baik menjelaskan masalah, proses, keputusan, dan hasil secara ringkas. Struktur ini membuat portofolio lebih informatif daripada sekadar menampilkan mockup yang menarik.',
-          'Mulailah dengan ringkasan kebutuhan. Tuliskan jenis materi, audiens, pesan, dan kanal publikasi. Jika proyek berasal dari klien, gunakan deskripsi umum yang telah disetujui dan hindari informasi rahasia.',
-          'Sertakan sketsa, moodboard, atau beberapa alternatif yang relevan apabila diizinkan. Pilih dokumentasi yang menunjukkan perkembangan gagasan, bukan semua file mentah tanpa kurasi.',
-        ],
-      },
-      {
-        heading: 'Menjelaskan keputusan desain dan peran pribadi',
-        body: [
-          'Terangkan alasan pemilihan warna, tipografi, layout, atau gaya ilustrasi. Hubungkan keputusan tersebut dengan tujuan komunikasi. Penjelasan harus jujur dan tidak melebih-lebihkan dampak yang tidak pernah diukur.',
-          'Jika proyek dikerjakan bersama tim, sebutkan bagian yang benar-benar dikerjakan sendiri dan kontribusi anggota lain secara proporsional. Kejujuran tentang peran merupakan sinyal profesional yang penting.',
-        ],
-      },
-      {
-        heading: 'Bagaimana cara membuat portofolio meski pengalaman masih sedikit?',
-        body: [
-          'Portofolio pemula dapat dibangun dari tugas sekolah, proyek latihan mandiri, dan karya PKL yang diizinkan. Kualitas kurasi serta penjelasan proses lebih penting daripada memaksakan banyak karya.',
-          'Pilih beberapa karya terbaik yang mewakili kemampuan berbeda. Perbaiki presentasi dengan konsistensi ukuran gambar, latar yang sederhana, tipografi yang mudah dibaca, dan keterangan singkat. Jangan mengubah hasil proyek klien sehingga seolah-olah kontribusi pribadi lebih besar.',
-          'Jika belum memiliki proyek yang boleh dipublikasikan, buat studi kasus fiktif dengan merek rekaan. Beri label jelas sebagai proyek konsep atau latihan mandiri. Cara ini memungkinkan peserta menunjukkan kemampuan tanpa mengungkap pekerjaan internal tempat magang.',
-        ],
-      },
-      {
-        heading: 'Apa kesalahan yang sering membuat portofolio DKV kurang meyakinkan?',
-        body: [
-          'Portofolio menjadi kurang meyakinkan ketika terlalu banyak karya tanpa kurasi, tidak ada konteks, visual tidak konsisten, atau kontribusi peserta tidak dijelaskan. Kesalahan lain adalah menggunakan aset tanpa izin dan mengklaim hasil tim sebagai karya individu.',
-          'Hindari menampilkan setiap tugas hanya karena pernah dikerjakan. Pilih karya yang paling relevan dengan bidang yang dituju. Periksa ejaan, resolusi gambar, urutan halaman, dan tautan sebelum membagikan portofolio.',
-          'Jangan membuat klaim performa seperti peningkatan penjualan atau engagement jika tidak memiliki data yang dapat diverifikasi. Jika hasil belum diukur, jelaskan output yang benar-benar dibuat dan proses yang dilakukan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menjaga etika saat menampilkan karya PKL?',
-        body: [
-          'Etika portofolio dimulai dari meminta izin. Karya klien, logo, materi kampanye, data audiens, dan dokumen internal dapat memiliki batas penggunaan. Peserta harus mengikuti kebijakan tempat magang dan arahan mentor sebelum mengunggah materi.',
-          'Jika izin tidak diberikan, buat ulang konsep dengan brief fiktif dan aset yang sah digunakan. Jangan menghapus watermark atau mengubah atribusi untuk membuat karya pihak lain tampak sebagai karya sendiri.',
-          'Simpan file kerja dengan rapi dan buat salinan cadangan sesuai kebijakan. Hindari menyimpan data sensitif pada perangkat atau akun pribadi tanpa izin. Sikap ini menunjukkan bahwa peserta memahami tanggung jawab profesional, bukan hanya kemampuan visual.',
-        ],
-      },
-    ],
-    conclusion: 'Bangun portofolio sejak awal PKL dengan mencatat brief, proses, revisi, dan hasil yang boleh didokumentasikan.',
-    conclusionClosing: 'Kurasi karya yang paling kuat, jelaskan kontribusi secara jujur, dan minta izin sebelum mempublikasikan aset proyek. Untuk memahami jenis kompetensi dan aktivitas DKV yang tercantum dalam program PixxelPro, baca halaman kompetensi yang dipelajari dan program magang SMK/PKL. Informasi tersebut dapat membantu peserta menentukan jenis karya yang relevan untuk dikembangkan.',
-    faqs: [
-      {
-        question: 'Berapa banyak karya yang harus ada dalam portofolio PKL DKV?',
-        answer: 'Tidak ada jumlah universal. Pilih karya yang paling relevan dan dapat dijelaskan proses serta kontribusinya. Beberapa studi kasus yang kuat lebih baik daripada banyak karya tanpa konteks.',
-      },
-      {
-        question: 'Apakah tugas sekolah boleh dimasukkan ke portofolio?',
-        answer: 'Boleh, selama karya tersebut memang dibuat sendiri atau kontribusinya dijelaskan dengan jujur. Beri label jika karya merupakan tugas sekolah atau proyek konsep.',
-      },
-      {
-        question: 'Bolehkah menampilkan desain klien dari tempat PKL?',
-        answer: 'Hanya jika mendapat izin sesuai kebijakan tempat magang dan pemilik proyek. Jangan menampilkan informasi rahasia atau data internal.',
-      },
-      {
-        question: 'Apa isi studi kasus desain yang baik?',
-        answer: 'Sertakan brief, tujuan, audiens, proses, keputusan desain, hasil, dan peran pribadi. Pastikan setiap informasi akurat dan tidak mengungkap data rahasia.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Portofolio PKL DKV',
-      title: 'Ingin Membangun Portofolio Desain Selama PKL?',
-      desc: 'PixxelPro Digital membuka kesempatan PKL DKV dengan proyek desain nyata dan pendampingan untuk membangun portofolio.',
-      btnLabel: 'Tanya Posisi PKL DKV via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-35',
-    slug: 'magang-mahasiswa-ilmu-komunikasi-malang',
-    title: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital dan Cara Memilih Tempat yang Tepat',
-    metaTitle: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital',
-    excerpt: 'Cari magang mahasiswa ilmu komunikasi Malang? Kenali bidang jurnalistik, content writer, media sosial, dan digital marketing, lalu konsultasi via WhatsApp.',
-    category: 'Internship Mahasiswa',
-    categorySlug: 'internship-mahasiswa',
-    date: '03 Desember 2026',
-    isoDate: '2026-12-03T10:00:00+07:00',
-    readTime: '18 menit baca',
-    featured: true,
-    image: '/images/blog/magang-ilmu-komunikasi-malang-mentoring.webp',
-    imageAlt: 'mahasiswa-ilmu-komunikasi-berdiskusi-rencana-konten-bersama-mentor',
-    secondImage: {
-      src: '/images/blog/magang-ilmu-komunikasi-malang-portofolio.webp',
-      alt: 'mahasiswa-magang-menyusun-portofolio-konten-dan-laporan-magang',
-      caption: 'Mahasiswa magang menyusun portofolio konten dan laporan magang di laptop.',
-    },
-    readAlso: {
-      title: 'Magang Jurnalistik Mahasiswa dan Content Writer sebagai Jalur Karier Komunikasi di Malang',
-      slug: 'magang-jurnalistik-mahasiswa',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'magang mahasiswa ilmu komunikasi Malang',
-      'internship ilmu komunikasi Malang',
-      'magang jurnalistik mahasiswa',
-      'magang content writer',
-      'magang social media mahasiswa',
-      'magang manajemen digital marketing',
-      'PixxelPro Digital',
-    ],
-    intro: 'Magang mahasiswa ilmu komunikasi Malang di Pixxelpro Digital memberi pengalaman kerja nyata di bidang jurnalistik, content writing, media sosial, dan pemasaran digital sebelum lulus.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Magang mahasiswa ilmu komunikasi Malang paling bermanfaat bila berbasis proyek nyata, memiliki mentor, dan menghasilkan portofolio yang dapat ditunjukkan kepada calon pemberi kerja.',
-          'Survei NACE mencatat tingkat konversi magang menjadi karyawan penuh waktu sebesar 63,1 persen untuk peserta magang 2024-25 pada pemberi kerja di Amerika Serikat.',
-          'Bidang yang sesuai meliputi jurnalistik, content writer, media sosial, dan manajemen digital marketing.',
-          'PixxelPro Digital di Mojolangu, Kota Malang, menjalankan program internship mahasiswa berbasis proyek riil, dengan konfirmasi posisi melalui WhatsApp.',
-        ],
-      },
-      {
-        heading: 'Apa itu magang mahasiswa ilmu komunikasi di Pixxelpro Digital?',
-        body: [
-          'Magang mahasiswa ilmu komunikasi di Pixxelpro Digital adalah praktik kerja terarah tempat mahasiswa menerapkan teori komunikasi pada proyek konten, media sosial, dan pemasaran nyata.',
-          'Pixxelpro Digital adalah perusahaan yang melayani kebutuhan komunikasi dan pemasaran digital klien, seperti pengelolaan media sosial, pembuatan website, optimasi mesin pencari, penulisan konten, dan branding online. Dalam program magang, mahasiswa ilmu komunikasi ikut mengerjakan sebagian pekerjaan tersebut di bawah arahan mentor.',
-          'Di Malang, pilihan tempat magang komunikasi cukup beragam, mulai dari media, instansi, hingga agency. Pixxelpro Digital menarik bagi mahasiswa karena satu tempat dapat memperkenalkan beberapa peran sekaligus, misalnya penulisan, media sosial, dan analitik kinerja konten.',
-        ],
-      },
-      {
-        heading: 'Mengapa magang mahasiswa ilmu komunikasi perlu dilakukan sebelum lulus?',
-        body: [
-          'Magang mahasiswa ilmu komunikasi membantu mahasiswa membuktikan keterampilan lewat karya nyata, memahami budaya kerja industri, dan memperkuat peluang diterima kerja setelah lulus.',
-          'Badan Pusat Statistik mencatat Tingkat Pengangguran Terbuka lulusan Diploma IV, S1, S2, dan S3 sebesar 5,39 persen pada Sakernas Agustus 2025, sedikit di atas angka nasional sebesar 4,85 persen. Angka ini menunjukkan bahwa ijazah saja belum menjamin lulusan cepat terserap kerja.',
-          'Manfaat praktis magang bagi mahasiswa ilmu komunikasi ada tiga. Pertama, mahasiswa memiliki portofolio yang dapat ditunjukkan saat melamar kerja. Kedua, mahasiswa mengenal alat dan alur kerja industri secara langsung. Ketiga, mahasiswa membangun jejaring profesional yang dapat memberi rekomendasi.',
-        ],
-      },
-      {
-        heading: 'Bidang magang apa saja yang cocok untuk mahasiswa ilmu komunikasi?',
-        body: [
-          'Bidang magang yang cocok untuk mahasiswa ilmu komunikasi meliputi jurnalistik, content writer, pengelolaan media sosial, dan manajemen digital marketing, sesuai minat dan kompetensi mahasiswa.',
-          'Magang jurnalistik mahasiswa melatih riset, verifikasi fakta, wawancara, dan penulisan berita sesuai kaidah jurnalistik. Mahasiswa belajar menulis pembuka berita yang jelas, memilih sudut pandang, dan menjaga akurasi.',
-          'Magang content writer berfokus pada tulisan untuk kebutuhan merek, seperti artikel blog, naskah media sosial, deskripsi produk, dan copywriting. Mahasiswa belajar riset kata kunci, menyusun kerangka artikel, dan menyesuaikan gaya bahasa dengan audiens.',
-        ],
-      },
-      {
-        heading: 'Bagaimana cara kerja magang berbasis proyek di Pixxelpro Digital?',
-        body: [
-          'Magang berbasis proyek di Pixxelpro Digital berjalan dari pengarahan tugas, pengerjaan bersama mentor, peninjauan hasil, hingga publikasi atau penyerahan karya kepada klien dan tim.',
-          'Alur kerjanya biasanya dimulai dari brief, yaitu ringkasan tujuan, audiens, dan batasan pekerjaan. Mahasiswa kemudian melakukan riset, menyusun draf, meminta masukan mentor, merevisi, dan menyerahkan hasil akhir.',
-          'Umpan balik berkala membuat kemampuan mahasiswa meningkat lebih cepat dibanding bekerja sendiri. Situs PixxelPro Digital menyebut programnya berbasis proyek riil dengan pendampingan mentor dan umpan balik berkala, sehingga mahasiswa tidak hanya mengerjakan tugas administratif.',
-        ],
-      },
-      {
-        heading: 'Apa yang ditawarkan PixxelPro Digital untuk mahasiswa magang di Malang?',
-        body: [
-          'PixxelPro Digital di Mojolangu, Kota Malang, menawarkan program internship mahasiswa berbasis proyek riil dengan mentor, dukungan dokumen resmi, dan peluang membangun portofolio profesional.',
-          'Layanan perusahaan mencakup digital marketing, pembuatan website, SEO, social media marketing, branding online, copywriting, dan jurnalistik. Ragam layanan ini memberi konteks proyek yang luas bagi mahasiswa komunikasi.',
-          'Halaman internship mahasiswa PixxelPro Digital menyebut program untuk mahasiswa D3, D4, dan S1 dengan penugasan proyek dan studi kasus terapan, kolaborasi tim lintas disiplin, kesesuaian konversi SKS atau magang mandiri, serta portofolio profesional.',
-        ],
-      },
-      {
-        heading: 'Bagaimana mahasiswa memadukan latar belakang komunikasi dan manajemen dalam magang?',
-        body: [
-          'Mahasiswa ilmu komunikasi umumnya kuat pada pesan dan audiens, sedangkan mahasiswa manajemen kuat pada perencanaan dan pengukuran, sehingga keduanya saling melengkapi dalam proyek digital marketing.',
-          'Mahasiswa ilmu komunikasi memakai kemampuan menulis, analisis audiens, penyusunan pesan, etika penyampaian informasi, dan pemahaman media. Kompetensi ini berguna pada penulisan artikel, naskah media sosial, siaran pers, dan strategi konten.',
-          'Dalam tim campuran, mahasiswa komunikasi dapat memimpin penulisan pesan, sedangkan mahasiswa manajemen dapat memimpin jadwal dan pelaporan. Kolaborasi seperti ini mencerminkan cara kerja tim agency yang sebenarnya.',
-        ],
-      },
-      {
-        heading: 'Faktor apa yang perlu dipertimbangkan saat memilih tempat magang komunikasi di Malang?',
-        body: [
-          'Faktor utama memilih tempat magang komunikasi di Malang meliputi kesesuaian proyek dengan jurusan, kualitas mentor, kejelasan tugas, dukungan dokumen kampus, dan peluang menghasilkan portofolio.',
-        ],
-        list: [
-          'Kesesuaian proyek dengan jurusan: Tanyakan apakah tugas harian berkaitan dengan penulisan, media sosial, atau pemasaran.',
-          'Kualitas pendampingan: Pastikan ada mentor yang memberi umpan balik berkala.',
-          'Kejelasan tugas dan target: Tugas yang jelas membantu mahasiswa mengukur kemajuan.',
-          'Dukungan dokumen: Periksa apakah tempat magang dapat membantu surat pengantar dan penilaian.',
-          'Lokasi dan jadwal: Pertimbangkan jarak, sistem pelaksanaan, dan jadwal kuliah.',
-          'Peluang portofolio: Tanyakan apakah karya hasil magang boleh dicantumkan sebagai bukti kemampuan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menyusun portofolio dan laporan magang yang kuat?',
-        body: [
-          'Portofolio magang yang kuat berisi karya terpilih, penjelasan peran, tujuan, proses, dan hasil, sedangkan laporan magang mencatat kegiatan, pembelajaran, dan capaian secara runtut.',
-          'Mahasiswa sebaiknya menyimpan karya sejak minggu pertama magang. Setiap karya dicatat bersama konteks, yaitu siapa audiensnya, apa tujuannya, dan peran mahasiswa di dalamnya.',
-          'Laporan magang dapat disusun mingguan agar mudah dirangkum. Catatan mingguan juga membantu mahasiswa mengingat tugas yang telah dikerjakan saat menyusun laporan akhir untuk kampus.',
-        ],
-      },
-      {
-        heading: 'Bagaimana alur mendaftar magang di PixxelPro Digital?',
-        body: [
-          'Alur mendaftar magang di PixxelPro Digital dimulai dengan memilih bidang, menyiapkan surat pengantar kampus atau CV singkat, lalu mengonfirmasi posisi dan jadwal melalui WhatsApp resmi.',
-          'Langkah pertama adalah menentukan bidang yang diminati, misalnya penulisan, media sosial, atau digital marketing. Langkah kedua adalah menyiapkan surat pengantar dari kampus atau CV singkat yang memuat pengalaman dan contoh karya.',
-          'Langkah ketiga adalah menghubungi tim PixxelPro Digital melalui WhatsApp resmi untuk menanyakan ketersediaan posisi dan jadwal periode. Sistem pelaksanaan, termasuk pembagian jadwal dan metode kerja, dibahas saat sesi koordinasi pendaftaran.',
-        ],
-      },
-    ],
-    conclusion: 'Magang mahasiswa ilmu komunikasi Malang memberi manfaat lebih besar saat bidangnya sesuai minat, tugasnya berbasis proyek nyata, dan mentornya aktif memberi umpan balik.',
-    conclusionList: [
-      'Tentukan bidang yang paling sesuai dengan minat, mulai dari jurnalistik, content writer, media sosial, hingga digital marketing.',
-      'Nilai tempat magang dari kejelasan tugas, pendampingan, dukungan dokumen, dan peluang portofolio.',
-      'Simpan karya dan catatan kegiatan sejak minggu pertama agar portofolio dan laporan mudah disusun.',
-      'Hubungi PixxelPro Digital melalui WhatsApp resmi untuk menanyakan posisi, jadwal, dan kecocokan bidang.',
-    ],
-    conclusionClosing: 'Untuk pendalaman, baca magang jurnalistik mahasiswa dan content writer. Kenali lebih jauh PixxelPro Digital dan program magangnya sebelum menentukan pilihan.',
-    faqs: [
-      {
-        question: 'Apakah mahasiswa ilmu komunikasi bisa magang di Pixxelpro Digital?',
-        answer: 'Bisa. Mahasiswa ilmu komunikasi dapat magang di Pixxelpro Digital pada bidang penulisan, media sosial, jurnalistik, dan pemasaran digital. Kecocokan bidang dan ketersediaan posisi sebaiknya ditanyakan langsung melalui WhatsApp.',
-      },
-      {
-        question: 'Berapa lama durasi magang mahasiswa ilmu komunikasi?',
-        answer: 'Durasi magang mahasiswa ilmu komunikasi bervariasi menurut aturan kampus dan kesepakatan dengan tempat magang. PixxelPro Digital menyebut sistem pelaksanaan sesuai kesepakatan, sehingga periode dikonfirmasi saat koordinasi pendaftaran.',
-      },
-      {
-        question: 'Apakah magang di Pixxelpro Digital bisa dikonversi menjadi SKS?',
-        answer: 'Halaman internship PixxelPro Digital menyebut kesesuaian konversi SKS atau magang mandiri. Ketentuan akhir tetap mengikuti aturan program studi dan kampus masing-masing.',
-      },
-      {
-        question: 'Apakah mahasiswa dari luar Malang bisa mendaftar magang di PixxelPro Digital?',
-        answer: 'Bisa. PixxelPro Digital terbuka bagi peserta dari luar Malang Raya. Sistem pelaksanaan dan jadwal dibahas bersama tim melalui WhatsApp agar sesuai dengan kondisi mahasiswa.',
-      },
-      {
-        question: 'Apa yang perlu disiapkan sebelum melamar magang komunikasi?',
-        answer: 'Mahasiswa perlu menyiapkan surat pengantar kampus atau CV singkat, beberapa contoh karya, dan gambaran bidang yang diminati. Contoh karya dapat berupa tulisan, desain, atau konsep konten yang pernah dibuat.',
-      },
-      {
-        question: 'Apakah magang pasti berujung pada pekerjaan tetap?',
-        answer: 'Tidak. Magang tidak menjamin pekerjaan tetap karena hasilnya bergantung pada kinerja mahasiswa dan kebutuhan perusahaan.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Magang Ilmu Komunikasi Malang',
-      title: 'Cari Magang Ilmu Komunikasi di Malang? Konsultasi Sekarang!',
-      desc: 'PixxelPro Digital membuka kesempatan magang bagi mahasiswa ilmu komunikasi dan manajemen di Malang dan luar kota.',
-      btnLabel: 'Tanya Posisi Magang via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-34',
-    slug: 'magang-jurnalistik-mahasiswa',
-    title: 'Magang Jurnalistik Mahasiswa dan Content Writer sebagai Jalur Karier Komunikasi di Malang',
-    metaTitle: 'Magang Jurnalistik Mahasiswa dan Content Writer Malang',
-    excerpt: 'Pelajari magang jurnalistik mahasiswa dan magang content writer di Malang, tugas harian, keterampilan, dan tips portofolio. Tanyakan posisi via WhatsApp.',
-    category: 'Internship Mahasiswa',
-    categorySlug: 'internship-mahasiswa',
-    date: '03 Desember 2026',
-    isoDate: '2026-12-03T08:00:00+07:00',
-    readTime: '14 menit baca',
-    featured: false,
-    image: '/images/blog/magang-content-writer-penyuntingan.webp',
-    imageAlt: 'mahasiswa-magang-content-writer-menyunting-draf-artikel-bersama-editor',
-    secondImage: {
-      src: '/images/blog/magang-jurnalistik-mahasiswa-wawancara.webp',
-      alt: 'mahasiswa-magang-jurnalistik-mewawancarai-pemilik-usaha-lokal',
-      caption: 'Mahasiswa magang jurnalistik mewawancarai pemilik usaha lokal di Malang.',
-    },
-    readAlso: {
-      title: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital dan Cara Memilih Tempat yang Tepat',
-      slug: 'magang-mahasiswa-ilmu-komunikasi-malang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'magang jurnalistik mahasiswa',
-      'magang content writer',
-      'magang mahasiswa ilmu komunikasi Malang',
-      'internship ilmu komunikasi Malang',
-      'riset dan verifikasi fakta',
-      'wawancara',
-      'penyuntingan',
-      'copywriting',
-      'SEO',
-      'portofolio tulisan',
-      'PixxelPro Digital',
-    ],
-    intro: 'Magang jurnalistik mahasiswa melatih riset, wawancara, dan penulisan berita yang akurat, sedangkan magang content writer melatih tulisan persuasif yang dioptimalkan untuk pencarian dan kebutuhan audiens.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Reuters Institute Digital News Report 2026 mencatat 64 persen warga Indonesia memperoleh berita dari platform media sosial dan video.',
-          'Magang jurnalistik menekankan fakta, verifikasi, dan etika, sedangkan magang content writer menekankan tujuan merek dan kebutuhan pencarian.',
-          'Kedua magang melatih riset, kejelasan bahasa, ketelitian, dan kemampuan menerima revisi.',
-          'Portofolio sebaiknya memuat karya terpilih beserta konteks, peran, tujuan, dan hasil.',
-        ],
-      },
-      {
-        heading: 'Mengapa magang jurnalistik mahasiswa makin relevan di era media sosial?',
-        body: [
-          'Magang jurnalistik mahasiswa makin relevan karena publik Indonesia kini banyak mengakses berita lewat media sosial, sehingga akurasi dan kemampuan menulis ringkas menjadi keterampilan yang dibutuhkan.',
-          'Halaman Indonesia pada Reuters Institute Digital News Report 2026 menyebut platform seperti WhatsApp, YouTube, Facebook, dan TikTok sangat populer, dan 64 persen warga Indonesia melaporkan memperoleh berita dari platform tersebut. Data ini berasal dari survei yang dilaporkan responden, bukan dari penghitungan lalu lintas situs.',
-          'Konsekuensinya, calon jurnalis dan penulis harus bersaing dengan beragam konten di linimasa yang sama. Tulisan yang jelas, akurat, dan mudah diverifikasi lebih mudah dipercaya dibanding konten yang hanya mengejar perhatian.',
-        ],
-      },
-      {
-        heading: 'Apa perbedaan magang jurnalistik mahasiswa dan magang content writer?',
-        body: [
-          'Magang jurnalistik mahasiswa menekankan fakta, verifikasi, dan kepentingan publik, sedangkan magang content writer menekankan tujuan merek, kebutuhan pencarian, dan ajakan bertindak kepada audiens.',
-          'Dalam jurnalistik, tulisan disusun untuk menginformasikan publik. Wartawan memeriksa fakta, mengonfirmasi kepada narasumber, dan memegang kode etik, sehingga kepentingan pembaca ditempatkan di atas kepentingan pihak tertentu.',
-          'Dalam content writing, tulisan disusun untuk membantu merek berkomunikasi dengan audiensnya. Penulis konten memikirkan kata kunci, struktur yang mudah dipindai, nada merek, dan langkah yang diharapkan dari pembaca, seperti menghubungi atau mendaftar.',
-        ],
-      },
-      {
-        heading: 'Apa saja tugas harian dalam magang jurnalistik mahasiswa?',
-        body: [
-          'Tugas harian magang jurnalistik mahasiswa mencakup riset narasumber, verifikasi fakta, wawancara, penulisan berita atau feature, penyuntingan, dan penyesuaian naskah untuk kanal publikasi.',
-          'Riset dimulai dari memahami topik, mencari narasumber yang relevan, dan membaca dokumen pendukung. Verifikasi berarti memeriksa informasi pada lebih dari satu sumber sebelum ditulis. Mahasiswa belajar membedakan fakta, pendapat, dan dugaan.',
-          'Mahasiswa menyiapkan daftar pertanyaan, melakukan wawancara, mencatat jawaban dengan teliti, lalu menyusun berita dengan pembuka yang menjawab unsur utama kejadian. Latihan ini membangun kebiasaan menulis lugas dan runtut.',
-        ],
-      },
-      {
-        heading: 'Apa saja tugas harian dalam magang content writer?',
-        body: [
-          'Tugas harian magang content writer mencakup riset topik dan kata kunci, penyusunan kerangka, penulisan artikel, copywriting media sosial, penyuntingan, serta pembaruan konten berdasarkan performa.',
-          'Pekerjaan dimulai dari memahami audiens dan tujuan konten. Mahasiswa meriset pertanyaan yang sering dicari pembaca, lalu menyusun kerangka dengan judul dan subjudul yang jelas.',
-          'Setelah itu mahasiswa menulis draf, menyunting, dan menyerahkan hasil kepada mentor untuk ditinjau. Tulisan yang sudah terbit dapat dipantau performanya, misalnya jumlah pembaca dan waktu baca, kemudian diperbarui bila perlu.',
-        ],
-      },
-      {
-        heading: 'Keterampilan apa yang dilatih melalui magang jurnalistik dan content writer?',
-        body: [
-          'Magang jurnalistik dan content writer melatih riset, kejelasan bahasa, ketelitian, manajemen tenggat, empati pada audiens, dan kemampuan menerima revisi dari editor atau mentor.',
-        ],
-        list: [
-          'Riset: Mahasiswa belajar mencari, menyaring, dan mencatat sumber dengan rapi.',
-          'Kejelasan bahasa: Kalimat dilatih agar singkat, tepat, dan mudah dipahami pembaca awam.',
-          'Ketelitian: Fakta, nama, angka, dan ejaan diperiksa sebelum tulisan terbit.',
-          'Manajemen tenggat: Mahasiswa belajar membagi waktu antara riset, penulisan, dan revisi.',
-          'Empati pada audiens: Penulis belajar memahami kebutuhan dan tingkat pengetahuan pembaca.',
-          'Penerimaan revisi: Catatan editor dipakai untuk memperbaiki tulisan, bukan dianggap sebagai kegagalan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana memilih tempat magang penulisan yang tepat di Malang?',
-        body: [
-          'Pilih tempat magang penulisan di Malang yang memberi tugas menulis nyata, menyediakan editor atau mentor, mengizinkan karya masuk portofolio, dan sejalan dengan arah karier mahasiswa.',
-          'Mahasiswa dapat mengajukan beberapa pertanyaan sebelum memutuskan. Apakah tugasnya benar-benar menulis, siapa yang meninjau tulisan, dan apakah hasil karya boleh ditampilkan sebagai portofolio.',
-          'PixxelPro Digital menjalankan layanan copywriting dan jurnalistik di samping SEO dan social media marketing, sehingga proyek penulisan dapat berkaitan dengan kebutuhan klien nyata. Pembahasan menyeluruh tentang peluang di bidang ini tersedia pada artikel pilar magang mahasiswa ilmu komunikasi Malang.',
-        ],
-      },
-      {
-        heading: 'Apa kesalahan umum mahasiswa dalam magang jurnalistik dan content writer?',
-        body: [
-          'Kesalahan umum dalam magang jurnalistik dan content writer meliputi menyalin sumber tanpa verifikasi, menulis tanpa memahami audiens, mengabaikan revisi, dan tidak menyimpan karya untuk portofolio.',
-          'Menyalin sumber tanpa verifikasi berisiko menyebarkan informasi keliru dan melanggar etika kepenulisan. Mahasiswa perlu menulis ulang dengan kata sendiri, mencantumkan sumber, dan memeriksa kebenaran informasi.',
-          'Menulis tanpa memahami audiens membuat tulisan terasa umum. Mahasiswa perlu bertanya siapa pembacanya, apa yang mereka cari, dan tindakan apa yang diharapkan setelah membaca.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menyusun portofolio tulisan dari hasil magang?',
-        body: [
-          'Portofolio tulisan dari hasil magang sebaiknya memuat tiga sampai lima karya terpilih, masing-masing dengan konteks, peran penulis, tujuan, dan tautan publikasi bila tersedia.',
-          'Pilih karya yang menunjukkan ragam kemampuan, misalnya satu berita atau feature, satu artikel yang dioptimalkan untuk pencarian, dan satu contoh copywriting. Keragaman ini memperlihatkan kemampuan menyesuaikan gaya dengan kebutuhan.',
-          'Untuk tulisan klien, mintalah izin terlebih dahulu dan hindari membuka informasi rahasia. Portofolio yang rapi dan jujur lebih dipercaya dibanding portofolio yang berlebihan.',
-        ],
-      },
-    ],
-    conclusion: 'Magang jurnalistik mahasiswa dan magang content writer sama-sama membangun kemampuan menulis, tetapi tujuan, standar etika, dan ukuran keberhasilannya berbeda sehingga pilihan harus selaras dengan karier.',
-    conclusionList: [
-      'Pilih magang jurnalistik bila tertarik pada verifikasi fakta, wawancara, dan kepentingan publik.',
-      'Pilih magang content writer bila tertarik pada tulisan untuk merek, SEO, dan copywriting.',
-      'Simpan karya terpilih dan tulis konteksnya agar portofolio mudah dipahami.',
-    ],
-    conclusionClosing: 'Lanjutkan membaca magang social media mahasiswa dan magang manajemen digital marketing untuk melihat peran lain yang dapat dipilih. Gambaran besar program tersedia pada artikel pilar magang mahasiswa ilmu komunikasi Malang.',
-    faqs: [
-      {
-        question: 'Apakah magang jurnalistik harus dari jurusan ilmu komunikasi?',
-        answer: 'Tidak harus. Kemampuan menulis, ketelitian, dan rasa ingin tahu lebih menentukan. Namun, mahasiswa ilmu komunikasi umumnya sudah mengenal dasar penulisan berita, etika, dan analisis media sehingga lebih mudah beradaptasi.',
-      },
-      {
-        question: 'Apakah content writer perlu menguasai SEO?',
-        answer: 'Pengetahuan dasar SEO sangat membantu content writer. Content writer perlu memahami kata kunci, maksud pencarian, struktur judul, dan cara menulis jawaban yang jelas, sehingga artikel lebih mudah ditemukan pembaca.',
-      },
-      {
-        question: 'Apakah tulisan hasil magang boleh dimasukkan ke portofolio?',
-        answer: 'Boleh, selama mahasiswa mendapat izin dari tempat magang dan tidak membuka informasi rahasia klien. Mahasiswa dapat menampilkan tulisan beserta penjelasan peran dan tujuannya.',
-      },
-      {
-        question: 'Bagaimana cara bertanya tentang magang penulisan di PixxelPro Digital?',
-        answer: 'Mahasiswa dapat menghubungi PixxelPro Digital melalui WhatsApp resmi, menyampaikan jurusan dan bidang penulisan yang diminati, lalu menanyakan ketersediaan posisi dan jadwal periode.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Magang Jurnalistik & Content Writer',
-      title: 'Tertarik Magang Jurnalistik atau Content Writer?',
-      desc: 'PixxelPro Digital membuka kesempatan magang penulisan bagi mahasiswa ilmu komunikasi dan jurusan terkait di Malang.',
-      btnLabel: 'Tanya Posisi Magang via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-33',
-    slug: 'magang-dkv-desain-konten-media-sosial',
-    title: 'Magang DKV dan Praktik Desain Konten Media Sosial di Malang',
-    metaTitle: 'Magang DKV Desain Konten Media Sosial di Malang',
-    excerpt: 'Pelajari proses desain konten media sosial saat magang DKV, dari brief, layout, carousel hingga evaluasi. Kenali kompetensi yang dibutuhkan.',
-    category: 'Panduan Magang',
-    categorySlug: 'panduan-magang',
-    date: '02 Desember 2026',
-    isoDate: '2026-12-02T12:00:00+07:00',
-    readTime: '11 menit baca',
-    featured: false,
-    image: '/images/blog/peserta-magang-dkv-rancang-konten-media-sosial-promosi.webp',
-    imageAlt: 'peserta-magang-dkv-rancang-konten-media-sosial-promosi',
-    secondImage: {
-      src: '/images/blog/tim-kreatif-tinjau-konsistensi-desain-carousel-identitas-visual.webp',
-      alt: 'tim-kreatif-tinjau-konsistensi-desain-carousel-identitas-visual',
-      caption: 'Tim kreatif meninjau konsistensi desain carousel dan identitas visual.',
-    },
-    readAlso: {
-      title: 'Cara Membangun Portofolio Desain Grafis Selama PKL DKV',
-      slug: 'portofolio-pkl-dkv-desain-grafis',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'magang DKV desain konten media sosial',
-      'magang desain konten media sosial',
-      'desain feed Instagram',
-      'praktik desain carousel',
-      'desain promosi digital',
-      'konten visual untuk UMKM',
-      'PixxelPro Digital',
-    ],
-    intro: 'Magang DKV desain konten media sosial melatih peserta menerjemahkan brief menjadi feed, carousel, dan materi promosi yang jelas serta konsisten.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Desain media sosial menggabungkan prinsip DKV dengan tujuan komunikasi digital.',
-          'Proses dimulai dari brief, pesan utama, konsep visual, layout, review, hingga ekspor.',
-          'Konsistensi merek, keterbacaan, hak cipta, dan akurasi informasi perlu diperhatikan.',
-        ],
-      },
-      {
-        heading: 'Mengapa desain konten media sosial relevan untuk peserta DKV?',
-        body: [
-          'Desain konten media sosial relevan bagi peserta DKV karena menggabungkan prinsip komunikasi visual dengan kebutuhan publikasi digital. Peserta perlu menyampaikan pesan secara cepat, konsisten, dan sesuai karakter audiens serta identitas merek.',
-          'Konten media sosial dapat berupa feed tunggal, carousel, story, sampul video, atau materi kampanye. Setiap format memiliki konteks dan ukuran yang berbeda. Desainer perlu memastikan pesan tetap terbaca pada layar ponsel dan elemen penting tidak tertutup antarmuka platform.',
-          'Desain konten juga mempertemukan DKV dengan strategi komunikasi. Sebelum membuat visual, peserta perlu mengetahui tujuan konten: memberi informasi, memperkenalkan produk, mengajak audiens melakukan tindakan, atau membangun konsistensi identitas merek.',
-        ],
-      },
-      {
-        heading: 'Bagaimana proses membuat desain konten media sosial?',
-        body: [
-          'Proses pembuatan desain konten media sosial dimulai dari memahami brief dan audiens, menyusun pesan, mengembangkan konsep visual, membuat layout, memeriksa desain, lalu menyiapkan file sesuai format publikasi.',
-          'Memahami tujuan dan audiens: Tanyakan siapa yang akan melihat konten, informasi apa yang harus diingat, dan tindakan apa yang diharapkan. Konten untuk edukasi membutuhkan struktur informasi yang berbeda dari konten promosi produk. Pemahaman audiens membantu menentukan bahasa visual dan tingkat detail.',
-          'Menyusun pesan utama: Pilih satu pesan utama agar desain tidak dipenuhi terlalu banyak informasi. Headline perlu jelas, sedangkan detail tambahan ditempatkan sebagai informasi pendukung. Jika materi memuat harga, tanggal, lokasi, atau syarat, periksa kembali akurasinya sebelum desain final.',
-        ],
-      },
-      {
-        heading: 'Mengembangkan konsep visual dan menyusun layout',
-        body: [
-          'Gunakan referensi untuk menentukan arah visual, bukan menyalin desain pihak lain. Tentukan palet warna, tipografi, gaya foto atau ilustrasi, serta elemen grafis yang sesuai identitas merek. Pastikan semua aset memiliki izin penggunaan.',
-          'Atur hierarki informasi, kontras, jarak, dan ruang kosong. Periksa desain dalam ukuran layar ponsel, bukan hanya pada monitor besar. Pastikan teks penting tidak terlalu kecil dan kontras warna cukup.',
-          'Ekspor sesuai format dan dimensi yang diminta. Beri nama file yang konsisten, simpan versi final, dan lakukan pemeriksaan ejaan. Jika konten terdiri atas beberapa slide, periksa kesinambungan alur dari awal sampai akhir.',
-        ],
-      },
-      {
-        heading: 'Apa perbedaan desain feed, carousel, story, dan banner?',
-        body: [
-          'Setiap format konten memiliki fungsi komunikasi yang berbeda. Feed tunggal cocok untuk satu pesan utama, carousel membantu menyampaikan informasi bertahap, story mendukung komunikasi singkat dan cepat, sedangkan banner website mengikuti kebutuhan tata letak halaman.',
-          'Feed tunggal perlu memiliki fokus visual yang kuat dan pesan ringkas. Elemen utama harus segera terlihat ketika audiens menggulir halaman. Hindari menumpuk terlalu banyak detail yang membuat informasi utama kehilangan penekanan.',
-          'Carousel dapat digunakan untuk panduan, edukasi, atau penjelasan berurutan. Slide pertama perlu memberi konteks, slide berikutnya menyampaikan satu gagasan per bagian, dan slide akhir dapat merangkum atau mengarahkan tindakan. Konsistensi grid dan gaya visual menjaga pengalaman membaca.',
-        ],
-      },
-      {
-        heading: 'Story, banner, dan konsistensi identitas merek',
-        body: [
-          'Format vertikal cocok untuk informasi singkat dan interaksi cepat. Pastikan elemen utama berada di area aman dan tidak tertutup tombol antarmuka. Gunakan teks seperlunya agar audiens dapat memahami pesan dalam waktu singkat.',
-          'Banner website perlu mempertimbangkan ukuran layar, ruang teks, dan hubungan visual dengan halaman tujuan. Pesan dan tombol ajakan harus jelas, sedangkan gambar pendukung tidak boleh mengganggu keterbacaan.',
-          'Konsistensi merek dibangun dengan penggunaan elemen visual yang terarah dan berulang. Palet warna, tipografi, gaya ilustrasi, bentuk, dan aturan logo perlu diterapkan secara konsisten tanpa membuat seluruh konten terlihat monoton.',
-        ],
-      },
-      {
-        heading: 'Bagaimana mengevaluasi kualitas desain konten media sosial?',
-        body: [
-          'Evaluasi desain perlu melihat keterbacaan, kejelasan pesan, konsistensi merek, ketepatan format, dan kesesuaian dengan brief. Jika data performa tersedia dan peserta diberi akses, metrik dapat menjadi bahan evaluasi tambahan, tetapi jangan mengklaim dampak tanpa bukti.',
-          'Lakukan pemeriksaan visual dengan melihat desain pada perangkat berbeda. Minta orang lain membaca pesan utama tanpa penjelasan tambahan. Jika mereka sulit memahami maksud desain, sederhanakan struktur atau perjelas hierarki.',
-          'Ketika membahas performa, bedakan kualitas desain dari faktor lain seperti waktu publikasi, kualitas caption, relevansi topik, dan karakter audiens. Desain merupakan salah satu bagian dari keseluruhan komunikasi digital, bukan satu-satunya penentu hasil.',
-        ],
-      },
-      {
-        heading: 'Apa yang perlu diperhatikan terkait hak cipta dan aset visual?',
-        body: [
-          'Peserta harus menggunakan foto, ilustrasi, font, ikon, dan template yang memiliki izin penggunaan sesuai kebutuhan. Aset yang ditemukan melalui pencarian internet tidak otomatis bebas digunakan untuk proyek komersial.',
-          'Simpan catatan sumber aset dan lisensinya jika diperlukan. Gunakan aset dari pustaka resmi, materi yang disediakan pemilik proyek, atau karya buatan sendiri. Jangan menghapus watermark atau mengklaim karya orang lain sebagai hasil pribadi.',
-          'Perhatikan pula kerahasiaan materi klien. Jangan mengunggah draft, kalender konten, data audiens, atau kampanye yang belum dipublikasikan tanpa persetujuan. Kebiasaan ini penting bagi peserta yang ingin bekerja di bidang kreatif dan pemasaran digital.',
-        ],
-      },
-    ],
-    conclusion: 'Desain konten media sosial merupakan salah satu ruang praktik yang relevan bagi siswa DKV karena membutuhkan kemampuan visual sekaligus pemahaman audiens.',
-    conclusionClosing: 'Peserta perlu bekerja berdasarkan brief, memeriksa keterbacaan, menjaga identitas merek, dan memastikan aset digunakan secara sah. PixxelPro Digital mencantumkan layout feed sosial media dan desain flyer digital promosi sebagai contoh aktivitas bidang DKV. Untuk memastikan kesesuaian program dengan kebutuhan sekolah, calon peserta dapat membaca halaman program PKL dan mengonfirmasi detail penempatan kepada tim PixxelPro.',
-    faqs: [
-      {
-        question: 'Apakah siswa DKV bisa magang membuat konten media sosial?',
-        answer: 'Bisa, jika ruang lingkup program dan kebutuhan penempatan mencakup desain konten. PixxelPro mencantumkan layout feed sosial media dan flyer digital sebagai contoh penugasan bidang DKV.',
-      },
-      {
-        question: 'Apa saja format desain konten yang perlu dipahami?',
-        answer: 'Peserta dapat mempelajari feed tunggal, carousel, story, sampul video, dan banner website. Setiap format perlu disesuaikan dengan tujuan, ukuran, dan kanal publikasi.',
-      },
-      {
-        question: 'Apakah desain konten harus selalu mengikuti tren?',
-        answer: 'Tidak. Tren dapat menjadi referensi, tetapi desain tetap harus sesuai identitas merek, kebutuhan audiens, keterbacaan, dan tujuan komunikasi.',
-      },
-      {
-        question: 'Bagaimana cara mengetahui desain sudah efektif?',
-        answer: 'Periksa apakah pesan utama mudah dipahami, informasi akurat, visual konsisten, dan format sesuai brief. Gunakan data performa hanya jika tersedia dan dapat diakses secara sah.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Magang DKV & Desain Konten',
-      title: 'Tertarik Magang DKV di Bidang Desain Konten Media Sosial?',
-      desc: 'PixxelPro Digital membuka kesempatan magang DKV untuk praktik desain feed, carousel, dan materi promosi digital.',
-      btnLabel: 'Tanya Posisi Magang via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-32',
-    slug: 'pkl-smk',
-    title: 'Program PKL SMK di PixxelPro Digital',
-    metaTitle: 'Tempat PKL SMK di Malang: Program Praktik & Cara Daftar',
-    excerpt: 'Cari tempat PKL SMK? Praktik langsung di bidang digital dengan pembimbingan. Melayani siswa Malang Raya & luar kota. Daftar sekarang!',
-    category: 'Panduan Magang',
-    categorySlug: 'panduan-magang',
-    date: '02 Desember 2026',
-    isoDate: '2026-12-02T10:00:00+07:00',
-    readTime: '8 menit baca',
-    featured: false,
-    image: '/images/blog/tempat-pkl-smk-praktik-bersama-pembimbing.webp',
-    imageAlt: 'tempat-pkl-smk-praktik-bersama-pembimbing',
-    secondImage: {
-      src: '/images/blog/pkl-smk-diskusi-rencana-proyek-2.webp',
-      alt: 'pkl-smk-diskusi-rencana-proyek',
-      caption: 'Siswa PKL SMK berdiskusi rencana proyek bersama pembimbing.',
-    },
-    readAlso: {
-      title: 'Program Magang PixxelPro Digital',
-      slug: 'program-magang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'tempat PKL SMK',
-      'PKL SMK Malang',
-      'praktik kerja lapangan',
-      'magang SMK',
-      'PixxelPro Digital',
-    ],
-    intro: 'Mencari tempat PKL SMK yang memberi pengalaman praktik langsung di bidang digital? PixxelPro Digital menyelenggarakan program PKL bagi siswa SMK dengan pembimbingan selama pelaksanaan. Program ini melayani siswa dari Malang Raya maupun luar kota.',
-    sections: [
-      {
-        heading: 'Mengenal Program PKL SMK',
-        body: [
-          'PKL atau Praktik Kerja Lapangan adalah kegiatan belajar di dunia kerja yang menjadi bagian dari pendidikan SMK. Di PixxelPro Digital, siswa mempraktikkan keterampilan dari jurusannya pada pekerjaan di bidang digital, seperti pengembangan website, digital marketing, dan multimedia.',
-          'Siswa tidak hanya mengamati, tetapi mengerjakan tugas dengan arahan pembimbing sehingga kegiatan PKL relevan dengan jurusan dan kebutuhan laporan sekolah.',
-          'Program ini terbuka bagi siswa dari Malang Raya dan luar kota. Sekolah yang mencari tempat PKL SMK di luar wilayah Malang tetap dapat berkonsultasi dengan tim.',
-        ],
-      },
-      {
-        heading: 'Siapa yang Dapat Mengikuti Program?',
-        body: [
-          'Program PKL ini diperuntukkan bagi siswa SMK yang akan melaksanakan PKL, terutama dari jurusan yang berkaitan dengan bidang digital seperti RPL dan DKV.',
-          'Untuk Siswa: Siswa dari jurusan lain yang tertarik pada dunia digital dapat menanyakan kesesuaian program langsung kepada tim sebelum mendaftar.',
-          'Untuk Sekolah: Guru pembimbing dan koordinator PKL dapat menghubungi tim untuk membahas kebutuhan, jadwal, dan ketentuan PKL di sekolah masing-masing.',
-        ],
-      },
-      {
-        heading: 'Kegiatan dan Proyek yang Dikerjakan',
-        body: [
-          'Kegiatan PKL disesuaikan dengan bidang kompetensi siswa. Secara umum, siswa melalui tahapan berikut.',
-          'Pengenalan Lingkungan Kerja: Siswa mengenal tim, alur kerja, dan aturan kerja sebelum mulai mengerjakan tugas.',
-          'Pengerjaan Tugas Sesuai Bidang: Siswa mengerjakan tugas yang berkaitan dengan jurusannya, misalnya membantu pembuatan website, menyiapkan konten promosi digital, atau merancang materi visual.',
-          'Evaluasi dan Dokumentasi: Hasil kerja ditinjau bersama pembimbing, lalu didokumentasikan untuk keperluan laporan PKL.',
-        ],
-      },
-      {
-        heading: 'Kompetensi yang Dikembangkan',
-        body: [
-          'Selain keterampilan teknis sesuai jurusan, PKL melatih kemampuan yang dibutuhkan di dunia kerja:',
-        ],
-        list: [
-          'Keterampilan teknis di bidang digital',
-          'Disiplin dan tanggung jawab dalam bekerja',
-          'Komunikasi dengan rekan kerja dan pembimbing',
-          'Kerja sama dalam tim',
-          'Penyusunan laporan dan dokumentasi kegiatan',
-        ],
-      },
-      {
-        heading: 'Alur Pelaksanaan dan Pembimbingan',
-        body: [
-          'Tahapan Pelaksanaan:',
-        ],
-        list: [
-          'Sekolah atau siswa menghubungi tim dan menyampaikan kebutuhan PKL.',
-          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
-          'Siswa mengikuti pengenalan lingkungan kerja dan pembagian tugas.',
-          'Siswa mengerjakan tugas dengan pembimbingan.',
-          'Siswa menyusun laporan dan mengikuti evaluasi di akhir PKL.',
-        ],
-        bodyAfter: [
-          'Pembimbingan: Siswa didampingi pembimbing yang memberi arahan tugas dan masukan atas hasil kerja. Guru pembimbing sekolah dapat berkoordinasi dengan tim untuk memantau perkembangan siswa.',
-          'Informasi Pelaksanaan: Jadwal dan lama PKL mengikuti ketentuan sekolah dan disepakati bersama tim sebelum PKL dimulai. Untuk informasi biaya, fasilitas, serta sertifikat atau surat keterangan PKL, silakan tanyakan langsung kepada tim PixxelPro Digital.',
-        ],
-      },
-      {
-        heading: 'Persyaratan dan Cara Pendaftaran',
-        body: [
-          'Persyaratan umumnya mengikuti ketentuan PKL dari sekolah, yaitu:',
-        ],
-        list: [
-          'Siswa SMK yang akan melaksanakan PKL',
-          'Surat pengantar atau permohonan PKL dari sekolah',
-          'Kesediaan mengikuti aturan kerja dan arahan pembimbing',
-        ],
-        bodyAfter: [
-          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat pendaftaran.',
-          'Cara Mendaftar: Siapkan persyaratan dari sekolah. Isi formulir pendaftaran atau hubungi tim melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim PixxelPro Digital. Ikuti arahan selanjutnya hingga jadwal PKL ditetapkan.',
-          'Sedang mencari tempat PKL SMK? Hubungi tim PixxelPro Digital sekarang melalui tombol pendaftaran atau WhatsApp di halaman ini.',
-        ],
-      },
-    ],
-    conclusion: 'Program PKL SMK di PixxelPro Digital memberikan pengalaman praktik langsung di bidang digital dengan pembimbingan dan dukungan dokumen.',
-    faqs: [
-      {
-        question: 'Jurusan SMK apa saja yang dapat mengikuti PKL?',
-        answer: 'Program ini ditujukan terutama bagi jurusan yang berkaitan dengan bidang digital, seperti RPL dan DKV. Jurusan lain dapat berkonsultasi dengan tim mengenai kesesuaiannya.',
-      },
-      {
-        question: 'Apakah PixxelPro Digital menerima siswa dari luar kota?',
-        answer: 'Ya. Program ini melayani siswa dari Malang Raya dan luar kota. Silakan berkonsultasi dengan tim sebelum mendaftar.',
-      },
-      {
-        question: 'Apa yang perlu disiapkan siswa sebelum PKL?',
-        answer: 'Siapkan surat pengantar dari sekolah, pahami jurusan dan bidang yang diminati, serta siapkan diri untuk mengikuti aturan kerja dan arahan pembimbing.',
-      },
-      {
-        question: 'Apakah siswa dari satu sekolah dapat mendaftar bersama?',
-        answer: 'Hal ini dapat dibahas langsung dengan tim PixxelPro Digital sesuai kebutuhan sekolah dan kesiapan pelaksanaan.',
-      },
-      {
-        question: 'Apakah siswa harus menyusun laporan PKL?',
-        answer: 'Sebagian besar sekolah mewajibkan laporan PKL. Kegiatan siswa dapat didokumentasikan sebagai bahan laporan sesuai ketentuan sekolah.',
-      },
-      {
-        question: 'Berapa biaya PKL dan apakah ada sertifikat?',
-        answer: 'Informasi biaya serta sertifikat atau surat keterangan PKL disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Program PKL SMK',
-      title: 'Cari Tempat PKL SMK di Malang? Daftar Sekarang!',
-      desc: 'Praktik langsung di bidang digital dengan pembimbingan. Terbuka untuk siswa SMK dari Malang Raya dan luar kota.',
-      btnLabel: 'Daftar PKL via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-31',
-    slug: 'pelatihan-jurnalistik-sekolah-siswa-guru',
-    title: 'Pelatihan Jurnalistik Sekolah untuk Siswa dan Guru',
-    metaTitle: 'Pelatihan Jurnalistik Sekolah untuk Siswa dan Guru',
-    excerpt: 'Pelatihan jurnalistik sekolah membekali siswa dan guru dengan teknik berita, wawancara, editing, dan etika media. Kenali dukungan digital PixxelPro Digital.',
-    category: 'Jurnalistik',
-    categorySlug: 'jurnalistik',
-    date: '02 Desember 2026',
-    isoDate: '2026-12-02T08:00:00+07:00',
-    readTime: '12 menit baca',
-    featured: false,
-    image: '/images/blog/pelatihan-jurnalistik-siswa-smk-di-pixxelpro-digital-malang.webp',
-    imageAlt: 'pelatihan-jurnalistik-siswa-smk-di-pixxelpro-digital-malang',
-    secondImage: {
-      src: '/images/blog/siswa-smk-presentasi-proyek-jurnalistik-di-pixxelpro-digital-malang.webp',
-      alt: 'siswa-smk-presentasi-proyek-jurnalistik-di-pixxelpro-digital-malang',
-      caption: 'Siswa SMK presentasi proyek jurnalistik di PixxelPro Digital Malang.',
-    },
-    readAlso: {
-      title: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
-      slug: 'publikasi-berita-kegiatan-sekolah',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'pelatihan jurnalistik sekolah',
-      'literasi media',
-      'reporter siswa',
-      'teknik wawancara',
-      'penulisan berita',
-      'editing',
-      'etika publikasi',
-      'PixxelPro Digital',
-    ],
-    intro: 'Pelatihan jurnalistik sekolah mengajarkan siswa dan guru mencari fakta, mewawancarai narasumber, menulis berita, menyunting, serta menerbitkan konten etis.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Pelatihan membangun keterampilan komunikasi dan literasi informasi.',
-          'Materi mencakup unsur berita, wawancara, penulisan, editing, dan etika.',
-          'Praktik liputan memberi pengalaman langsung dengan bimbingan guru.',
-          'Tim media sekolah membutuhkan pembagian peran dan prosedur publikasi.',
-        ],
-      },
-      {
-        heading: 'Apa manfaat pelatihan jurnalistik sekolah?',
-        body: [
-          'Pelatihan jurnalistik sekolah membantu peserta memahami cara mengolah informasi menjadi berita yang akurat, menarik, dan bertanggung jawab. Kegiatan ini mengembangkan keterampilan menulis, bertanya, mengamati, bekerja sama, serta berpikir kritis.',
-          'Siswa belajar membedakan fakta dan opini, mengenali sumber, serta menyusun informasi secara runtut. Keterampilan tersebut dapat digunakan dalam majalah sekolah, website, buletin, laporan kegiatan, dan proyek pembelajaran lintas mata pelajaran.',
-          'Guru memperoleh metode untuk membimbing siswa melakukan liputan secara aman dan terstruktur. Pelatihan juga dapat memperkuat budaya dokumentasi sekolah, asalkan publikasi tidak mengabaikan privasi atau menjadikan siswa sebagai alat promosi tanpa persetujuan.',
-        ],
-      },
-      {
-        heading: 'Materi apa saja yang perlu dipelajari peserta?',
-        body: [
-          'Materi pelatihan jurnalistik sekolah sebaiknya menggabungkan dasar teori dengan praktik sederhana. Peserta perlu memahami unsur berita, sumber informasi, wawancara, penulisan, editing, dan etika publikasi.',
-          'Materi dasar meliputi siapa, apa, kapan, di mana, mengapa, dan bagaimana suatu peristiwa terjadi. Peserta belajar memilih fakta utama, menulis judul yang jelas, serta membuat paragraf pembuka yang langsung menjawab inti berita.',
-          'Materi lanjutan dapat mencakup teknik observasi, penulisan caption, fotografi jurnalistik, pemeriksaan fakta, pengelolaan website, dan distribusi konten. Materi dipilih sesuai tingkat pengalaman peserta dan fasilitas sekolah.',
-        ],
-      },
-      {
-        heading: 'Bagaimana mengajarkan teknik wawancara kepada siswa?',
-        body: [
-          'Teknik wawancara dapat diajarkan melalui latihan menyusun pertanyaan, mendengarkan jawaban, mencatat informasi, dan melakukan konfirmasi. Siswa perlu memahami bahwa wawancara adalah proses mencari keterangan, bukan sekadar mengumpulkan kutipan.',
-          'Mulailah dengan topik yang dekat dengan lingkungan sekolah, seperti kegiatan kelas atau program ekstrakurikuler. Siswa membuat daftar pertanyaan terbuka yang mendorong narasumber menjelaskan tujuan, proses, dan pengalaman.',
-          'Setelah latihan, siswa menyusun ringkasan jawaban dan memeriksa kembali informasi penting. Guru dapat memberi umpan balik pada ketepatan pertanyaan, kesopanan, dan kemampuan menjaga konteks kutipan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana praktik menulis berita dalam pelatihan?',
-        body: [
-          'Praktik menulis berita membantu peserta menerapkan materi dengan mengolah peristiwa nyata menjadi naskah singkat. Latihan sebaiknya memiliki tujuan jelas dan kesempatan revisi.',
-          'Peserta dapat melakukan liputan kegiatan sekolah yang telah mendapat izin. Mereka mengumpulkan fakta dasar, mencatat kutipan, memilih foto, lalu menulis berita dengan struktur informasi utama di awal dan detail setelahnya.',
-          'Guru atau editor siswa memeriksa fakta, alur, ejaan, dan kelengkapan konteks. Naskah yang belum siap tidak harus langsung diterbitkan. Proses revisi menjadi bagian penting pembelajaran agar peserta memahami standar kualitas.',
-        ],
-      },
-      {
-        heading: 'Bagaimana membentuk tim jurnalistik sekolah?',
-        body: [
-          'Tim jurnalistik sekolah membutuhkan pembagian peran, jadwal kerja, panduan editorial, dan jalur persetujuan. Struktur sederhana membantu siswa bekerja teratur tanpa membuat kegiatan terasa seperti beban administratif.',
-          'Peran dapat mencakup reporter, fotografer, editor, pengelola website, dan koordinator liputan. Pada tim kecil, satu siswa dapat memegang lebih dari satu tugas dengan pendampingan. Guru pembina bertanggung jawab memastikan kegiatan sesuai kebijakan sekolah.',
-          'Buat kalender liputan berdasarkan agenda sekolah dan topik edukatif. Setiap artikel memiliki penanggung jawab dan status kerja, seperti bahan terkumpul, penulisan, editing, persetujuan, dan terbit. Catatan tersebut membantu tim mengelola tenggat.',
-        ],
-      },
-      {
-        heading: 'Apa etika yang harus dipahami reporter siswa?',
-        body: [
-          'Reporter siswa harus menghormati privasi, meminta izin, menyampaikan informasi secara akurat, dan menghindari tindakan yang merugikan pihak lain. Etika menjadi dasar setiap proses liputan.',
-          'Siswa tidak boleh mengarang kutipan, mengubah fakta, menyebarkan rumor, atau memotret situasi pribadi tanpa izin. Informasi tentang teman sekolah harus ditangani secara hati-hati, terutama jika menyangkut data pribadi atau kondisi sensitif.',
-          'Guru pembina perlu menetapkan prosedur ketika siswa menemukan informasi yang berisiko atau belum terverifikasi. Reporter dapat diarahkan untuk menghentikan publikasi dan meminta bantuan orang dewasa yang bertanggung jawab.',
-        ],
-      },
-      {
-        heading: 'Bagaimana mengukur keberhasilan pelatihan jurnalistik?',
-        body: [
-          'Keberhasilan pelatihan dapat dinilai dari peningkatan keterampilan peserta dan kualitas hasil praktik, bukan hanya jumlah artikel yang diterbitkan. Penilaian perlu sesuai tujuan pembelajaran.',
-          'Gunakan rubrik sederhana yang memeriksa ketepatan fakta, kelengkapan unsur berita, struktur, bahasa, kutipan, dan etika. Bandingkan tugas awal dengan tugas akhir untuk melihat perkembangan peserta.',
-          'Umpan balik sebaiknya spesifik dan membangun. Tunjukkan bagian yang sudah kuat serta hal yang perlu diperbaiki. Sekolah juga dapat menilai konsistensi tim, kerja sama, dan kemampuan mengikuti proses editorial.',
-        ],
-      },
-      {
-        heading: 'Jurnalistik sekolah di era informasi digital',
-        body: [
-          'Jurnalistik sekolah membantu siswa menghadapi arus informasi digital dengan kebiasaan memeriksa sumber dan menyampaikan fakta. Keterampilan ini relevan saat siswa membaca, membuat, dan membagikan konten di internet.',
-          'APJII mencatat penetrasi internet Indonesia sebesar 80,66 persen pada 2025. Angka tersebut memperlihatkan luasnya penggunaan internet, sekaligus menegaskan pentingnya pendidikan literasi media dan tanggung jawab dalam publikasi digital.',
-          'Pelatihan perlu menjelaskan bahwa konten yang cepat dibagikan belum tentu benar. Peserta harus memeriksa sumber, tanggal, konteks, dan bukti sebelum menyebarkan informasi. Sekolah dapat menggunakan latihan analisis berita untuk membangun kebiasaan tersebut.',
-        ],
-      },
-      {
-        heading: 'Pelatihan jurnalistik sekolah di Malang',
-        body: [
-          'Sekolah di Malang dapat menyelenggarakan pelatihan jurnalistik melalui ekstrakurikuler, kegiatan pengembangan diri, atau kerja sama dengan praktisi komunikasi. Materi dapat disesuaikan dengan kebutuhan tim media dan fasilitas sekolah.',
-          'Wilayah Jawa memiliki penetrasi internet 84,69 persen menurut APJII pada 2025. Kondisi ini membuat keterampilan publikasi digital relevan, tetapi pelatihan tetap perlu memperhatikan akses perangkat, koneksi, dan kemampuan peserta yang beragam.',
-          'Sekolah dapat mengembangkan kolaborasi dengan penyedia layanan digital untuk mengenalkan alur kerja konten dan website. PixxelPro Digital dapat dihubungi melalui kanal resminya untuk konsultasi kebutuhan digital serta memperoleh informasi terbaru mengenai kesempatan magang atau pengalaman praktik.',
-        ],
-      },
-    ],
-    conclusion: 'Pelatihan jurnalistik sekolah membangun keterampilan mencari fakta, menulis, wawancara, editing, dan literasi media.',
-    conclusionClosing: 'Praktik yang aman membutuhkan pembina, pembagian peran, rubrik penilaian, dan prosedur persetujuan. Untuk kebutuhan pengembangan konten digital atau informasi tempat magang, sekolah dan siswa dapat menghubungi kanal resmi PixxelPro Digital.',
-    faqs: [
-      {
-        question: 'Apakah pelatihan jurnalistik cocok untuk pemula?',
-        answer: 'Ya. Materi dapat dimulai dari unsur berita, observasi, wawancara dasar, dan latihan menulis singkat dengan pendampingan.',
-      },
-      {
-        question: 'Apakah siswa harus langsung menerbitkan berita?',
-        answer: 'Tidak. Siswa dapat berlatih dan merevisi naskah terlebih dahulu. Publikasi dilakukan setelah fakta, izin, dan standar sekolah terpenuhi.',
-      },
-      {
-        question: 'Siapa yang sebaiknya menjadi pembina jurnalistik sekolah?',
-        answer: 'Guru atau staf yang mampu membimbing penulisan, etika, dan proses publikasi dapat menjadi pembina, dengan dukungan pihak sekolah.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Pelatihan Jurnalistik Sekolah',
-      title: 'Ingin Mengembangkan Tim Jurnalistik di Sekolah Anda?',
-      desc: 'PixxelPro Digital membantu sekolah di Malang membangun kemampuan jurnalistik siswa dan guru dengan pendampingan konten digital.',
-      btnLabel: 'Konsultasi Konten via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
-    },
-  },
-  {
-    id: 'post-30',
-    slug: 'program-magang',
-    title: 'Program Magang PixxelPro Digital',
-    metaTitle: 'Tempat Magang Malang: Daftar PKL, Prakerin & Internship',
-    excerpt: 'Cari tempat magang Malang? Pilih PKL, Prakerin, Magang Industri, atau Internship sesuai kompetensi. Melayani Malang Raya & luar kota.',
-    category: 'Panduan Magang',
-    categorySlug: 'panduan-magang',
-    date: '01 Desember 2026',
-    isoDate: '2026-12-01T12:00:00+07:00',
-    readTime: '8 menit baca',
-    featured: true,
-    image: '/images/blog/tempat-magang-malang-peserta-diskusi.webp',
-    imageAlt: 'tempat-magang-malang-peserta-diskusi',
-    secondImage: {
-      src: '/images/blog/program-magang-pilihan-kompetensi-2.webp',
-      alt: 'program-magang-pilihan-kompetensi',
-      caption: 'Peserta magang memilih program berdasarkan kompetensi dan jurusan.',
-    },
-    readAlso: {
-      title: 'Program Magang Digital Marketing di PixxelPro Digital',
-      slug: 'magang-digital-marketing',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'tempat magang Malang',
-      'PKL',
-      'prakerin',
-      'magang industri',
-      'internship',
-      'PixxelPro Digital',
-    ],
-    intro: 'Mencari tempat magang Malang yang sesuai dengan bidang dan kebutuhan Anda? PixxelPro Digital menyediakan program magang di bidang digital, mulai dari PKL, prakerin, magang industri, hingga internship. Program ini melayani siswa SMK, mahasiswa, serta sekolah dan kampus dari Malang Raya maupun luar kota.',
-    sections: [
-      {
-        heading: 'Ringkasan Program Magang di PixxelPro Digital',
-        body: [
-          'Istilah PKL, prakerin, magang industri, dan internship sering dipakai bergantian karena sama-sama berarti belajar langsung di dunia kerja. Perbedaannya biasanya terletak pada jenjang pendidikan peserta dan istilah yang dipakai oleh sekolah atau kampus.',
-          'PKL (Praktik Kerja Lapangan): PKL umumnya diikuti siswa SMK sebagai bagian dari kurikulum. Peserta menerapkan keterampilan dari jurusannya dalam kegiatan kerja di bidang digital dengan arahan pembimbing.',
-          'Prakerin (Praktik Kerja Industri): Prakerin adalah sebutan lain yang dipakai sejumlah sekolah untuk praktik kerja di dunia usaha dan industri. Pelaksanaannya serupa dengan PKL, yaitu belajar langsung sambil dibimbing.',
-          'Magang Industri: Magang industri cocok bagi peserta yang ingin mengenal alur kerja di lingkungan industri digital, baik dari SMK maupun perguruan tinggi, sesuai ketentuan sekolah atau kampus masing-masing.',
-          'Internship: Internship adalah istilah magang yang banyak dipakai mahasiswa dan lulusan baru untuk menambah pengalaman kerja dan memperkuat portofolio.',
-        ],
-      },
-      {
-        heading: 'Pilihan Program Berdasarkan Kompetensi',
-        body: [
-          'Program magang dikelompokkan berdasarkan bidang kompetensi, sehingga peserta dapat memilih yang paling sesuai dengan jurusan dan tujuan belajarnya.',
-          'Pengembangan Website: PKL RPL dan Magang Web Developer â€” Cocok bagi siswa jurusan RPL dan mahasiswa yang ingin belajar membuat website melalui proyek, mulai dari perancangan tampilan hingga pengujian hasil.',
-          'Digital Marketing â€” Cocok bagi peserta yang tertarik pada pembuatan konten, pengelolaan media sosial, dan strategi promosi digital.',
-          'Multimedia: PKL DKV dan Magang Jurnalistik â€” Cocok bagi siswa DKV dan peserta yang tertarik pada desain visual, produksi konten kreatif, serta penulisan jurnalistik.',
-          'Informasi lengkap tiap program, termasuk kegiatan dan persyaratannya, dapat Anda tanyakan langsung kepada tim PixxelPro Digital.',
-        ],
-      },
-      {
-        heading: 'Siapa yang Cocok Mengikuti Program Magang?',
-        body: [
-          'Siswa SMK: Siswa yang akan melaksanakan PKL atau prakerin dan ingin berpraktik di bidang digital sesuai jurusannya.',
-          'Mahasiswa: Mahasiswa yang membutuhkan tempat magang atau internship untuk menambah pengalaman, menyusun laporan, dan membangun portofolio.',
-          'Sekolah dan Kampus: Guru pembimbing, koordinator PKL, maupun koordinator magang kampus yang sedang mencari mitra tempat magang untuk peserta didiknya.',
-        ],
-      },
-      {
-        heading: 'Tips Memilih Tempat Magang di Malang',
-        body: [
-          'Sebelum menentukan pilihan, pertimbangkan hal-hal berikut:',
-        ],
-        list: [
-          'Kesesuaian program dengan jurusan dan kompetensi yang ingin dikembangkan',
-          'Kejelasan kegiatan yang akan dikerjakan selama magang',
-          'Adanya pembimbingan dan masukan atas hasil kerja',
-          'Kesesuaian jadwal dengan ketentuan sekolah atau kampus',
-          'Hasil yang dapat dibawa pulang, seperti laporan dan portofolio',
-        ],
-      },
-      {
-        heading: 'Alur Umum dan Cara Mendaftar',
-        body: [],
-        list: [
-          'Tentukan program yang sesuai dengan jurusan dan tujuan Anda.',
-          'Siapkan persyaratan dari sekolah atau kampus.',
-          'Hubungi tim PixxelPro Digital melalui formulir pendaftaran atau WhatsApp yang tersedia di halaman ini.',
-          'Tunggu konfirmasi dan arahan pelaksanaan dari tim.',
-        ],
-        bodyAfter: [
-          'Siap mencari tempat magang di Malang? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
-        ],
-      },
-    ],
-    conclusion: 'PixxelPro Digital menyediakan program magang di bidang digital untuk siswa SMK dan mahasiswa, mulai dari PKL, prakerin, magang industri, hingga internship.',
-    faqs: [
-      {
-        question: 'Apa perbedaan PKL, prakerin, magang industri, dan internship?',
-        answer: 'Keempatnya merujuk pada kegiatan belajar di dunia kerja. PKL dan prakerin umumnya dipakai di SMK, sedangkan magang industri dan internship lebih sering dipakai di perguruan tinggi dan dunia profesional.',
-      },
-      {
-        question: 'Apakah PixxelPro Digital menerima peserta dari luar kota?',
-        answer: 'Ya. PixxelPro Digital melayani peserta dari Malang Raya dan luar kota. Peserta dari luar kota dapat berkonsultasi dengan tim sebelum mendaftar.',
-      },
-      {
-        question: 'Program mana yang cocok untuk saya?',
-        answer: 'Pilihlah berdasarkan jurusan dan minat Anda, misalnya pengembangan website, digital marketing, atau multimedia. Jika masih ragu, tim PixxelPro Digital siap membantu menentukan program yang sesuai.',
-      },
-      {
-        question: 'Berapa lama durasi magang?',
-        answer: 'Durasi mengikuti ketentuan sekolah atau kampus masing-masing dan dibahas bersama tim sebelum program dimulai.',
-      },
-      {
-        question: 'Apakah ada biaya dan sertifikat?',
-        answer: 'Informasi biaya serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Program Magang PixxelPro Digital',
-      title: 'Cari Tempat Magang di Malang? Daftar Sekarang!',
-      desc: 'PKL, Prakerin, Magang Industri, atau Internship di bidang digital. Terbuka untuk siswa SMK dan mahasiswa.',
-      btnLabel: 'Tanya Kuota & Posisi Magang',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-
-  {
-    id: 'post-29',
-    slug: 'magang-mahasiswa',
-    title: 'Program Magang Mahasiswa di PixxelPro Digital',
-    metaTitle: 'Magang Mahasiswa Web Developer: Program & Cara Mendaftar',
-    excerpt: 'Magang mahasiswa web developer dengan proyek website dan pembimbingan. Melayani kampus Malang Raya & luar kota. Lihat syarat & cara daftar.',
-    category: 'Internship Mahasiswa',
-    categorySlug: 'internship-mahasiswa',
-    date: '01 Desember 2026',
-    isoDate: '2026-12-01T10:00:00+07:00',
-    readTime: '8 menit baca',
-    featured: false,
-    image: '/images/blog/magang-web-developer-mahasiswa-kode-website.webp',
-    imageAlt: 'magang-web-developer-mahasiswa-kode-website',
-    secondImage: {
-      src: '/images/blog/magang-mahasiswa-presentasi-prototipe-2.webp',
-      alt: 'magang-mahasiswa-presentasi-prototipe',
-      caption: 'Mahasiswa magang mempresentasikan prototipe proyek website.',
-    },
-    readAlso: {
-      title: 'Program Magang PixxelPro Digital',
-      slug: 'program-magang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'magang mahasiswa',
-      'magang web developer mahasiswa',
-      'magang web developer',
-      'proyek website',
-      'PixxelPro Digital',
-    ],
-    intro: 'Mencari tempat magang mahasiswa yang memberi pengalaman langsung di bidang digital? PixxelPro Digital menyelenggarakan program magang mahasiswa dengan fokus pada pengembangan website, termasuk magang web developer mahasiswa. Program ini melayani mahasiswa dari kampus di Malang Raya maupun luar kota.',
-    sections: [
-      {
-        heading: 'Mengenal Program Magang Mahasiswa',
-        body: [
-          'Program magang mahasiswa di PixxelPro Digital memberi kesempatan belajar di lingkungan kerja digital sambil menerapkan ilmu dari bangku kuliah. Pada jalur magang web developer, peserta terlibat dalam pengerjaan proyek website bersama pembimbing.',
-          'Bagi mahasiswa yang mencari magang web developer untuk menambah pengalaman, menyusun laporan magang, dan membangun portofolio, program ini menjadi tempat belajar sambil praktik.',
-        ],
-      },
-      {
-        heading: 'Siapa yang Dapat Mengikuti Program?',
-        body: [
-          'Program ini ditujukan bagi mahasiswa yang membutuhkan tempat magang di bidang pengembangan website, terutama dari program studi teknologi informasi, seperti Informatika, Sistem Informasi, dan Teknik Komputer.',
-          'Untuk Mahasiswa: Mahasiswa dari program studi lain yang tertarik pada pengembangan website dapat menanyakan kesesuaian program langsung kepada tim sebelum mendaftar.',
-          'Untuk Kampus: Koordinator magang atau dosen pembimbing dapat menghubungi tim PixxelPro Digital untuk membahas kebutuhan magang dan koordinasi pelaksanaan.',
-        ],
-      },
-      {
-        heading: 'Kegiatan dan Proyek yang Dikerjakan',
-        body: [
-          'Selama magang web developer, mahasiswa mengerjakan proyek website dengan arahan pembimbing. Secara umum, kegiatan mencakup tahapan berikut.',
-          'Analisis Kebutuhan dan Rancangan: Mahasiswa memahami tujuan proyek, lalu menyusun struktur halaman dan rancangan antarmuka website.',
-          'Pengembangan Website: Rancangan dikembangkan menjadi halaman website yang berfungsi, dengan memanfaatkan keterampilan pemrograman yang dipelajari di perkuliahan.',
-          'Pengujian dan Peningkatan Kualitas: Hasil pekerjaan diuji, diperiksa kesalahannya, dan ditingkatkan agar website nyaman digunakan di berbagai perangkat.',
-          'Dokumentasi dan Presentasi Hasil: Mahasiswa mendokumentasikan pekerjaannya dan memaparkan hasilnya sebagai bahan laporan magang dan portofolio.',
-        ],
-      },
-      {
-        heading: 'Kompetensi yang Dikembangkan',
-        body: [
-          'Magang web developer melatih kompetensi yang relevan dengan karier di bidang teknologi:',
-        ],
-        list: [
-          'Pengembangan tampilan dan fungsi website',
-          'Penerapan logika pemrograman pada proyek',
-          'Pengujian dan perbaikan kualitas hasil kerja',
-          'Penyusunan dokumentasi teknis dan laporan magang',
-          'Komunikasi, kerja tim, dan manajemen waktu',
-        ],
-        bodyAfter: [
-          'Hasil pekerjaan selama magang dapat menjadi bahan portofolio saat melamar pekerjaan atau magang berikutnya.',
-        ],
-      },
-      {
-        heading: 'Alur Pelaksanaan dan Pembimbingan',
-        body: [
-          'Tahapan Pelaksanaan:',
-        ],
-        list: [
-          'Mahasiswa atau kampus menghubungi tim dan menyampaikan kebutuhan magang.',
-          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
-          'Peserta mengikuti pengenalan program dan pembagian tugas proyek.',
-          'Peserta mengerjakan proyek website dengan pembimbingan.',
-          'Peserta menyusun laporan magang dan mengikuti evaluasi akhir.',
-        ],
-        bodyAfter: [
-          'Pembimbingan: Peserta didampingi pembimbing yang mengarahkan pengerjaan proyek dan memberi masukan. Dosen pembimbing dari kampus dapat berkoordinasi dengan tim mengenai perkembangan mahasiswa.',
-          'Informasi Pelaksanaan: Durasi dan jadwal magang mengikuti ketentuan kampus dan disepakati bersama tim sebelum program dimulai. Informasi mengenai lokasi pelaksanaan, biaya, serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim saat konsultasi pendaftaran.',
-        ],
-      },
-      {
-        heading: 'Persyaratan dan Cara Pendaftaran',
-        body: [
-          'Persyaratan umumnya mengikuti ketentuan magang dari kampus, yaitu:',
-        ],
-        list: [
-          'Mahasiswa aktif dari perguruan tinggi',
-          'Surat pengantar atau permohonan magang dari kampus',
-          'Data diri dan, bila ada, contoh karya atau portofolio',
-          'Kesediaan mengikuti arahan pembimbing dan jadwal pelaksanaan',
-        ],
-        bodyAfter: [
-          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat Anda mendaftar atau berkonsultasi.',
-          'Cara Mendaftar: Siapkan persyaratan dari kampus. Isi formulir pendaftaran atau hubungi tim PixxelPro Digital melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim. Ikuti arahan selanjutnya hingga jadwal magang ditetapkan.',
-          'Siap memulai magang mahasiswa? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
-        ],
-      },
-    ],
-    conclusion: 'Program magang mahasiswa di PixxelPro Digital memberikan pengalaman langsung mengerjakan proyek website dengan pembimbingan dan dukungan dokumen.',
-    faqs: [
-      {
-        question: 'Apakah harus bisa coding untuk mengikuti magang web developer?',
-        answer: 'Pemahaman dasar pemrograman dari perkuliahan sangat membantu. Jika Anda ragu dengan kemampuan awal, konsultasikan dengan tim PixxelPro Digital sebelum mendaftar.',
-      },
-      {
-        question: 'Program studi apa saja yang dapat mendaftar?',
-        answer: 'Program ini terutama ditujukan bagi mahasiswa teknologi informasi. Mahasiswa dari program studi lain dapat berkonsultasi mengenai kesesuaian program.',
-      },
-      {
-        question: 'Apakah PixxelPro Digital menerima mahasiswa dari luar kota?',
-        answer: 'Ya. PixxelPro Digital melayani mahasiswa dari kampus di Malang Raya dan luar kota. Silakan berkonsultasi dengan tim sebelum mendaftar.',
-      },
-      {
-        question: 'Apa yang didapat setelah menyelesaikan magang?',
-        answer: 'Peserta memperoleh pengalaman mengerjakan proyek website serta bahan untuk laporan magang dan portofolio. Informasi sertifikat atau surat keterangan disampaikan oleh tim.',
-      },
-      {
-        question: 'Berapa lama durasi dan biaya magang?',
-        answer: 'Durasi mengikuti ketentuan kampus, sedangkan informasi biaya disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Program Magang Mahasiswa',
-      title: 'Siap Memulai Magang Web Developer di PixxelPro Digital?',
-      desc: 'Kerjakan proyek website nyata dengan pembimbingan. Terbuka untuk mahasiswa dari Malang Raya dan luar kota.',
-      btnLabel: 'Daftar Magang via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-28',
-    slug: 'magang-digital-marketing',
-    title: 'Program Magang Digital Marketing di PixxelPro Digital',
-    metaTitle: 'Magang Digital Marketing: Praktik Langsung & Cara Daftar',
-    excerpt: 'Magang digital marketing untuk mahasiswa & siswa SMK: praktik konten, media sosial, dan analisis dengan pembimbingan. Daftar sekarang!',
-    category: 'Panduan Magang',
-    categorySlug: 'panduan-magang',
-    date: '01 Desember 2026',
-    isoDate: '2026-12-01T08:00:00+07:00',
-    readTime: '8 menit baca',
-    featured: false,
-    image: '/images/blog/magang-digital-marketing-analisis-performa.webp',
-    imageAlt: 'magang-digital-marketing-analisis-performa',
-    secondImage: {
-      src: '/images/blog/magang-digital-marketing-rencana-konten-2.webp',
-      alt: 'magang-digital-marketing-rencana-konten',
-      caption: 'Peserta magang digital marketing menyusun rencana konten promosi.',
-    },
-    readAlso: {
-      title: 'Program Magang PixxelPro Digital',
-      slug: 'program-magang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'magang digital marketing',
-      'perencanaan konten',
-      'media sosial',
-      'SEO',
-      'analisis performa',
-      'PixxelPro Digital',
-    ],
-    intro: 'Ingin belajar strategi promosi digital langsung dari praktiknya? PixxelPro Digital menyelenggarakan program magang digital marketing bagi mahasiswa dan siswa SMK yang tertarik pada konten, media sosial, dan promosi online. Program ini melayani peserta dari Malang Raya maupun luar kota.',
-    sections: [
-      {
-        heading: 'Mengenal Program Magang Digital Marketing',
-        body: [
-          'Digital marketing adalah kegiatan memasarkan produk, layanan, atau merek melalui kanal digital seperti website, media sosial, dan mesin pencari. Dalam program magang digital marketing di PixxelPro Digital, peserta belajar menjalankan kegiatan tersebut dengan pembimbingan.',
-          'Program ini cocok bagi peserta yang ingin memahami cara kerja promosi digital, sekaligus membangun pengalaman dan portofolio di bidang pemasaran online.',
-        ],
-      },
-      {
-        heading: 'Siapa yang Dapat Mengikuti Program?',
-        body: [
-          'Program ini terbuka bagi mahasiswa dan siswa SMK yang tertarik pada pemasaran digital, pembuatan konten, dan analisis performa promosi online.',
-          'Untuk Mahasiswa dan Siswa SMK: Peserta dari berbagai jurusan, misalnya bisnis, komunikasi, desain, atau teknologi informasi, dapat berkonsultasi dengan tim untuk memastikan kesesuaian program dengan kebutuhan magang.',
-          'Untuk Sekolah dan Kampus: Guru pembimbing, dosen pembimbing, atau koordinator magang dapat menghubungi tim untuk membahas kebutuhan dan ketentuan pelaksanaan.',
-        ],
-      },
-      {
-        heading: 'Kegiatan dan Proyek yang Dikerjakan',
-        body: [
-          'Kegiatan magang digital marketing umumnya mengikuti siklus promosi digital berikut.',
-          'Perencanaan Konten: Peserta mempelajari target audiens, menentukan tema, dan menyusun rencana konten promosi.',
-          'Pembuatan dan Publikasi Konten: Peserta membuat materi promosi, seperti teks dan visual untuk media sosial atau website, lalu mempublikasikannya sesuai arahan pembimbing.',
-          'Dasar Optimasi Mesin Pencari (SEO): Peserta mengenal dasar SEO, yaitu cara membuat konten lebih mudah ditemukan oleh orang yang mencari informasi di mesin pencari.',
-          'Analisis Performa: Peserta membaca data performa konten, seperti jangkauan dan interaksi, lalu menarik kesimpulan untuk perbaikan strategi berikutnya.',
-        ],
-      },
-      {
-        heading: 'Kompetensi yang Dikembangkan',
-        body: [
-          'Magang digital marketing melatih kompetensi yang dibutuhkan di dunia pemasaran online:',
-        ],
-        list: [
-          'Perencanaan dan pembuatan konten promosi',
-          'Pengelolaan media sosial secara terarah',
-          'Pemahaman dasar SEO dan perilaku pencari informasi',
-          'Membaca data dan menyusun ringkasan performa',
-          'Komunikasi dan kerja sama tim kreatif',
-        ],
-      },
-      {
-        heading: 'Alur Pelaksanaan dan Pembimbingan',
-        body: [
-          'Tahapan Pelaksanaan:',
-        ],
-        list: [
-          'Peserta atau institusi menghubungi tim dan menyampaikan kebutuhan magang.',
-          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
-          'Peserta mengikuti pengenalan program dan pembagian tugas.',
-          'Peserta menjalankan kegiatan digital marketing dengan pembimbingan.',
-          'Peserta menyusun laporan dan mengikuti evaluasi di akhir program.',
-        ],
-        bodyAfter: [
-          'Pembimbingan: Pembimbing memberi arahan tugas, meninjau hasil konten, dan memberi masukan agar peserta terus berkembang. Pembimbing dari sekolah atau kampus dapat berkoordinasi dengan tim mengenai perkembangan peserta.',
-          'Informasi Pelaksanaan: Durasi dan jadwal magang mengikuti ketentuan sekolah atau kampus dan dibahas bersama tim sebelum program dimulai. Informasi biaya, fasilitas, serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim saat konsultasi pendaftaran.',
-        ],
-      },
-      {
-        heading: 'Persyaratan dan Cara Pendaftaran',
-        body: [
-          'Persyaratan umumnya mengikuti ketentuan magang dari sekolah atau kampus, yaitu:',
-        ],
-        list: [
-          'Mahasiswa atau siswa SMK yang akan melaksanakan magang',
-          'Surat pengantar atau permohonan magang dari sekolah atau kampus',
-          'Ketertarikan pada konten dan promosi digital',
-          'Kesediaan mengikuti arahan pembimbing dan jadwal pelaksanaan',
-        ],
-        bodyAfter: [
-          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat Anda mendaftar atau berkonsultasi.',
-          'Cara Mendaftar: Siapkan persyaratan dari sekolah atau kampus. Isi formulir pendaftaran atau hubungi tim PixxelPro Digital melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim. Ikuti arahan selanjutnya hingga jadwal magang ditetapkan.',
-          'Tertarik magang digital marketing? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
-        ],
-      },
-    ],
-    conclusion: 'Program magang digital marketing di PixxelPro Digital melatih peserta dengan praktik langsung di bidang konten, media sosial, SEO, dan analisis performa.',
-    faqs: [
-      {
-        question: 'Apakah harus punya pengalaman digital marketing sebelumnya?',
-        answer: 'Tidak harus. Ketertarikan dan kemauan belajar menjadi modal penting. Jika Anda ragu dengan kemampuan awal, konsultasikan dengan tim sebelum mendaftar.',
-      },
-      {
-        question: 'Apakah siswa SMK dapat mengikuti magang digital marketing?',
-        answer: 'Program ini terbuka bagi mahasiswa dan siswa SMK. Silakan konsultasikan kesesuaian jurusan Anda dengan tim PixxelPro Digital.',
-      },
-      {
-        question: 'Apakah PixxelPro Digital menerima peserta dari luar kota?',
-        answer: 'Ya. PixxelPro Digital melayani peserta dari Malang Raya dan luar kota. Peserta dari luar kota dapat berkonsultasi dengan tim sebelum mendaftar.',
-      },
-      {
-        question: 'Apa yang dapat dibawa pulang setelah magang?',
-        answer: 'Peserta memperoleh pengalaman praktik promosi digital serta bahan untuk laporan magang dan portofolio, seperti contoh konten yang pernah dikerjakan.',
-      },
-      {
-        question: 'Berapa durasi, biaya, dan apakah ada sertifikat?',
-        answer: 'Durasi mengikuti ketentuan sekolah atau kampus. Informasi biaya serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Program Magang Digital Marketing',
-      title: 'Tertarik Magang Digital Marketing di PixxelPro Digital?',
-      desc: 'Belajar konten, media sosial, SEO, dan analisis performa dengan pembimbingan langsung. Terbuka untuk mahasiswa dan siswa SMK.',
-      btnLabel: 'Daftar Magang via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
-    },
-  },
-  {
-    id: 'post-27',
-    slug: 'publikasi-berita-kegiatan-sekolah',
-    title: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
-    metaTitle: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
-    excerpt: 'Pelajari proses publikasi berita kegiatan sekolah mulai dari peliputan, wawancara, penulisan hingga persetujuan. Konsultasi konten digital melalui PixxelPro Digital.',
-    category: 'Jurnalistik',
-    categorySlug: 'jurnalistik',
-    date: '30 November 2026',
-    isoDate: '2026-11-30T12:00:00+07:00',
-    readTime: '11 menit baca',
-    featured: false,
-    image: '/images/blog/siswa-smk-belajar-fotografi-jurnalistik-di-pixxelpro-digital-malang.webp',
-    imageAlt: 'siswa-smk-belajar-fotografi-jurnalistik-di-pixxelpro-digital-malang',
-    secondImage: {
-      src: '/images/blog/siswa-smk-mengedit-artikel-berita-sekolah-di-pixxelpro-digital-malang.webp',
-      alt: 'siswa-smk-mengedit-artikel-berita-sekolah-di-pixxelpro-digital-malang',
-      caption: 'Siswa SMK mengedit artikel berita sekolah di PixxelPro Digital Malang.',
-    },
-    readAlso: {
-      title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
-      slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'publikasi berita kegiatan sekolah',
-      'peliputan sekolah',
-      'reporter siswa',
-      'wawancara',
-      'dokumentasi foto',
-      'website sekolah',
-      'verifikasi',
-      'PixxelPro Digital',
-    ],
-    intro: 'Publikasi berita kegiatan sekolah dilakukan melalui perencanaan liputan, pengumpulan fakta, wawancara, penulisan, pemeriksaan, dan penerbitan resmi.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Rencanakan tujuan liputan dan informasi yang perlu dikumpulkan.',
-          'Gunakan fakta, kutipan terkonfirmasi, dan foto berizin.',
-          'Tulis berita dengan informasi utama di paragraf awal.',
-          'Periksa naskah sebelum diterbitkan di kanal sekolah.',
-        ],
-      },
-      {
-        heading: 'Bagaimana merencanakan publikasi berita kegiatan sekolah?',
-        body: [
-          'Publikasi berita kegiatan sekolah dimulai dengan menentukan tujuan liputan, pembaca, dan informasi yang perlu diketahui masyarakat. Perencanaan membuat reporter tidak hanya mendokumentasikan acara, tetapi juga menangkap makna kegiatan.',
-          'Sebelum acara, catat nama kegiatan, penyelenggara, waktu, lokasi, sasaran, agenda, dan narasumber. Tentukan siapa yang bertugas mencatat, mengambil foto, melakukan wawancara, serta memeriksa naskah. Pembagian tugas mengurangi informasi yang terlewat.',
-          'Buat daftar pertanyaan yang berfokus pada tujuan, proses, dan hasil kegiatan. Pertanyaan terbuka memberi kesempatan narasumber menjelaskan pengalaman atau dampak kegiatan. Reporter tetap perlu mendengarkan dan menyesuaikan pertanyaan berdasarkan jawaban, bukan hanya membaca daftar.',
-        ],
-      },
-      {
-        heading: 'Informasi apa yang perlu dikumpulkan saat peliputan?',
-        body: [
-          'Peliputan sekolah yang baik mengumpulkan fakta dasar, konteks, detail kegiatan, dan keterangan dari pihak yang relevan. Informasi tersebut menjadi bahan berita yang dapat diverifikasi.',
-          'Catat tanggal dan tempat secara tepat, nama serta jabatan narasumber, jumlah peserta jika tersedia, urutan kegiatan, dan tujuan program. Jika angka peserta belum pasti, jangan menebak. Konfirmasikan data kepada panitia atau dokumen resmi.',
-          'Foto dapat memperkuat berita jika menggambarkan kegiatan secara relevan. Ambil keterangan tentang siapa, apa, dan di mana foto dibuat. Hindari foto yang memperlihatkan data pribadi, situasi sensitif, atau peserta didik tanpa izin yang sesuai.',
-        ],
-      },
-      {
-        heading: 'Bagaimana melakukan wawancara untuk berita sekolah?',
-        body: [
-          'Wawancara berita sekolah dilakukan dengan pertanyaan jelas, sopan, dan sesuai peran narasumber. Tujuannya memperoleh informasi langsung serta penjelasan yang membantu pembaca memahami kegiatan.',
-          'Narasumber dapat berupa kepala sekolah, guru pembina, panitia, siswa peserta, atau mitra kegiatan. Pertanyaan kepada setiap pihak sebaiknya berbeda. Penyelenggara menjelaskan tujuan dan proses, sedangkan peserta dapat berbagi pengalaman sesuai kesediaannya.',
-          'Catat jawaban atau rekam dengan izin. Setelah wawancara, periksa kembali nama, jabatan, dan kutipan. Kutipan tidak boleh dipotong sehingga maknanya berubah. Jika ada bagian yang kurang jelas, lakukan konfirmasi sebelum artikel diselesaikan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menulis berita kegiatan sekolah yang mudah dibaca?',
-        body: [
-          'Berita kegiatan sekolah yang mudah dibaca menyampaikan inti peristiwa sejak paragraf pertama, lalu menjelaskan detail dan konteks secara bertahap. Struktur ini membantu pembaca memahami artikel meskipun hanya membaca bagian awal.',
-          'Paragraf pembuka dapat memuat kegiatan, penyelenggara, waktu, lokasi, dan tujuan utama. Paragraf berikutnya menjelaskan rangkaian acara, pihak yang terlibat, kutipan, serta hasil atau pembelajaran. Gunakan subjudul jika artikel cukup panjang.',
-          'Pilih judul yang spesifik dan tidak berlebihan. Hindari judul yang hanya berbunyi \'Kegiatan Berlangsung Meriah\' tanpa menjelaskan kegiatan apa. Kata kunci seperti nama program atau sekolah dapat digunakan secara natural jika relevan dengan isi.',
-        ],
-      },
-      {
-        heading: 'Bagaimana proses editing dan verifikasi sebelum publikasi?',
-        body: [
-          'Editing dan verifikasi memastikan berita sekolah akurat, runtut, dan sesuai standar komunikasi lembaga. Pemeriksaan perlu dilakukan sebelum naskah diunggah atau dibagikan.',
-          'Periksa ejaan, struktur kalimat, nama, tanggal, tempat, angka, kutipan, serta keterangan foto. Pastikan setiap klaim dapat ditelusuri ke dokumen atau narasumber. Jika terdapat informasi yang belum terkonfirmasi, hapus atau tandai untuk klarifikasi.',
-          'Editor juga memeriksa apakah artikel terlalu promosi, berulang, atau tidak memberikan konteks. Persetujuan pihak sekolah sebaiknya fokus pada fakta, privasi, dan kebijakan publikasi. Perubahan tidak boleh menghapus informasi penting yang diperlukan pembaca untuk memahami peristiwa.',
-        ],
-      },
-      {
-        heading: 'Di mana berita kegiatan sekolah sebaiknya dipublikasikan?',
-        body: [
-          'Berita sekolah dapat diterbitkan di website resmi, buletin digital, media sosial, atau kanal komunikasi sekolah. Kanal utama sebaiknya menjadi sumber lengkap yang dapat dirujuk kembali.',
-          'Website sekolah cocok untuk artikel yang membutuhkan arsip dan informasi lebih lengkap. Media sosial dapat menyajikan ringkasan, foto pilihan, dan tautan menuju berita utama. Buletin dapat mengumpulkan beberapa artikel sesuai periode penerbitan.',
-          'Pastikan tautan, judul, gambar, dan tampilan artikel berfungsi pada perangkat seluler. Jika berita dibagikan melalui beberapa kanal, gunakan informasi yang konsisten dan arahkan pembaca ke halaman resmi agar tidak terjadi perbedaan versi.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menjaga etika foto dan privasi siswa?',
-        body: [
-          'Publikasi sekolah harus melindungi privasi dan keselamatan peserta didik. Dokumentasi hanya digunakan sesuai izin, tujuan, dan kebijakan sekolah yang berlaku.',
-          'Hindari menampilkan data identitas, alamat, informasi kesehatan, atau situasi pribadi yang tidak relevan. Untuk siswa di bawah umur, ikuti prosedur persetujuan orang tua atau wali dan ketentuan sekolah. Beri pilihan bagi peserta yang tidak ingin difoto.',
-          'Foto tidak boleh diberi keterangan yang keliru atau digunakan untuk menyiratkan hal yang tidak terjadi. Jika ada kesalahan, segera koreksi caption atau ganti gambar. Perlindungan siswa lebih penting daripada mengejar jumlah foto atau jangkauan publikasi.',
-        ],
-      },
-      {
-        heading: 'Apa peran website dalam publikasi berita sekolah?',
-        body: [
-          'Website sekolah berfungsi sebagai arsip utama berita, informasi program, dan kegiatan pendidikan. Struktur yang rapi membantu pembaca menemukan berita terbaru maupun dokumentasi sebelumnya.',
-          'Artikel perlu memiliki judul, tanggal terbit, penulis atau unit terkait, gambar utama, isi yang terstruktur, serta kategori yang relevan. Kategori seperti kegiatan, prestasi, program, dan informasi sekolah memudahkan navigasi jika diterapkan konsisten.',
-          'Website juga perlu dirawat secara teknis. Pastikan halaman dapat dibuka, gambar tidak terlalu berat, dan tautan internal bekerja. Artikel yang informatif tidak akan optimal jika halaman sulit diakses atau tampilan membingungkan.',
-        ],
-      },
-      {
-        heading: 'Publikasi berita kegiatan sekolah di Malang',
-        body: [
-          'Sekolah di Malang dapat mengangkat kegiatan belajar, praktik kejuruan, kemitraan industri, program literasi, prestasi, dan aktivitas masyarakat sekolah. Konteks lokal memberi pembaca pemahaman tentang relevansi kegiatan.',
-          'APJII melaporkan penetrasi internet Jawa Timur sebesar 82,19 persen pada 2025. Data ini menunjukkan bahwa kanal digital memiliki peran penting dalam penyebaran informasi, tetapi sekolah tetap perlu mempertimbangkan perbedaan akses dan kebiasaan pembaca.',
-          'Untuk pengembangan website, artikel, dan komunikasi digital sekolah, PixxelPro Digital dapat menjadi tujuan konsultasi melalui kanal resminya. Sekolah atau siswa yang mencari tempat magang juga perlu memeriksa informasi dan persyaratan magang langsung dari PixxelPro Digital.',
-        ],
-      },
-    ],
-    conclusion: 'Publikasi berita kegiatan sekolah yang baik memerlukan perencanaan, peliputan faktual, wawancara, penulisan, verifikasi, dan persetujuan.',
-    conclusionClosing: 'Website resmi dapat menjadi arsip utama, sementara media sosial membantu distribusi. Untuk dukungan konten digital atau informasi magang, gunakan kanal resmi PixxelPro Digital.',
-    faqs: [
-      {
-        question: 'Berapa panjang berita kegiatan sekolah?',
-        answer: 'Panjang berita menyesuaikan kompleksitas kegiatan. Artikel sebaiknya cukup untuk menjelaskan fakta dan konteks tanpa mengulang informasi.',
-      },
-      {
-        question: 'Apakah setiap kegiatan sekolah harus dipublikasikan?',
-        answer: 'Tidak. Pilih kegiatan yang memiliki informasi bermanfaat, relevan, dan layak dibagikan sesuai kebijakan sekolah.',
-      },
-      {
-        question: 'Siapa yang menyetujui berita sebelum terbit?',
-        answer: 'Sekolah dapat menunjuk editor atau penanggung jawab komunikasi untuk memeriksa fakta, privasi, dan kesesuaian kebijakan.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Publikasi Berita Sekolah',
-      title: 'Butuh Bantuan Menulis dan Mempublikasikan Berita Sekolah?',
-      desc: 'PixxelPro Digital membantu sekolah di Malang menyusun berita kegiatan yang akurat dan terstruktur.',
-      btnLabel: 'Konsultasi Konten via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
-    },
-  },
-
-  {
-    id: 'post-26',
-    slug: 'memilih-jasa-penulisan-artikel-instansi',
-    title: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
-    metaTitle: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
-    excerpt: 'Pelajari cara memilih jasa penulisan artikel instansi berdasarkan brief, akurasi, revisi, dan kebutuhan publikasi. Konsultasikan konten digital ke PixxelPro Digital.',
-    category: 'Jurnalistik',
-    categorySlug: 'jurnalistik',
-    date: '30 November 2026',
-    isoDate: '2026-11-30T10:00:00+07:00',
-    readTime: '10 menit baca',
-    featured: false,
-    image: '/images/blog/siswa-smk-magang-meninjau-portofolio-artikel-di-pixxelpro-digital-malang.webp',
-    imageAlt: 'siswa-smk-magang-meninjau-portofolio-artikel-di-pixxelpro-digital-malang',
-    secondImage: {
-      src: '/images/blog/siswa-smk-melakukan-wawancara-dengan-mentor-di-pixxelpro-digital-malang.webp',
-      alt: 'siswa-smk-melakukan-wawancara-dengan-mentor-di-pixxelpro-digital-malang',
-      caption: 'Siswa SMK melakukan wawancara dengan mentor di PixxelPro Digital Malang.',
-    },
-    readAlso: {
-      title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
-      slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'jasa penulisan artikel instansi',
-      'brief artikel',
-      'penulis jurnalistik',
-      'wawancara',
-      'editing',
-      'verifikasi fakta',
-      'publikasi digital',
-      'PixxelPro Digital',
-    ],
-    intro: 'Jasa penulisan artikel instansi yang tepat memiliki proses pengumpulan data, verifikasi, penyuntingan, dan kesepakatan revisi yang jelas sejak awal.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Tentukan tujuan dan format artikel sebelum mencari penulis.',
-          'Periksa portofolio, proses kerja, dan standar akurasi.',
-          'Sepakati biaya, tenggat, revisi, dan hak penggunaan naskah.',
-          'Pastikan artikel tidak memuat klaim yang belum diverifikasi.',
-        ],
-      },
-      {
-        heading: 'Apa yang perlu diperiksa sebelum memesan jasa penulisan artikel instansi?',
-        body: [
-          'Sebelum memesan jasa penulisan artikel instansi, tentukan tujuan komunikasi, pembaca, kanal publikasi, dan jenis tulisan yang dibutuhkan. Kejelasan kebutuhan membantu penyedia memberi ruang lingkup kerja yang realistis.',
-          'Tentukan apakah tulisan berupa berita kegiatan, artikel edukasi, profil program, laporan kegiatan, atau konten website. Setiap format membutuhkan bahan dan pendekatan berbeda. Artikel berita memerlukan fakta peristiwa dan konfirmasi, sedangkan artikel edukasi membutuhkan penjelasan yang tersusun serta sumber pendukung.',
-          'Buat brief singkat yang memuat topik, tujuan, target pembaca, pesan utama, narasumber, tenggat, dan format akhir. Brief tidak harus rumit, tetapi harus cukup untuk menghindari asumsi. Bila ada istilah internal, lampirkan definisi atau dokumen resmi.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menilai portofolio dan kemampuan penulis?',
-        body: [
-          'Portofolio menunjukkan kemampuan penulis dalam menyusun informasi, menggunakan bahasa, dan menyesuaikan gaya dengan kebutuhan publikasi. Pilih contoh yang dekat dengan jenis artikel yang akan dipesan, bukan hanya tulisan yang terlihat menarik.',
-          'Periksa struktur judul, paragraf pembuka, alur informasi, penggunaan kutipan, dan konsistensi fakta. Artikel yang baik memberi konteks kepada pembaca yang tidak hadir dalam kegiatan. Untuk layanan sekolah, contoh artikel pendidikan atau kegiatan institusi dapat membantu menilai kecocokan.',
-          'Portofolio tidak selalu membuktikan bahwa penulis mengerjakan seluruh proses secara mandiri. Tanyakan peran penulis, editor, dan pihak lain bila relevan. Penilaian sebaiknya menggabungkan contoh hasil, komunikasi, dan penjelasan alur kerja.',
-        ],
-      },
-      {
-        heading: 'Apa saja yang harus disepakati dalam ruang lingkup layanan?',
-        body: [
-          'Ruang lingkup layanan perlu menjelaskan hasil kerja yang diterima, tahapan pengerjaan, dan tanggung jawab pemesan. Kesepakatan tertulis mengurangi salah paham mengenai apa yang termasuk dalam harga.',
-          'Ruang lingkup dapat mencakup wawancara, pengolahan bahan, penulisan, editing, optimasi struktur SEO, caption foto, atau pengunggahan ke website. Tidak semua paket mencakup seluruh aktivitas tersebut. Pastikan setiap tambahan pekerjaan dibicarakan sebelum mulai.',
-          'Tentukan format dokumen, panjang tulisan, jumlah artikel, tenggat, jumlah revisi, serta apakah naskah disertai foto atau metadata. Jika publikasi dilakukan oleh pihak pemesan, sepakati siapa yang bertanggung jawab mengunggah dan memeriksa tampilan akhir.',
-        ],
-      },
-      {
-        heading: 'Bagaimana memastikan akurasi artikel instansi?',
-        body: [
-          'Akurasi artikel instansi dapat dinilai dari penggunaan sumber yang jelas, konfirmasi informasi penting, dan kesediaan penulis memperbaiki kesalahan faktual. Naskah tidak boleh mengisi detail yang belum diketahui dengan perkiraan.',
-          'Nama, jabatan, tanggal, lokasi, angka, dan kutipan harus diperiksa. Dokumen resmi dan narasumber berwenang dapat menjadi sumber utama. Jika terdapat perbedaan informasi, penulis perlu meminta klarifikasi sebelum menetapkan versi yang akan digunakan.',
-          'Instansi sebaiknya menunjuk satu orang pemeriksa fakta. Pemeriksaan internal membantu memastikan informasi sesuai dokumen dan kebijakan lembaga, tetapi tidak boleh digunakan untuk mengubah fakta demi pencitraan atau menghilangkan konteks penting.',
-        ],
-      },
-      {
-        heading: 'Bagaimana memahami biaya dan revisi penulisan?',
-        body: [
-          'Biaya jasa penulisan artikel dapat berbeda berdasarkan panjang naskah, kebutuhan riset, wawancara, tingkat teknis, jumlah artikel, dan layanan tambahan. Harga perlu dibandingkan berdasarkan ruang lingkup yang setara.',
-          'Mintalah rincian apakah biaya mencakup wawancara, penyuntingan, revisi, optimasi SEO, dan penyerahan file. Hindari menilai harga hanya dari jumlah kata karena proses pengumpulan data dan verifikasi dapat menjadi bagian penting dari pekerjaan.',
-          'Revisi sebaiknya dibedakan antara koreksi fakta, perbaikan bahasa, dan perubahan brief. Kesepakatan revisi menjelaskan jumlah putaran, batas waktu masukan, serta biaya jika arah artikel berubah setelah penulisan dimulai.',
-        ],
-      },
-      {
-        heading: 'Apa tanda jasa penulisan artikel yang perlu diwaspadai?',
-        body: [
-          'Tanda yang perlu diwaspadai adalah janji peringkat mesin pencari yang pasti, klaim tanpa bukti, proses kerja yang tidak transparan, atau penolakan melakukan pemeriksaan fakta.',
-          'Penulis yang bertanggung jawab menjelaskan keterbatasan hasil dan tidak menjanjikan angka kunjungan atau peringkat tertentu. SEO merupakan proses yang dipengaruhi kondisi website, persaingan, kualitas konten, dan perubahan mesin pencari.',
-          'Perhatikan pula penggunaan konten salinan, kutipan tanpa sumber, serta foto yang tidak memiliki izin. Minta penjelasan tentang orisinalitas naskah dan hak penggunaan. Jika kebutuhan menyangkut informasi publik, prioritaskan akurasi dan keterbukaan.',
-        ],
-      },
-      {
-        heading: 'Mengapa artikel instansi perlu disesuaikan dengan kanal digital?',
-        body: [
-          'Artikel untuk website, media sosial, dan buletin memiliki kebutuhan penyajian yang berbeda. Penyesuaian kanal membuat informasi lebih mudah dibaca tanpa mengubah substansi fakta.',
-          'Website dapat memuat artikel lebih lengkap dengan subjudul dan tautan pendukung. Media sosial membutuhkan ringkasan yang langsung menyampaikan inti dan mengarahkan pembaca ke sumber lengkap. Buletin dapat menggunakan gaya yang lebih terkurasi sesuai pembacanya.',
-          'Jangan menyalin artikel panjang ke semua kanal tanpa penyesuaian. Gunakan judul, ringkasan, dan format yang cocok, lalu pastikan tautan menuju publikasi resmi berfungsi. Konten yang konsisten membantu pembaca mengenali sumber informasi.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menyiapkan kerja sama berulang dengan penulis?',
-        body: [
-          'Kerja sama berulang akan lebih efisien jika instansi memiliki panduan gaya, alur persetujuan, dan kalender publikasi. Sistem tersebut menjaga konsistensi sekaligus mempercepat persiapan artikel berikutnya.',
-          'Panduan gaya dapat berisi penulisan nama lembaga, jabatan, singkatan, format tanggal, nada bahasa, struktur berita, serta aturan penggunaan foto. Kalender publikasi membantu tim mengumpulkan bahan sebelum tenggat.',
-          'Setelah artikel terbit, evaluasi berdasarkan ketepatan fakta, keterbacaan, kesesuaian brief, dan kemudahan proses. Evaluasi tidak harus berupa laporan kompleks; catatan singkat tentang apa yang perlu diperbaiki sudah dapat membantu kerja berikutnya.',
-        ],
-      },
-      {
-        heading: 'Jasa penulisan artikel instansi di Malang',
-        body: [
-          'Sekolah dan instansi di Malang dapat mencari layanan yang memahami kebutuhan komunikasi lokal, koordinasi narasumber, serta publikasi digital. Kedekatan wilayah dapat memudahkan pertemuan, tetapi kualitas tetap ditentukan oleh proses dan kompetensi.',
-          'APJII mencatat penetrasi internet Jawa sebesar 84,69 persen pada survei 2025. Data ini menunjukkan relevansi kanal digital di wilayah Jawa, namun bukan jaminan bahwa setiap artikel akan menjangkau audiens tertentu. Distribusi dan kualitas konten tetap perlu direncanakan.',
-          'Untuk kebutuhan artikel, website, dan komunikasi digital yang terintegrasi, PixxelPro Digital dapat menjadi titik konsultasi melalui kanal resminya. Informasi mengenai tempat magang atau peluang belajar praktik digital juga perlu diperiksa melalui pengumuman resmi PixxelPro Digital.',
-        ],
-      },
-    ],
-    conclusion: 'Pilih jasa penulisan artikel instansi berdasarkan kecocokan portofolio, transparansi proses, verifikasi fakta, dan kesepakatan hasil kerja.',
-    conclusionClosing: 'Brief yang jelas dan pemeriksaan internal membuat artikel lebih akurat serta mudah dipublikasikan. Untuk kebutuhan konten digital atau informasi magang, hubungi kanal resmi PixxelPro Digital.',
-    faqs: [
-      {
-        question: 'Apakah jasa penulisan artikel instansi termasuk wawancara?',
-        answer: 'Wawancara dapat termasuk layanan jika disepakati dalam ruang lingkup. Pastikan jumlah narasumber dan metode wawancara ditentukan sejak awal.',
-      },
-      {
-        question: 'Apakah naskah boleh direvisi setelah selesai?',
-        answer: 'Revisi biasanya dapat dilakukan sesuai kesepakatan. Koreksi fakta penting dipisahkan dari perubahan brief atau penambahan materi baru.',
-      },
-      {
-        question: 'Apakah penulis bisa menjamin artikel berada di halaman pertama Google?',
-        answer: 'Tidak ada jaminan peringkat yang dapat diberikan secara bertanggung jawab karena hasil pencarian dipengaruhi banyak faktor.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Jasa Penulisan Artikel Instansi',
-      title: 'Butuh Artikel Profesional untuk Instansi Anda?',
-      desc: 'PixxelPro Digital menyediakan jasa penulisan artikel dengan proses verifikasi fakta dan pendampingan editorial.',
-      btnLabel: 'Konsultasi Artikel via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
-    },
-  },
-  {
-    id: 'post-25',
-    slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
-    title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
-    metaTitle: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
-    excerpt: 'Jasa jurnalistik dan penulisan artikel di Malang untuk sekolah serta instansi. Susun berita kegiatan dan konten informatif bersama PixxelPro Digital.',
-    category: 'Jurnalistik',
-    categorySlug: 'jurnalistik',
-    date: '30 November 2026',
-    isoDate: '2026-11-30T08:00:00+07:00',
-    readTime: '14 menit baca',
-    featured: true,
-    image: '/images/blog/siswa-smk-diskusi-jurnalistik-bersama-mentor.webp',
-    imageAlt: 'siswa-smk-diskusi-jurnalistik-bersama-mentor',
-    secondImage: {
-      src: '/images/blog/siswa-smk-magang-menulis-artikel-berita.webp',
-      alt: 'siswa-smk-magang-menulis-artikel-berita',
-      caption: 'Siswa SMK magang menulis artikel berita kegiatan sekolah bersama pembimbing.',
-    },
-    readAlso: {
-      title: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
-      slug: 'memilih-jasa-penulisan-artikel-instansi',
-    },
-    author: {
-      name: 'Tim Edukasi PixxelPro Digital',
-      role: 'Pusat Pengembangan Magang & Edukasi',
-    },
-    tags: [
-      'jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi di Malang',
-      'berita sekolah',
-      'artikel instansi',
-      'publikasi kegiatan',
-      'konten informatif',
-      'dokumentasi',
-      'pelatihan jurnalistik',
-      'PixxelPro Digital',
-    ],
-    intro: 'Jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi di Malang membantu menyampaikan kegiatan, program, dan informasi secara jelas, akurat, serta terstruktur.',
-    sections: [
-      {
-        heading: 'Ringkasan Inti',
-        body: [],
-        list: [
-          'Penulisan jurnalistik mengubah informasi kegiatan menjadi berita yang faktual dan mudah dipahami.',
-          'Sekolah dan instansi dapat menggunakan artikel untuk dokumentasi, komunikasi publik, dan penguatan informasi digital.',
-          'Proses kerja ideal mencakup brief, pengumpulan data, wawancara, penulisan, verifikasi, dan persetujuan.',
-          'Publikasi perlu memperhatikan akurasi, privasi, izin foto, serta identitas pihak yang diberitakan.',
-        ],
-      },
-      {
-        heading: 'Apa itu jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi?',
-        body: [
-          'Jasa jurnalistik dan penulisan artikel adalah layanan pengolahan informasi menjadi berita, artikel kegiatan, profil program, atau tulisan informatif yang siap dipublikasikan. Layanan ini membantu organisasi menyampaikan fakta dengan struktur yang runtut, bahasa yang sesuai pembaca, dan fokus pada informasi yang benar-benar penting.',
-          'Untuk sekolah, tulisan dapat memuat kegiatan belajar, prestasi siswa, program keahlian, kunjungan industri, penerimaan peserta didik, atau agenda sekolah. Untuk instansi, artikel dapat menjelaskan program layanan, kegiatan resmi, kolaborasi, pengumuman, dan capaian organisasi. Bentuk tulisan dipilih berdasarkan tujuan komunikasi, bukan sekadar panjang artikel.',
-          'Berita jurnalistik berbeda dari promosi langsung. Berita mengutamakan fakta, konteks, narasumber, dan kepentingan pembaca. Artikel informatif dapat memberi penjelasan lebih luas, sedangkan konten promosi bertujuan mengenalkan layanan. Menentukan jenis tulisan sejak awal membuat pesan lebih tepat dan mengurangi risiko informasi terasa berlebihan.',
-        ],
-      },
-      {
-        heading: 'Mengapa publikasi berita kegiatan sekolah penting?',
-        body: [
-          'Publikasi berita kegiatan sekolah membantu warga sekolah dan masyarakat mengetahui aktivitas pendidikan melalui informasi yang dapat dibaca kembali. Artikel yang tertata juga menjadi dokumentasi digital untuk program, kegiatan siswa, kerja sama, dan pencapaian yang relevan.',
-          'Berita sekolah dapat mendukung komunikasi antara sekolah, siswa, orang tua, alumni, mitra industri, dan masyarakat. Informasi yang jelas menjelaskan tujuan kegiatan, pihak yang terlibat, waktu pelaksanaan, serta hasil atau pembelajaran yang diperoleh. Dengan demikian, publikasi bukan hanya menyebut acara berlangsung, tetapi juga menerangkan nilai kegiatan.',
-          'Konten digital perlu disusun dengan memperhatikan keterbacaan di ponsel. Judul sebaiknya spesifik, paragraf tidak terlalu panjang, dan informasi utama ditempatkan di awal. Foto pendukung harus relevan dan memiliki keterangan yang menjelaskan situasi, bukan hanya menjadi hiasan.',
-        ],
-      },
-      {
-        heading: 'Apa manfaat jasa penulisan artikel instansi?',
-        body: [
-          'Jasa penulisan artikel instansi membantu tim komunikasi mengubah bahan kegiatan dan informasi layanan menjadi tulisan yang konsisten. Layanan ini dapat digunakan saat staf memiliki data, tetapi membutuhkan bantuan menyusun struktur, melakukan wawancara, atau mengedit naskah.',
-          'Artikel instansi dapat menjelaskan kegiatan pelayanan, agenda sosialisasi, program kerja, kolaborasi, dan informasi publik. Bahasa yang jelas mengurangi kemungkinan pembaca salah memahami tujuan atau prosedur. Naskah yang rapi juga memudahkan proses pemeriksaan internal sebelum dipublikasikan.',
-          'Manfaatnya bergantung pada kualitas bahan dan proses persetujuan. Penulis tidak seharusnya mengisi kekosongan informasi dengan asumsi. Jika data belum tersedia, bagian tersebut perlu dikonfirmasi kepada penanggung jawab atau ditulis secara terbatas agar tidak menimbulkan klaim yang keliru.',
-        ],
-      },
-      {
-        heading: 'Bagaimana proses kerja jasa jurnalistik di Malang?',
-        body: [
-          'Proses jasa jurnalistik yang baik dimulai dari penjelasan tujuan publikasi dan pengumpulan bahan, kemudian dilanjutkan dengan verifikasi, penulisan, penyuntingan, dan persetujuan. Alur ini membantu menjaga akurasi sekaligus memastikan artikel sesuai kebutuhan sekolah atau instansi.',
-          'Brief awal memuat topik, sasaran pembaca, waktu kegiatan, lokasi, narasumber, pesan utama, kanal publikasi, dan tenggat. Bahan dapat berupa agenda, siaran pers, catatan kegiatan, foto, dokumen resmi, atau kontak narasumber. Untuk kegiatan yang membutuhkan detail, wawancara langsung atau daring dapat dilakukan.',
-          'Setelah bahan terkumpul, penulis menyusun sudut berita dan kerangka. Naskah kemudian diperiksa untuk memastikan nama, jabatan, tanggal, angka, kutipan, dan konteks benar. Pihak pemesan perlu memiliki kesempatan melakukan pemeriksaan fakta, tetapi perubahan sebaiknya tidak mengubah fakta atau menjadikan berita sebagai klaim yang tidak terbukti.',
-        ],
-      },
-      {
-        heading: 'Informasi apa yang perlu disiapkan sebelum memesan artikel?',
-        body: [
-          'Brief yang lengkap membantu penulis menghasilkan artikel yang relevan tanpa terlalu banyak revisi. Sekolah atau instansi sebaiknya menyiapkan informasi dasar, dokumen pendukung, serta orang yang berwenang mengonfirmasi fakta.',
-          'Informasi utama meliputi nama kegiatan, penyelenggara, waktu dan tempat, tujuan, peserta, rangkaian aktivitas, hasil, serta kutipan narasumber yang telah disetujui. Jika ada istilah khusus, nama program, atau singkatan, sertakan penjelasan agar penulis tidak salah mengartikan.',
-          'Foto dan video harus memiliki izin penggunaan yang sesuai. Untuk peserta didik, terutama anak di bawah umur, sekolah perlu mengikuti kebijakan perlindungan peserta didik dan persetujuan yang berlaku. Hindari mengirim data pribadi yang tidak diperlukan, seperti alamat rumah, nomor identitas, atau informasi sensitif.',
-        ],
-      },
-      {
-        heading: 'Apa perbedaan berita, artikel informatif, dan konten promosi?',
-        body: [
-          'Berita, artikel informatif, dan konten promosi memiliki tujuan berbeda sehingga struktur dan gaya bahasanya juga tidak sama. Memilih format yang tepat membantu pembaca memahami apakah tulisan menyampaikan kejadian, menjelaskan topik, atau menawarkan layanan.',
-          'Berita berfokus pada peristiwa aktual dan fakta yang dapat diverifikasi. Artikel informatif mengembangkan penjelasan suatu tema, misalnya manfaat program literasi atau pengenalan jurusan. Konten promosi menonjolkan penawaran dan ajakan, tetapi tetap harus jujur serta tidak membuat klaim tanpa dasar.',
-          'Ketiga format dapat digunakan dalam strategi komunikasi sekolah atau instansi. Satu kegiatan dapat menghasilkan berita untuk dokumentasi, artikel penjelas tentang program, dan materi promosi untuk agenda berikutnya. Setiap format sebaiknya memiliki tujuan dan kanal yang jelas agar tidak saling tumpang tindih.',
-        ],
-      },
-      {
-        heading: 'Bagaimana menjaga akurasi dan etika jurnalistik?',
-        body: [
-          'Akurasi dijaga melalui pemeriksaan sumber, konfirmasi narasumber, pencocokan dokumen, dan penyuntingan sebelum publikasi. Etika jurnalistik juga menuntut penghormatan terhadap privasi, konteks, dan hak pihak yang diberitakan.',
-          'Penulis perlu membedakan fakta, pendapat, dan interpretasi. Kutipan tidak boleh diubah sehingga maknanya berbeda. Jika informasi masih belum terkonfirmasi, artikel tidak boleh menyajikannya sebagai kepastian. Kesalahan yang ditemukan setelah terbit sebaiknya diperbaiki secara transparan sesuai kebijakan penerbit.',
-          'Publikasi sekolah perlu memperhatikan perlindungan anak, izin dokumentasi, dan konteks foto. Jangan menampilkan identitas atau kondisi pribadi peserta didik yang tidak relevan. Untuk instansi, periksa apakah informasi termasuk data publik atau memerlukan persetujuan sebelum dibagikan.',
-        ],
-      },
-      {
-        heading: 'Bagaimana memilih layanan jurnalistik yang sesuai?',
-        body: [
-          'Pemilihan layanan jurnalistik sebaiknya mempertimbangkan portofolio relevan, cara pengumpulan data, standar pemeriksaan fakta, kejelasan revisi, dan hak penggunaan naskah. Harga saja tidak cukup untuk menilai kesesuaian layanan.',
-          'Periksa apakah penyedia memahami kebutuhan pendidikan dan komunikasi institusi. Tanyakan apakah layanan mencakup wawancara, penyuntingan, penulisan caption foto, optimasi struktur artikel, atau publikasi. Pastikan ruang lingkup dan tanggung jawab setiap pihak dijelaskan sebelum pekerjaan dimulai.',
-          'Untuk kebutuhan berulang, sekolah atau instansi dapat menyepakati panduan gaya yang berisi penggunaan nama lembaga, istilah, format tanggal, gaya kutipan, dan struktur artikel. Panduan tersebut menjaga konsistensi saat beberapa penulis terlibat.',
-        ],
-      },
-      {
-        heading: 'Bagaimana publikasi digital mendukung jangkauan informasi?',
-        body: [
-          'Publikasi digital membuat artikel dapat dibagikan melalui situs, media sosial, buletin, dan kanal komunikasi resmi. Artikel yang memiliki judul deskriptif dan informasi lengkap lebih mudah ditemukan serta dipahami pembaca.',
-          'APJII melaporkan penetrasi internet Indonesia mencapai 80,66 persen pada 2025, setara sekitar 229,4 juta pengguna. Angka tersebut menunjukkan besarnya konteks audiens yang dapat mengakses informasi digital, meskipun akses dan kebiasaan membaca berbeda antardaerah dan kelompok.',
-          'Data tersebut tidak menjamin setiap artikel akan dibaca atau mendapat peringkat tinggi. Kualitas informasi, relevansi topik, pengalaman pengguna, konsistensi publikasi, dan distribusi tetap berpengaruh. Sekolah dan instansi perlu melihat publikasi sebagai bagian dari komunikasi yang berkelanjutan, bukan hanya mengejar jumlah kunjungan.',
-        ],
-      },
-      {
-        heading: 'Kesalahan umum dalam penulisan berita sekolah dan instansi',
-        body: [
-          'Kesalahan yang sering terjadi adalah naskah terlalu seremonial, tidak menjelaskan manfaat kegiatan, atau hanya memuat daftar pejabat tanpa konteks. Artikel yang informatif perlu menjawab apa yang terjadi dan mengapa pembaca perlu mengetahuinya.',
-          'Kesalahan lain adalah judul terlalu umum, kutipan tanpa konfirmasi, tanggal yang tidak jelas, serta penggunaan foto tanpa keterangan. Pengulangan kata kunci secara berlebihan juga membuat tulisan terasa tidak alami dan mengganggu pembaca.',
-          'Perbaikan dapat dilakukan dengan menempatkan informasi utama di paragraf awal, menyertakan detail yang relevan, memeriksa fakta, dan menghapus kalimat yang tidak menambah informasi. Sebelum publikasi, baca naskah dari sudut pandang orang yang tidak hadir dalam kegiatan.',
-        ],
-      },
-      {
-        heading: 'Pelatihan jurnalistik sekolah sebagai penguatan keterampilan',
-        body: [
-          'Pelatihan jurnalistik sekolah membantu siswa memahami cara mencari informasi, melakukan wawancara, menulis berita, menyunting naskah, dan menerapkan etika publikasi. Kegiatan ini dapat menjadi bagian dari pengembangan majalah sekolah, tim media, atau ekstrakurikuler jurnalistik.',
-          'Materi pelatihan dapat mencakup unsur berita, teknik observasi, pertanyaan wawancara, struktur piramida terbalik, penulisan caption, verifikasi fakta, dan perlindungan privasi. Praktik langsung lebih bermanfaat apabila siswa mengerjakan berita sederhana dengan bimbingan dan umpan balik.',
-          'Pelatihan tidak harus menghasilkan publikasi besar. Tujuan utamanya adalah membangun kebiasaan menyampaikan informasi secara akurat dan bertanggung jawab. Sekolah dapat mengembangkan jadwal liputan, pembagian peran editor dan reporter, serta prosedur persetujuan sebelum konten diterbitkan.',
-        ],
-      },
-      {
-        heading: 'Jasa jurnalistik untuk sekolah dan instansi di Malang',
-        body: [
-          'Jasa jurnalistik di Malang dapat membantu sekolah dan instansi menyiapkan publikasi kegiatan, artikel program, serta informasi lembaga yang sesuai kebutuhan pembaca lokal. Kedekatan wilayah dapat memudahkan koordinasi, wawancara, dan pemahaman konteks kegiatan.',
-          'Malang memiliki lingkungan pendidikan, organisasi, dan kegiatan masyarakat yang beragam. Artikel lokal sebaiknya menyebut konteks wilayah secara tepat, bukan menambahkan nama kota sekadar untuk optimasi. Lokasi, nama lembaga, dan informasi kegiatan perlu dikonfirmasi sebelum dimasukkan ke naskah.',
-          'Untuk kebutuhan konten digital yang lebih luas, publikasi jurnalistik dapat diselaraskan dengan pengelolaan website dan strategi komunikasi. PixxelPro Digital dapat menjadi tujuan konsultasi untuk kebutuhan konten dan pengembangan digital, termasuk informasi mengenai kesempatan magang yang tersedia melalui kanal resminya.',
-        ],
-      },
-    ],
-    conclusion: 'Jasa jurnalistik dan penulisan artikel membantu sekolah serta instansi di Malang menyampaikan informasi yang jelas, akurat, dan bermanfaat.',
-    conclusionClosing: 'Hasil terbaik dimulai dari brief lengkap, sumber tepercaya, verifikasi, etika publikasi, dan proses persetujuan yang tertib. Untuk kebutuhan konten digital serta informasi tempat magang, arahkan komunikasi melalui kanal resmi PixxelPro Digital.',
-    faqs: [
-      {
-        question: 'Apa saja layanan jasa jurnalistik untuk sekolah?',
-        answer: 'Layanan dapat mencakup penulisan berita kegiatan, artikel program, wawancara, penyuntingan, caption foto, dan pendampingan publikasi sesuai ruang lingkup yang disepakati.',
-      },
-      {
-        question: 'Apakah artikel sekolah harus selalu berupa berita?',
-        answer: 'Tidak. Sekolah dapat menerbitkan berita aktual, artikel informatif, profil program, atau konten edukasi. Format dipilih berdasarkan tujuan dan bahan yang tersedia.',
-      },
-      {
-        question: 'Berapa lama penulisan artikel jurnalistik?',
-        answer: 'Waktu pengerjaan bergantung pada kelengkapan bahan, kebutuhan wawancara, panjang artikel, tingkat verifikasi, dan proses persetujuan.',
-      },
-      {
-        question: 'Apakah jasa jurnalistik menjamin artikel masuk halaman pertama Google?',
-        answer: 'Tidak. Penyedia jasa tidak dapat menjamin peringkat tertentu. SEO dipengaruhi banyak faktor, termasuk relevansi, kualitas situs, persaingan, dan pengalaman pengguna.',
-      },
-      {
-        question: 'Bagaimana menghubungi PixxelPro Digital?',
-        answer: 'Gunakan kanal resmi PixxelPro Digital untuk konsultasi kebutuhan konten, publikasi digital, atau informasi kesempatan magang yang sedang dibuka.',
-      },
-    ],
-    ctaBox: {
-      badge: 'Jasa Jurnalistik & Penulisan Artikel Malang',
-      title: 'Butuh Artikel Berkualitas untuk Sekolah atau Instansi Anda?',
-      desc: 'PixxelPro Digital menyediakan jasa jurnalistik dan penulisan artikel untuk sekolah serta instansi di Malang dengan proses verifikasi dan pendampingan.',
-      btnLabel: 'Konsultasi Konten via WhatsApp',
-      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
-    },
-  },
-  {
     id: 'post-24',
     slug: 'fitur-website-sekolah-malang',
     title: 'Fitur Website Sekolah di Malang yang Perlu Disiapkan',
@@ -2396,7 +1430,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Jasa Website',
     categorySlug: 'jasa-website',
     date: '28 November 2026',
-    isoDate: '2026-11-28T12:00:00+07:00',
+    isoDate: '2026-11-28T11:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/Siswa-SMK-magang-mengembangkan-website-sekolah-bersama-mentor.webp',
@@ -2534,7 +1568,6 @@ export const blogPosts: BlogPost[] = [
       btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website%20untuk%20UMKM%20atau%20sekolah.',
     },
   },
-
   {
     id: 'post-23',
     slug: 'cara-memilih-jasa-pembuatan-website-malang',
@@ -2544,7 +1577,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Jasa Website',
     categorySlug: 'jasa-website',
     date: '28 November 2026',
-    isoDate: '2026-11-28T10:00:00+07:00',
+    isoDate: '2026-11-28T09:00:00+07:00',
     readTime: '9 menit baca',
     featured: false,
     image: '/images/blog/Pengusaha-pria-membandingkan-portofolio-website-di-tablet.webp',
@@ -2812,6 +1845,469 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    id: 'post-36',
+    slug: 'portofolio-pkl-dkv-desain-grafis',
+    title: 'Cara Membangun Portofolio Desain Grafis Selama PKL DKV',
+    metaTitle: 'Cara Membuat Portofolio PKL DKV yang Meyakinkan',
+    excerpt: 'Pelajari cara menyusun portofolio PKL DKV dari karya desain, proses kreatif, hingga studi kasus. Bangun bukti kompetensi secara jujur dan terarah.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '27 November 2026',
+    isoDate: '2026-11-27T17:00:00+07:00',
+    readTime: '10 menit baca',
+    featured: false,
+    image: '/images/blog/peserta-pkl-dkv-menyusun-portofolio-desain-grafis.webp',
+    imageAlt: 'peserta-pkl-dkv-menyusun-portofolio-desain-grafis',
+    secondImage: {
+      src: '/images/blog/mentor-meninjau-presentasi-studi-kasus-desain-magang-dkv.webp',
+      alt: 'mentor-meninjau-presentasi-studi-kasus-desain-magang-dkv',
+      caption: 'Mentor meninjau presentasi studi kasus desain magang DKV.',
+    },
+    readAlso: {
+      title: 'Magang DKV dan Praktik Desain Konten Media Sosial di Malang',
+      slug: 'magang-dkv-desain-konten-media-sosial',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'portofolio PKL DKV',
+      'portofolio desain grafis SMK',
+      'contoh portofolio anak DKV',
+      'studi kasus desain',
+      'karya magang desain',
+      'cara membuat portofolio desain pemula',
+      'PixxelPro Digital',
+    ],
+    intro: 'Portofolio PKL DKV adalah kumpulan karya terpilih yang memperlihatkan kemampuan desain, proses kreatif, dan kontribusi peserta selama praktik kerja.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Portofolio menunjukkan bukti kompetensi, bukan sekadar kumpulan gambar.',
+          'Pilih karya yang relevan dan jelaskan brief, proses, keputusan, serta peran pribadi.',
+          'Pastikan izin publikasi diperoleh sebelum menampilkan karya dari proyek klien.',
+        ],
+      },
+      {
+        heading: 'Apa itu portofolio PKL DKV?',
+        body: [
+          'Portofolio PKL DKV adalah kumpulan karya terpilih yang menunjukkan kemampuan, proses berpikir, dan kontribusi peserta selama menjalani praktik kerja. Portofolio membantu guru, mentor, atau calon pemberi kerja memahami kemampuan peserta melalui bukti yang konkret.',
+          'Portofolio bukan sekadar folder berisi gambar akhir. Karya perlu disertai konteks singkat, seperti tujuan desain, audiens, media, peran pribadi, perangkat yang digunakan, dan tantangan yang diselesaikan. Penjelasan tersebut membantu pembaca menilai proses, bukan hanya estetika.',
+          'Tidak semua pekerjaan selama PKL otomatis boleh dipublikasikan. Peserta harus memeriksa izin penggunaan karya, aset, nama klien, dan data internal. Jika belum memperoleh izin, gunakan versi latihan atau studi kasus fiktif yang tidak membocorkan informasi proyek.',
+        ],
+      },
+      {
+        heading: 'Karya apa yang layak dimasukkan ke portofolio?',
+        body: [
+          'Pilih karya yang menunjukkan variasi kompetensi dan kualitas pengerjaan, bukan hanya jumlah. Untuk peserta DKV, karya dapat mencakup poster, feed media sosial, flyer, identitas visual, ilustrasi, atau wireframe jika memang dikerjakan dan boleh ditampilkan.',
+          'Desain feed dan carousel: Tampilkan tujuan konten, target audiens, pesan utama, serta bagaimana hierarki visual membantu pembaca mengikuti informasi. Jika menampilkan satu rangkaian carousel, sertakan beberapa slide yang mewakili alur dan konsistensi desain.',
+          'Flyer atau poster digital: Jelaskan konteks penggunaan, ukuran media, informasi utama, dan alasan pemilihan komposisi. Pastikan teks yang ditampilkan tetap terbaca dan elemen visual tidak mengganggu pesan.',
+        ],
+      },
+      {
+        heading: 'Identitas visual dan wireframe dalam portofolio',
+        body: [
+          'Jika membuat konsep identitas visual, tampilkan elemen yang memang menjadi bagian dari tugas, seperti logo, warna, tipografi, dan contoh penerapan. Jangan mengklaim sebagai identitas final sebuah perusahaan jika karya hanya berupa eksplorasi atau latihan.',
+          'Wireframe dapat menunjukkan kemampuan menyusun struktur informasi dan alur pengguna. Jelaskan masalah yang ingin diselesaikan, siapa pengguna yang dituju, dan alasan penempatan elemen. Hindari menampilkan data akun atau informasi sensitif pada tangkapan layar.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menyusun studi kasus desain dalam portofolio?',
+        body: [
+          'Studi kasus yang baik menjelaskan masalah, proses, keputusan, dan hasil secara ringkas. Struktur ini membuat portofolio lebih informatif daripada sekadar menampilkan mockup yang menarik.',
+          'Mulailah dengan ringkasan kebutuhan. Tuliskan jenis materi, audiens, pesan, dan kanal publikasi. Jika proyek berasal dari klien, gunakan deskripsi umum yang telah disetujui dan hindari informasi rahasia.',
+          'Sertakan sketsa, moodboard, atau beberapa alternatif yang relevan apabila diizinkan. Pilih dokumentasi yang menunjukkan perkembangan gagasan, bukan semua file mentah tanpa kurasi.',
+        ],
+      },
+      {
+        heading: 'Menjelaskan keputusan desain dan peran pribadi',
+        body: [
+          'Terangkan alasan pemilihan warna, tipografi, layout, atau gaya ilustrasi. Hubungkan keputusan tersebut dengan tujuan komunikasi. Penjelasan harus jujur dan tidak melebih-lebihkan dampak yang tidak pernah diukur.',
+          'Jika proyek dikerjakan bersama tim, sebutkan bagian yang benar-benar dikerjakan sendiri dan kontribusi anggota lain secara proporsional. Kejujuran tentang peran merupakan sinyal profesional yang penting.',
+        ],
+      },
+      {
+        heading: 'Bagaimana cara membuat portofolio meski pengalaman masih sedikit?',
+        body: [
+          'Portofolio pemula dapat dibangun dari tugas sekolah, proyek latihan mandiri, dan karya PKL yang diizinkan. Kualitas kurasi serta penjelasan proses lebih penting daripada memaksakan banyak karya.',
+          'Pilih beberapa karya terbaik yang mewakili kemampuan berbeda. Perbaiki presentasi dengan konsistensi ukuran gambar, latar yang sederhana, tipografi yang mudah dibaca, dan keterangan singkat. Jangan mengubah hasil proyek klien sehingga seolah-olah kontribusi pribadi lebih besar.',
+          'Jika belum memiliki proyek yang boleh dipublikasikan, buat studi kasus fiktif dengan merek rekaan. Beri label jelas sebagai proyek konsep atau latihan mandiri. Cara ini memungkinkan peserta menunjukkan kemampuan tanpa mengungkap pekerjaan internal tempat magang.',
+        ],
+      },
+      {
+        heading: 'Apa kesalahan yang sering membuat portofolio DKV kurang meyakinkan?',
+        body: [
+          'Portofolio menjadi kurang meyakinkan ketika terlalu banyak karya tanpa kurasi, tidak ada konteks, visual tidak konsisten, atau kontribusi peserta tidak dijelaskan. Kesalahan lain adalah menggunakan aset tanpa izin dan mengklaim hasil tim sebagai karya individu.',
+          'Hindari menampilkan setiap tugas hanya karena pernah dikerjakan. Pilih karya yang paling relevan dengan bidang yang dituju. Periksa ejaan, resolusi gambar, urutan halaman, dan tautan sebelum membagikan portofolio.',
+          'Jangan membuat klaim performa seperti peningkatan penjualan atau engagement jika tidak memiliki data yang dapat diverifikasi. Jika hasil belum diukur, jelaskan output yang benar-benar dibuat dan proses yang dilakukan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menjaga etika saat menampilkan karya PKL?',
+        body: [
+          'Etika portofolio dimulai dari meminta izin. Karya klien, logo, materi kampanye, data audiens, dan dokumen internal dapat memiliki batas penggunaan. Peserta harus mengikuti kebijakan tempat magang dan arahan mentor sebelum mengunggah materi.',
+          'Jika izin tidak diberikan, buat ulang konsep dengan brief fiktif dan aset yang sah digunakan. Jangan menghapus watermark atau mengubah atribusi untuk membuat karya pihak lain tampak sebagai karya sendiri.',
+          'Simpan file kerja dengan rapi dan buat salinan cadangan sesuai kebijakan. Hindari menyimpan data sensitif pada perangkat atau akun pribadi tanpa izin. Sikap ini menunjukkan bahwa peserta memahami tanggung jawab profesional, bukan hanya kemampuan visual.',
+        ],
+      },
+    ],
+    conclusion: 'Bangun portofolio sejak awal PKL dengan mencatat brief, proses, revisi, dan hasil yang boleh didokumentasikan.',
+    conclusionClosing: 'Kurasi karya yang paling kuat, jelaskan kontribusi secara jujur, dan minta izin sebelum mempublikasikan aset proyek. Untuk memahami jenis kompetensi dan aktivitas DKV yang tercantum dalam program PixxelPro, baca halaman kompetensi yang dipelajari dan program magang SMK/PKL. Informasi tersebut dapat membantu peserta menentukan jenis karya yang relevan untuk dikembangkan.',
+    faqs: [
+      {
+        question: 'Berapa banyak karya yang harus ada dalam portofolio PKL DKV?',
+        answer: 'Tidak ada jumlah universal. Pilih karya yang paling relevan dan dapat dijelaskan proses serta kontribusinya. Beberapa studi kasus yang kuat lebih baik daripada banyak karya tanpa konteks.',
+      },
+      {
+        question: 'Apakah tugas sekolah boleh dimasukkan ke portofolio?',
+        answer: 'Boleh, selama karya tersebut memang dibuat sendiri atau kontribusinya dijelaskan dengan jujur. Beri label jika karya merupakan tugas sekolah atau proyek konsep.',
+      },
+      {
+        question: 'Bolehkah menampilkan desain klien dari tempat PKL?',
+        answer: 'Hanya jika mendapat izin sesuai kebijakan tempat magang dan pemilik proyek. Jangan menampilkan informasi rahasia atau data internal.',
+      },
+      {
+        question: 'Apa isi studi kasus desain yang baik?',
+        answer: 'Sertakan brief, tujuan, audiens, proses, keputusan desain, hasil, dan peran pribadi. Pastikan setiap informasi akurat dan tidak mengungkap data rahasia.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Portofolio PKL DKV',
+      title: 'Ingin Membangun Portofolio Desain Selama PKL?',
+      desc: 'PixxelPro Digital membuka kesempatan PKL DKV dengan proyek desain nyata dan pendampingan untuk membangun portofolio.',
+      btnLabel: 'Tanya Posisi PKL DKV via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-35',
+    slug: 'magang-mahasiswa-ilmu-komunikasi-malang',
+    title: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital dan Cara Memilih Tempat yang Tepat',
+    metaTitle: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital',
+    excerpt: 'Cari magang mahasiswa ilmu komunikasi Malang? Kenali bidang jurnalistik, content writer, media sosial, dan digital marketing, lalu konsultasi via WhatsApp.',
+    category: 'Internship Mahasiswa',
+    categorySlug: 'internship-mahasiswa',
+    date: '27 November 2026',
+    isoDate: '2026-11-27T15:00:00+07:00',
+    readTime: '18 menit baca',
+    featured: true,
+    image: '/images/blog/magang-ilmu-komunikasi-malang-mentoring.webp',
+    imageAlt: 'mahasiswa-ilmu-komunikasi-berdiskusi-rencana-konten-bersama-mentor',
+    secondImage: {
+      src: '/images/blog/magang-ilmu-komunikasi-malang-portofolio.webp',
+      alt: 'mahasiswa-magang-menyusun-portofolio-konten-dan-laporan-magang',
+      caption: 'Mahasiswa magang menyusun portofolio konten dan laporan magang di laptop.',
+    },
+    readAlso: {
+      title: 'Magang Jurnalistik Mahasiswa dan Content Writer sebagai Jalur Karier Komunikasi di Malang',
+      slug: 'magang-jurnalistik-mahasiswa',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'magang mahasiswa ilmu komunikasi Malang',
+      'internship ilmu komunikasi Malang',
+      'magang jurnalistik mahasiswa',
+      'magang content writer',
+      'magang social media mahasiswa',
+      'magang manajemen digital marketing',
+      'PixxelPro Digital',
+    ],
+    intro: 'Magang mahasiswa ilmu komunikasi Malang di Pixxelpro Digital memberi pengalaman kerja nyata di bidang jurnalistik, content writing, media sosial, dan pemasaran digital sebelum lulus.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Magang mahasiswa ilmu komunikasi Malang paling bermanfaat bila berbasis proyek nyata, memiliki mentor, dan menghasilkan portofolio yang dapat ditunjukkan kepada calon pemberi kerja.',
+          'Survei NACE mencatat tingkat konversi magang menjadi karyawan penuh waktu sebesar 63,1 persen untuk peserta magang 2024-25 pada pemberi kerja di Amerika Serikat.',
+          'Bidang yang sesuai meliputi jurnalistik, content writer, media sosial, dan manajemen digital marketing.',
+          'PixxelPro Digital di Mojolangu, Kota Malang, menjalankan program internship mahasiswa berbasis proyek riil, dengan konfirmasi posisi melalui WhatsApp.',
+        ],
+      },
+      {
+        heading: 'Apa itu magang mahasiswa ilmu komunikasi di Pixxelpro Digital?',
+        body: [
+          'Magang mahasiswa ilmu komunikasi di Pixxelpro Digital adalah praktik kerja terarah tempat mahasiswa menerapkan teori komunikasi pada proyek konten, media sosial, dan pemasaran nyata.',
+          'Pixxelpro Digital adalah perusahaan yang melayani kebutuhan komunikasi dan pemasaran digital klien, seperti pengelolaan media sosial, pembuatan website, optimasi mesin pencari, penulisan konten, dan branding online. Dalam program magang, mahasiswa ilmu komunikasi ikut mengerjakan sebagian pekerjaan tersebut di bawah arahan mentor.',
+          'Di Malang, pilihan tempat magang komunikasi cukup beragam, mulai dari media, instansi, hingga agency. Pixxelpro Digital menarik bagi mahasiswa karena satu tempat dapat memperkenalkan beberapa peran sekaligus, misalnya penulisan, media sosial, dan analitik kinerja konten.',
+        ],
+      },
+      {
+        heading: 'Mengapa magang mahasiswa ilmu komunikasi perlu dilakukan sebelum lulus?',
+        body: [
+          'Magang mahasiswa ilmu komunikasi membantu mahasiswa membuktikan keterampilan lewat karya nyata, memahami budaya kerja industri, dan memperkuat peluang diterima kerja setelah lulus.',
+          'Badan Pusat Statistik mencatat Tingkat Pengangguran Terbuka lulusan Diploma IV, S1, S2, dan S3 sebesar 5,39 persen pada Sakernas Agustus 2025, sedikit di atas angka nasional sebesar 4,85 persen. Angka ini menunjukkan bahwa ijazah saja belum menjamin lulusan cepat terserap kerja.',
+          'Manfaat praktis magang bagi mahasiswa ilmu komunikasi ada tiga. Pertama, mahasiswa memiliki portofolio yang dapat ditunjukkan saat melamar kerja. Kedua, mahasiswa mengenal alat dan alur kerja industri secara langsung. Ketiga, mahasiswa membangun jejaring profesional yang dapat memberi rekomendasi.',
+        ],
+      },
+      {
+        heading: 'Bidang magang apa saja yang cocok untuk mahasiswa ilmu komunikasi?',
+        body: [
+          'Bidang magang yang cocok untuk mahasiswa ilmu komunikasi meliputi jurnalistik, content writer, pengelolaan media sosial, dan manajemen digital marketing, sesuai minat dan kompetensi mahasiswa.',
+          'Magang jurnalistik mahasiswa melatih riset, verifikasi fakta, wawancara, dan penulisan berita sesuai kaidah jurnalistik. Mahasiswa belajar menulis pembuka berita yang jelas, memilih sudut pandang, dan menjaga akurasi.',
+          'Magang content writer berfokus pada tulisan untuk kebutuhan merek, seperti artikel blog, naskah media sosial, deskripsi produk, dan copywriting. Mahasiswa belajar riset kata kunci, menyusun kerangka artikel, dan menyesuaikan gaya bahasa dengan audiens.',
+        ],
+      },
+      {
+        heading: 'Bagaimana cara kerja magang berbasis proyek di Pixxelpro Digital?',
+        body: [
+          'Magang berbasis proyek di Pixxelpro Digital berjalan dari pengarahan tugas, pengerjaan bersama mentor, peninjauan hasil, hingga publikasi atau penyerahan karya kepada klien dan tim.',
+          'Alur kerjanya biasanya dimulai dari brief, yaitu ringkasan tujuan, audiens, dan batasan pekerjaan. Mahasiswa kemudian melakukan riset, menyusun draf, meminta masukan mentor, merevisi, dan menyerahkan hasil akhir.',
+          'Umpan balik berkala membuat kemampuan mahasiswa meningkat lebih cepat dibanding bekerja sendiri. Situs PixxelPro Digital menyebut programnya berbasis proyek riil dengan pendampingan mentor dan umpan balik berkala, sehingga mahasiswa tidak hanya mengerjakan tugas administratif.',
+        ],
+      },
+      {
+        heading: 'Apa yang ditawarkan PixxelPro Digital untuk mahasiswa magang di Malang?',
+        body: [
+          'PixxelPro Digital di Mojolangu, Kota Malang, menawarkan program internship mahasiswa berbasis proyek riil dengan mentor, dukungan dokumen resmi, dan peluang membangun portofolio profesional.',
+          'Layanan perusahaan mencakup digital marketing, pembuatan website, SEO, social media marketing, branding online, copywriting, dan jurnalistik. Ragam layanan ini memberi konteks proyek yang luas bagi mahasiswa komunikasi.',
+          'Halaman internship mahasiswa PixxelPro Digital menyebut program untuk mahasiswa D3, D4, dan S1 dengan penugasan proyek dan studi kasus terapan, kolaborasi tim lintas disiplin, kesesuaian konversi SKS atau magang mandiri, serta portofolio profesional.',
+        ],
+      },
+      {
+        heading: 'Bagaimana mahasiswa memadukan latar belakang komunikasi dan manajemen dalam magang?',
+        body: [
+          'Mahasiswa ilmu komunikasi umumnya kuat pada pesan dan audiens, sedangkan mahasiswa manajemen kuat pada perencanaan dan pengukuran, sehingga keduanya saling melengkapi dalam proyek digital marketing.',
+          'Mahasiswa ilmu komunikasi memakai kemampuan menulis, analisis audiens, penyusunan pesan, etika penyampaian informasi, dan pemahaman media. Kompetensi ini berguna pada penulisan artikel, naskah media sosial, siaran pers, dan strategi konten.',
+          'Dalam tim campuran, mahasiswa komunikasi dapat memimpin penulisan pesan, sedangkan mahasiswa manajemen dapat memimpin jadwal dan pelaporan. Kolaborasi seperti ini mencerminkan cara kerja tim agency yang sebenarnya.',
+        ],
+      },
+      {
+        heading: 'Faktor apa yang perlu dipertimbangkan saat memilih tempat magang komunikasi di Malang?',
+        body: [
+          'Faktor utama memilih tempat magang komunikasi di Malang meliputi kesesuaian proyek dengan jurusan, kualitas mentor, kejelasan tugas, dukungan dokumen kampus, dan peluang menghasilkan portofolio.',
+        ],
+        list: [
+          'Kesesuaian proyek dengan jurusan: Tanyakan apakah tugas harian berkaitan dengan penulisan, media sosial, atau pemasaran.',
+          'Kualitas pendampingan: Pastikan ada mentor yang memberi umpan balik berkala.',
+          'Kejelasan tugas dan target: Tugas yang jelas membantu mahasiswa mengukur kemajuan.',
+          'Dukungan dokumen: Periksa apakah tempat magang dapat membantu surat pengantar dan penilaian.',
+          'Lokasi dan jadwal: Pertimbangkan jarak, sistem pelaksanaan, dan jadwal kuliah.',
+          'Peluang portofolio: Tanyakan apakah karya hasil magang boleh dicantumkan sebagai bukti kemampuan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menyusun portofolio dan laporan magang yang kuat?',
+        body: [
+          'Portofolio magang yang kuat berisi karya terpilih, penjelasan peran, tujuan, proses, dan hasil, sedangkan laporan magang mencatat kegiatan, pembelajaran, dan capaian secara runtut.',
+          'Mahasiswa sebaiknya menyimpan karya sejak minggu pertama magang. Setiap karya dicatat bersama konteks, yaitu siapa audiensnya, apa tujuannya, dan peran mahasiswa di dalamnya.',
+          'Laporan magang dapat disusun mingguan agar mudah dirangkum. Catatan mingguan juga membantu mahasiswa mengingat tugas yang telah dikerjakan saat menyusun laporan akhir untuk kampus.',
+        ],
+      },
+      {
+        heading: 'Bagaimana alur mendaftar magang di PixxelPro Digital?',
+        body: [
+          'Alur mendaftar magang di PixxelPro Digital dimulai dengan memilih bidang, menyiapkan surat pengantar kampus atau CV singkat, lalu mengonfirmasi posisi dan jadwal melalui WhatsApp resmi.',
+          'Langkah pertama adalah menentukan bidang yang diminati, misalnya penulisan, media sosial, atau digital marketing. Langkah kedua adalah menyiapkan surat pengantar dari kampus atau CV singkat yang memuat pengalaman dan contoh karya.',
+          'Langkah ketiga adalah menghubungi tim PixxelPro Digital melalui WhatsApp resmi untuk menanyakan ketersediaan posisi dan jadwal periode. Sistem pelaksanaan, termasuk pembagian jadwal dan metode kerja, dibahas saat sesi koordinasi pendaftaran.',
+        ],
+      },
+    ],
+    conclusion: 'Magang mahasiswa ilmu komunikasi Malang memberi manfaat lebih besar saat bidangnya sesuai minat, tugasnya berbasis proyek nyata, dan mentornya aktif memberi umpan balik.',
+    conclusionList: [
+      'Tentukan bidang yang paling sesuai dengan minat, mulai dari jurnalistik, content writer, media sosial, hingga digital marketing.',
+      'Nilai tempat magang dari kejelasan tugas, pendampingan, dukungan dokumen, dan peluang portofolio.',
+      'Simpan karya dan catatan kegiatan sejak minggu pertama agar portofolio dan laporan mudah disusun.',
+      'Hubungi PixxelPro Digital melalui WhatsApp resmi untuk menanyakan posisi, jadwal, dan kecocokan bidang.',
+    ],
+    conclusionClosing: 'Untuk pendalaman, baca magang jurnalistik mahasiswa dan content writer. Kenali lebih jauh PixxelPro Digital dan program magangnya sebelum menentukan pilihan.',
+    faqs: [
+      {
+        question: 'Apakah mahasiswa ilmu komunikasi bisa magang di Pixxelpro Digital?',
+        answer: 'Bisa. Mahasiswa ilmu komunikasi dapat magang di Pixxelpro Digital pada bidang penulisan, media sosial, jurnalistik, dan pemasaran digital. Kecocokan bidang dan ketersediaan posisi sebaiknya ditanyakan langsung melalui WhatsApp.',
+      },
+      {
+        question: 'Berapa lama durasi magang mahasiswa ilmu komunikasi?',
+        answer: 'Durasi magang mahasiswa ilmu komunikasi bervariasi menurut aturan kampus dan kesepakatan dengan tempat magang. PixxelPro Digital menyebut sistem pelaksanaan sesuai kesepakatan, sehingga periode dikonfirmasi saat koordinasi pendaftaran.',
+      },
+      {
+        question: 'Apakah magang di Pixxelpro Digital bisa dikonversi menjadi SKS?',
+        answer: 'Halaman internship PixxelPro Digital menyebut kesesuaian konversi SKS atau magang mandiri. Ketentuan akhir tetap mengikuti aturan program studi dan kampus masing-masing.',
+      },
+      {
+        question: 'Apakah mahasiswa dari luar Malang bisa mendaftar magang di PixxelPro Digital?',
+        answer: 'Bisa. PixxelPro Digital terbuka bagi peserta dari luar Malang Raya. Sistem pelaksanaan dan jadwal dibahas bersama tim melalui WhatsApp agar sesuai dengan kondisi mahasiswa.',
+      },
+      {
+        question: 'Apa yang perlu disiapkan sebelum melamar magang komunikasi?',
+        answer: 'Mahasiswa perlu menyiapkan surat pengantar kampus atau CV singkat, beberapa contoh karya, dan gambaran bidang yang diminati. Contoh karya dapat berupa tulisan, desain, atau konsep konten yang pernah dibuat.',
+      },
+      {
+        question: 'Apakah magang pasti berujung pada pekerjaan tetap?',
+        answer: 'Tidak. Magang tidak menjamin pekerjaan tetap karena hasilnya bergantung pada kinerja mahasiswa dan kebutuhan perusahaan.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Magang Ilmu Komunikasi Malang',
+      title: 'Cari Magang Ilmu Komunikasi di Malang? Konsultasi Sekarang!',
+      desc: 'PixxelPro Digital membuka kesempatan magang bagi mahasiswa ilmu komunikasi dan manajemen di Malang dan luar kota.',
+      btnLabel: 'Tanya Posisi Magang via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-34',
+    slug: 'magang-jurnalistik-mahasiswa',
+    title: 'Magang Jurnalistik Mahasiswa dan Content Writer sebagai Jalur Karier Komunikasi di Malang',
+    metaTitle: 'Magang Jurnalistik Mahasiswa dan Content Writer Malang',
+    excerpt: 'Pelajari magang jurnalistik mahasiswa dan magang content writer di Malang, tugas harian, keterampilan, dan tips portofolio. Tanyakan posisi via WhatsApp.',
+    category: 'Internship Mahasiswa',
+    categorySlug: 'internship-mahasiswa',
+    date: '27 November 2026',
+    isoDate: '2026-11-27T13:00:00+07:00',
+    readTime: '14 menit baca',
+    featured: false,
+    image: '/images/blog/magang-content-writer-penyuntingan.webp',
+    imageAlt: 'mahasiswa-magang-content-writer-menyunting-draf-artikel-bersama-editor',
+    secondImage: {
+      src: '/images/blog/magang-jurnalistik-mahasiswa-wawancara.webp',
+      alt: 'mahasiswa-magang-jurnalistik-mewawancarai-pemilik-usaha-lokal',
+      caption: 'Mahasiswa magang jurnalistik mewawancarai pemilik usaha lokal di Malang.',
+    },
+    readAlso: {
+      title: 'Magang Mahasiswa Ilmu Komunikasi Malang di Pixxelpro Digital dan Cara Memilih Tempat yang Tepat',
+      slug: 'magang-mahasiswa-ilmu-komunikasi-malang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'magang jurnalistik mahasiswa',
+      'magang content writer',
+      'magang mahasiswa ilmu komunikasi Malang',
+      'internship ilmu komunikasi Malang',
+      'riset dan verifikasi fakta',
+      'wawancara',
+      'penyuntingan',
+      'copywriting',
+      'SEO',
+      'portofolio tulisan',
+      'PixxelPro Digital',
+    ],
+    intro: 'Magang jurnalistik mahasiswa melatih riset, wawancara, dan penulisan berita yang akurat, sedangkan magang content writer melatih tulisan persuasif yang dioptimalkan untuk pencarian dan kebutuhan audiens.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Reuters Institute Digital News Report 2026 mencatat 64 persen warga Indonesia memperoleh berita dari platform media sosial dan video.',
+          'Magang jurnalistik menekankan fakta, verifikasi, dan etika, sedangkan magang content writer menekankan tujuan merek dan kebutuhan pencarian.',
+          'Kedua magang melatih riset, kejelasan bahasa, ketelitian, dan kemampuan menerima revisi.',
+          'Portofolio sebaiknya memuat karya terpilih beserta konteks, peran, tujuan, dan hasil.',
+        ],
+      },
+      {
+        heading: 'Mengapa magang jurnalistik mahasiswa makin relevan di era media sosial?',
+        body: [
+          'Magang jurnalistik mahasiswa makin relevan karena publik Indonesia kini banyak mengakses berita lewat media sosial, sehingga akurasi dan kemampuan menulis ringkas menjadi keterampilan yang dibutuhkan.',
+          'Halaman Indonesia pada Reuters Institute Digital News Report 2026 menyebut platform seperti WhatsApp, YouTube, Facebook, dan TikTok sangat populer, dan 64 persen warga Indonesia melaporkan memperoleh berita dari platform tersebut. Data ini berasal dari survei yang dilaporkan responden, bukan dari penghitungan lalu lintas situs.',
+          'Konsekuensinya, calon jurnalis dan penulis harus bersaing dengan beragam konten di linimasa yang sama. Tulisan yang jelas, akurat, dan mudah diverifikasi lebih mudah dipercaya dibanding konten yang hanya mengejar perhatian.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan magang jurnalistik mahasiswa dan magang content writer?',
+        body: [
+          'Magang jurnalistik mahasiswa menekankan fakta, verifikasi, dan kepentingan publik, sedangkan magang content writer menekankan tujuan merek, kebutuhan pencarian, dan ajakan bertindak kepada audiens.',
+          'Dalam jurnalistik, tulisan disusun untuk menginformasikan publik. Wartawan memeriksa fakta, mengonfirmasi kepada narasumber, dan memegang kode etik, sehingga kepentingan pembaca ditempatkan di atas kepentingan pihak tertentu.',
+          'Dalam content writing, tulisan disusun untuk membantu merek berkomunikasi dengan audiensnya. Penulis konten memikirkan kata kunci, struktur yang mudah dipindai, nada merek, dan langkah yang diharapkan dari pembaca, seperti menghubungi atau mendaftar.',
+        ],
+      },
+      {
+        heading: 'Apa saja tugas harian dalam magang jurnalistik mahasiswa?',
+        body: [
+          'Tugas harian magang jurnalistik mahasiswa mencakup riset narasumber, verifikasi fakta, wawancara, penulisan berita atau feature, penyuntingan, dan penyesuaian naskah untuk kanal publikasi.',
+          'Riset dimulai dari memahami topik, mencari narasumber yang relevan, dan membaca dokumen pendukung. Verifikasi berarti memeriksa informasi pada lebih dari satu sumber sebelum ditulis. Mahasiswa belajar membedakan fakta, pendapat, dan dugaan.',
+          'Mahasiswa menyiapkan daftar pertanyaan, melakukan wawancara, mencatat jawaban dengan teliti, lalu menyusun berita dengan pembuka yang menjawab unsur utama kejadian. Latihan ini membangun kebiasaan menulis lugas dan runtut.',
+        ],
+      },
+      {
+        heading: 'Apa saja tugas harian dalam magang content writer?',
+        body: [
+          'Tugas harian magang content writer mencakup riset topik dan kata kunci, penyusunan kerangka, penulisan artikel, copywriting media sosial, penyuntingan, serta pembaruan konten berdasarkan performa.',
+          'Pekerjaan dimulai dari memahami audiens dan tujuan konten. Mahasiswa meriset pertanyaan yang sering dicari pembaca, lalu menyusun kerangka dengan judul dan subjudul yang jelas.',
+          'Setelah itu mahasiswa menulis draf, menyunting, dan menyerahkan hasil kepada mentor untuk ditinjau. Tulisan yang sudah terbit dapat dipantau performanya, misalnya jumlah pembaca dan waktu baca, kemudian diperbarui bila perlu.',
+        ],
+      },
+      {
+        heading: 'Keterampilan apa yang dilatih melalui magang jurnalistik dan content writer?',
+        body: [
+          'Magang jurnalistik dan content writer melatih riset, kejelasan bahasa, ketelitian, manajemen tenggat, empati pada audiens, dan kemampuan menerima revisi dari editor atau mentor.',
+        ],
+        list: [
+          'Riset: Mahasiswa belajar mencari, menyaring, dan mencatat sumber dengan rapi.',
+          'Kejelasan bahasa: Kalimat dilatih agar singkat, tepat, dan mudah dipahami pembaca awam.',
+          'Ketelitian: Fakta, nama, angka, dan ejaan diperiksa sebelum tulisan terbit.',
+          'Manajemen tenggat: Mahasiswa belajar membagi waktu antara riset, penulisan, dan revisi.',
+          'Empati pada audiens: Penulis belajar memahami kebutuhan dan tingkat pengetahuan pembaca.',
+          'Penerimaan revisi: Catatan editor dipakai untuk memperbaiki tulisan, bukan dianggap sebagai kegagalan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memilih tempat magang penulisan yang tepat di Malang?',
+        body: [
+          'Pilih tempat magang penulisan di Malang yang memberi tugas menulis nyata, menyediakan editor atau mentor, mengizinkan karya masuk portofolio, dan sejalan dengan arah karier mahasiswa.',
+          'Mahasiswa dapat mengajukan beberapa pertanyaan sebelum memutuskan. Apakah tugasnya benar-benar menulis, siapa yang meninjau tulisan, dan apakah hasil karya boleh ditampilkan sebagai portofolio.',
+          'PixxelPro Digital menjalankan layanan copywriting dan jurnalistik di samping SEO dan social media marketing, sehingga proyek penulisan dapat berkaitan dengan kebutuhan klien nyata. Pembahasan menyeluruh tentang peluang di bidang ini tersedia pada artikel pilar magang mahasiswa ilmu komunikasi Malang.',
+        ],
+      },
+      {
+        heading: 'Apa kesalahan umum mahasiswa dalam magang jurnalistik dan content writer?',
+        body: [
+          'Kesalahan umum dalam magang jurnalistik dan content writer meliputi menyalin sumber tanpa verifikasi, menulis tanpa memahami audiens, mengabaikan revisi, dan tidak menyimpan karya untuk portofolio.',
+          'Menyalin sumber tanpa verifikasi berisiko menyebarkan informasi keliru dan melanggar etika kepenulisan. Mahasiswa perlu menulis ulang dengan kata sendiri, mencantumkan sumber, dan memeriksa kebenaran informasi.',
+          'Menulis tanpa memahami audiens membuat tulisan terasa umum. Mahasiswa perlu bertanya siapa pembacanya, apa yang mereka cari, dan tindakan apa yang diharapkan setelah membaca.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menyusun portofolio tulisan dari hasil magang?',
+        body: [
+          'Portofolio tulisan dari hasil magang sebaiknya memuat tiga sampai lima karya terpilih, masing-masing dengan konteks, peran penulis, tujuan, dan tautan publikasi bila tersedia.',
+          'Pilih karya yang menunjukkan ragam kemampuan, misalnya satu berita atau feature, satu artikel yang dioptimalkan untuk pencarian, dan satu contoh copywriting. Keragaman ini memperlihatkan kemampuan menyesuaikan gaya dengan kebutuhan.',
+          'Untuk tulisan klien, mintalah izin terlebih dahulu dan hindari membuka informasi rahasia. Portofolio yang rapi dan jujur lebih dipercaya dibanding portofolio yang berlebihan.',
+        ],
+      },
+    ],
+    conclusion: 'Magang jurnalistik mahasiswa dan magang content writer sama-sama membangun kemampuan menulis, tetapi tujuan, standar etika, dan ukuran keberhasilannya berbeda sehingga pilihan harus selaras dengan karier.',
+    conclusionList: [
+      'Pilih magang jurnalistik bila tertarik pada verifikasi fakta, wawancara, dan kepentingan publik.',
+      'Pilih magang content writer bila tertarik pada tulisan untuk merek, SEO, dan copywriting.',
+      'Simpan karya terpilih dan tulis konteksnya agar portofolio mudah dipahami.',
+    ],
+    conclusionClosing: 'Lanjutkan membaca magang social media mahasiswa dan magang manajemen digital marketing untuk melihat peran lain yang dapat dipilih. Gambaran besar program tersedia pada artikel pilar magang mahasiswa ilmu komunikasi Malang.',
+    faqs: [
+      {
+        question: 'Apakah magang jurnalistik harus dari jurusan ilmu komunikasi?',
+        answer: 'Tidak harus. Kemampuan menulis, ketelitian, dan rasa ingin tahu lebih menentukan. Namun, mahasiswa ilmu komunikasi umumnya sudah mengenal dasar penulisan berita, etika, dan analisis media sehingga lebih mudah beradaptasi.',
+      },
+      {
+        question: 'Apakah content writer perlu menguasai SEO?',
+        answer: 'Pengetahuan dasar SEO sangat membantu content writer. Content writer perlu memahami kata kunci, maksud pencarian, struktur judul, dan cara menulis jawaban yang jelas, sehingga artikel lebih mudah ditemukan pembaca.',
+      },
+      {
+        question: 'Apakah tulisan hasil magang boleh dimasukkan ke portofolio?',
+        answer: 'Boleh, selama mahasiswa mendapat izin dari tempat magang dan tidak membuka informasi rahasia klien. Mahasiswa dapat menampilkan tulisan beserta penjelasan peran dan tujuannya.',
+      },
+      {
+        question: 'Bagaimana cara bertanya tentang magang penulisan di PixxelPro Digital?',
+        answer: 'Mahasiswa dapat menghubungi PixxelPro Digital melalui WhatsApp resmi, menyampaikan jurusan dan bidang penulisan yang diminati, lalu menanyakan ketersediaan posisi dan jadwal periode.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Magang Jurnalistik & Content Writer',
+      title: 'Tertarik Magang Jurnalistik atau Content Writer?',
+      desc: 'PixxelPro Digital membuka kesempatan magang penulisan bagi mahasiswa ilmu komunikasi dan jurusan terkait di Malang.',
+      btnLabel: 'Tanya Posisi Magang via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
     id: 'post-21',
     slug: 'jasa-pembuatan-website-umkm-sekolah-malang',
     title: 'Jasa Pembuatan Website untuk UMKM dan Sekolah di Malang',
@@ -2820,7 +2316,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Teknologi Web',
     categorySlug: 'teknologi-web',
     date: '27 November 2026',
-    isoDate: '2026-11-27T17:00:00+07:00',
+    isoDate: '2026-11-27T11:00:00+07:00',
     readTime: '12 menit baca',
     featured: true,
     image: '/images/blog/jasa-pembuatan-website-1.webp',
@@ -3012,7 +2508,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
     date: '27 November 2026',
-    isoDate: '2026-11-27T13:00:00+07:00',
+    isoDate: '2026-11-27T09:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/aktivitas-magang-digital-agency-belajar-seo.webp',
@@ -3140,7 +2636,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '27 November 2026',
-    isoDate: '2026-11-27T09:00:00+07:00',
+    isoDate: '2026-11-27T08:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/peserta-pkl-dkv-desain-feed-dan-flyer-promosi.webp',
@@ -3271,7 +2767,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '26 November 2026',
-    isoDate: '2026-11-26T10:00:00+07:00',
+    isoDate: '2026-11-26T12:00:00+07:00',
     readTime: '12 menit baca',
     featured: true,
     image: '/images/blog/Peserta PKL DKV menyusun konsep identitas visual .webp',
@@ -3448,7 +2944,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '26 November 2026',
-    isoDate: '2026-11-26T09:00:00+07:00',
+    isoDate: '2026-11-26T10:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/peserta-magang-desain-ui-ux-website-digital-agency.webp',
@@ -3685,6 +3181,427 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    id: 'post-33',
+    slug: 'magang-dkv-desain-konten-media-sosial',
+    title: 'Magang DKV dan Praktik Desain Konten Media Sosial di Malang',
+    metaTitle: 'Magang DKV Desain Konten Media Sosial di Malang',
+    excerpt: 'Pelajari proses desain konten media sosial saat magang DKV, dari brief, layout, carousel hingga evaluasi. Kenali kompetensi yang dibutuhkan.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '25 November 2026',
+    isoDate: '2026-11-25T17:00:00+07:00',
+    readTime: '11 menit baca',
+    featured: false,
+    image: '/images/blog/peserta-magang-dkv-rancang-konten-media-sosial-promosi.webp',
+    imageAlt: 'peserta-magang-dkv-rancang-konten-media-sosial-promosi',
+    secondImage: {
+      src: '/images/blog/tim-kreatif-tinjau-konsistensi-desain-carousel-identitas-visual.webp',
+      alt: 'tim-kreatif-tinjau-konsistensi-desain-carousel-identitas-visual',
+      caption: 'Tim kreatif meninjau konsistensi desain carousel dan identitas visual.',
+    },
+    readAlso: {
+      title: 'Cara Membangun Portofolio Desain Grafis Selama PKL DKV',
+      slug: 'portofolio-pkl-dkv-desain-grafis',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'magang DKV desain konten media sosial',
+      'magang desain konten media sosial',
+      'desain feed Instagram',
+      'praktik desain carousel',
+      'desain promosi digital',
+      'konten visual untuk UMKM',
+      'PixxelPro Digital',
+    ],
+    intro: 'Magang DKV desain konten media sosial melatih peserta menerjemahkan brief menjadi feed, carousel, dan materi promosi yang jelas serta konsisten.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Desain media sosial menggabungkan prinsip DKV dengan tujuan komunikasi digital.',
+          'Proses dimulai dari brief, pesan utama, konsep visual, layout, review, hingga ekspor.',
+          'Konsistensi merek, keterbacaan, hak cipta, dan akurasi informasi perlu diperhatikan.',
+        ],
+      },
+      {
+        heading: 'Mengapa desain konten media sosial relevan untuk peserta DKV?',
+        body: [
+          'Desain konten media sosial relevan bagi peserta DKV karena menggabungkan prinsip komunikasi visual dengan kebutuhan publikasi digital. Peserta perlu menyampaikan pesan secara cepat, konsisten, dan sesuai karakter audiens serta identitas merek.',
+          'Konten media sosial dapat berupa feed tunggal, carousel, story, sampul video, atau materi kampanye. Setiap format memiliki konteks dan ukuran yang berbeda. Desainer perlu memastikan pesan tetap terbaca pada layar ponsel dan elemen penting tidak tertutup antarmuka platform.',
+          'Desain konten juga mempertemukan DKV dengan strategi komunikasi. Sebelum membuat visual, peserta perlu mengetahui tujuan konten: memberi informasi, memperkenalkan produk, mengajak audiens melakukan tindakan, atau membangun konsistensi identitas merek.',
+        ],
+      },
+      {
+        heading: 'Bagaimana proses membuat desain konten media sosial?',
+        body: [
+          'Proses pembuatan desain konten media sosial dimulai dari memahami brief dan audiens, menyusun pesan, mengembangkan konsep visual, membuat layout, memeriksa desain, lalu menyiapkan file sesuai format publikasi.',
+          'Memahami tujuan dan audiens: Tanyakan siapa yang akan melihat konten, informasi apa yang harus diingat, dan tindakan apa yang diharapkan. Konten untuk edukasi membutuhkan struktur informasi yang berbeda dari konten promosi produk. Pemahaman audiens membantu menentukan bahasa visual dan tingkat detail.',
+          'Menyusun pesan utama: Pilih satu pesan utama agar desain tidak dipenuhi terlalu banyak informasi. Headline perlu jelas, sedangkan detail tambahan ditempatkan sebagai informasi pendukung. Jika materi memuat harga, tanggal, lokasi, atau syarat, periksa kembali akurasinya sebelum desain final.',
+        ],
+      },
+      {
+        heading: 'Mengembangkan konsep visual dan menyusun layout',
+        body: [
+          'Gunakan referensi untuk menentukan arah visual, bukan menyalin desain pihak lain. Tentukan palet warna, tipografi, gaya foto atau ilustrasi, serta elemen grafis yang sesuai identitas merek. Pastikan semua aset memiliki izin penggunaan.',
+          'Atur hierarki informasi, kontras, jarak, dan ruang kosong. Periksa desain dalam ukuran layar ponsel, bukan hanya pada monitor besar. Pastikan teks penting tidak terlalu kecil dan kontras warna cukup.',
+          'Ekspor sesuai format dan dimensi yang diminta. Beri nama file yang konsisten, simpan versi final, dan lakukan pemeriksaan ejaan. Jika konten terdiri atas beberapa slide, periksa kesinambungan alur dari awal sampai akhir.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan desain feed, carousel, story, dan banner?',
+        body: [
+          'Setiap format konten memiliki fungsi komunikasi yang berbeda. Feed tunggal cocok untuk satu pesan utama, carousel membantu menyampaikan informasi bertahap, story mendukung komunikasi singkat dan cepat, sedangkan banner website mengikuti kebutuhan tata letak halaman.',
+          'Feed tunggal perlu memiliki fokus visual yang kuat dan pesan ringkas. Elemen utama harus segera terlihat ketika audiens menggulir halaman. Hindari menumpuk terlalu banyak detail yang membuat informasi utama kehilangan penekanan.',
+          'Carousel dapat digunakan untuk panduan, edukasi, atau penjelasan berurutan. Slide pertama perlu memberi konteks, slide berikutnya menyampaikan satu gagasan per bagian, dan slide akhir dapat merangkum atau mengarahkan tindakan. Konsistensi grid dan gaya visual menjaga pengalaman membaca.',
+        ],
+      },
+      {
+        heading: 'Story, banner, dan konsistensi identitas merek',
+        body: [
+          'Format vertikal cocok untuk informasi singkat dan interaksi cepat. Pastikan elemen utama berada di area aman dan tidak tertutup tombol antarmuka. Gunakan teks seperlunya agar audiens dapat memahami pesan dalam waktu singkat.',
+          'Banner website perlu mempertimbangkan ukuran layar, ruang teks, dan hubungan visual dengan halaman tujuan. Pesan dan tombol ajakan harus jelas, sedangkan gambar pendukung tidak boleh mengganggu keterbacaan.',
+          'Konsistensi merek dibangun dengan penggunaan elemen visual yang terarah dan berulang. Palet warna, tipografi, gaya ilustrasi, bentuk, dan aturan logo perlu diterapkan secara konsisten tanpa membuat seluruh konten terlihat monoton.',
+        ],
+      },
+      {
+        heading: 'Bagaimana mengevaluasi kualitas desain konten media sosial?',
+        body: [
+          'Evaluasi desain perlu melihat keterbacaan, kejelasan pesan, konsistensi merek, ketepatan format, dan kesesuaian dengan brief. Jika data performa tersedia dan peserta diberi akses, metrik dapat menjadi bahan evaluasi tambahan, tetapi jangan mengklaim dampak tanpa bukti.',
+          'Lakukan pemeriksaan visual dengan melihat desain pada perangkat berbeda. Minta orang lain membaca pesan utama tanpa penjelasan tambahan. Jika mereka sulit memahami maksud desain, sederhanakan struktur atau perjelas hierarki.',
+          'Ketika membahas performa, bedakan kualitas desain dari faktor lain seperti waktu publikasi, kualitas caption, relevansi topik, dan karakter audiens. Desain merupakan salah satu bagian dari keseluruhan komunikasi digital, bukan satu-satunya penentu hasil.',
+        ],
+      },
+      {
+        heading: 'Apa yang perlu diperhatikan terkait hak cipta dan aset visual?',
+        body: [
+          'Peserta harus menggunakan foto, ilustrasi, font, ikon, dan template yang memiliki izin penggunaan sesuai kebutuhan. Aset yang ditemukan melalui pencarian internet tidak otomatis bebas digunakan untuk proyek komersial.',
+          'Simpan catatan sumber aset dan lisensinya jika diperlukan. Gunakan aset dari pustaka resmi, materi yang disediakan pemilik proyek, atau karya buatan sendiri. Jangan menghapus watermark atau mengklaim karya orang lain sebagai hasil pribadi.',
+          'Perhatikan pula kerahasiaan materi klien. Jangan mengunggah draft, kalender konten, data audiens, atau kampanye yang belum dipublikasikan tanpa persetujuan. Kebiasaan ini penting bagi peserta yang ingin bekerja di bidang kreatif dan pemasaran digital.',
+        ],
+      },
+    ],
+    conclusion: 'Desain konten media sosial merupakan salah satu ruang praktik yang relevan bagi siswa DKV karena membutuhkan kemampuan visual sekaligus pemahaman audiens.',
+    conclusionClosing: 'Peserta perlu bekerja berdasarkan brief, memeriksa keterbacaan, menjaga identitas merek, dan memastikan aset digunakan secara sah. PixxelPro Digital mencantumkan layout feed sosial media dan desain flyer digital promosi sebagai contoh aktivitas bidang DKV. Untuk memastikan kesesuaian program dengan kebutuhan sekolah, calon peserta dapat membaca halaman program PKL dan mengonfirmasi detail penempatan kepada tim PixxelPro.',
+    faqs: [
+      {
+        question: 'Apakah siswa DKV bisa magang membuat konten media sosial?',
+        answer: 'Bisa, jika ruang lingkup program dan kebutuhan penempatan mencakup desain konten. PixxelPro mencantumkan layout feed sosial media dan flyer digital sebagai contoh penugasan bidang DKV.',
+      },
+      {
+        question: 'Apa saja format desain konten yang perlu dipahami?',
+        answer: 'Peserta dapat mempelajari feed tunggal, carousel, story, sampul video, dan banner website. Setiap format perlu disesuaikan dengan tujuan, ukuran, dan kanal publikasi.',
+      },
+      {
+        question: 'Apakah desain konten harus selalu mengikuti tren?',
+        answer: 'Tidak. Tren dapat menjadi referensi, tetapi desain tetap harus sesuai identitas merek, kebutuhan audiens, keterbacaan, dan tujuan komunikasi.',
+      },
+      {
+        question: 'Bagaimana cara mengetahui desain sudah efektif?',
+        answer: 'Periksa apakah pesan utama mudah dipahami, informasi akurat, visual konsisten, dan format sesuai brief. Gunakan data performa hanya jika tersedia dan dapat diakses secara sah.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Magang DKV & Desain Konten',
+      title: 'Tertarik Magang DKV di Bidang Desain Konten Media Sosial?',
+      desc: 'PixxelPro Digital membuka kesempatan magang DKV untuk praktik desain feed, carousel, dan materi promosi digital.',
+      btnLabel: 'Tanya Posisi Magang via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-32',
+    slug: 'pkl-smk',
+    title: 'Program PKL SMK di PixxelPro Digital',
+    metaTitle: 'Tempat PKL SMK di Malang: Program Praktik & Cara Daftar',
+    excerpt: 'Cari tempat PKL SMK? Praktik langsung di bidang digital dengan pembimbingan. Melayani siswa Malang Raya & luar kota. Daftar sekarang!',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '25 November 2026',
+    isoDate: '2026-11-25T15:00:00+07:00',
+    readTime: '8 menit baca',
+    featured: false,
+    image: '/images/blog/tempat-pkl-smk-praktik-bersama-pembimbing.webp',
+    imageAlt: 'tempat-pkl-smk-praktik-bersama-pembimbing',
+    secondImage: {
+      src: '/images/blog/pkl-smk-diskusi-rencana-proyek-2.webp',
+      alt: 'pkl-smk-diskusi-rencana-proyek',
+      caption: 'Siswa PKL SMK berdiskusi rencana proyek bersama pembimbing.',
+    },
+    readAlso: {
+      title: 'Program Magang PixxelPro Digital',
+      slug: 'program-magang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'tempat PKL SMK',
+      'PKL SMK Malang',
+      'praktik kerja lapangan',
+      'magang SMK',
+      'PixxelPro Digital',
+    ],
+    intro: 'Mencari tempat PKL SMK yang memberi pengalaman praktik langsung di bidang digital? PixxelPro Digital menyelenggarakan program PKL bagi siswa SMK dengan pembimbingan selama pelaksanaan. Program ini melayani siswa dari Malang Raya maupun luar kota.',
+    sections: [
+      {
+        heading: 'Mengenal Program PKL SMK',
+        body: [
+          'PKL atau Praktik Kerja Lapangan adalah kegiatan belajar di dunia kerja yang menjadi bagian dari pendidikan SMK. Di PixxelPro Digital, siswa mempraktikkan keterampilan dari jurusannya pada pekerjaan di bidang digital, seperti pengembangan website, digital marketing, dan multimedia.',
+          'Siswa tidak hanya mengamati, tetapi mengerjakan tugas dengan arahan pembimbing sehingga kegiatan PKL relevan dengan jurusan dan kebutuhan laporan sekolah.',
+          'Program ini terbuka bagi siswa dari Malang Raya dan luar kota. Sekolah yang mencari tempat PKL SMK di luar wilayah Malang tetap dapat berkonsultasi dengan tim.',
+        ],
+      },
+      {
+        heading: 'Siapa yang Dapat Mengikuti Program?',
+        body: [
+          'Program PKL ini diperuntukkan bagi siswa SMK yang akan melaksanakan PKL, terutama dari jurusan yang berkaitan dengan bidang digital seperti RPL dan DKV.',
+          'Untuk Siswa: Siswa dari jurusan lain yang tertarik pada dunia digital dapat menanyakan kesesuaian program langsung kepada tim sebelum mendaftar.',
+          'Untuk Sekolah: Guru pembimbing dan koordinator PKL dapat menghubungi tim untuk membahas kebutuhan, jadwal, dan ketentuan PKL di sekolah masing-masing.',
+        ],
+      },
+      {
+        heading: 'Kegiatan dan Proyek yang Dikerjakan',
+        body: [
+          'Kegiatan PKL disesuaikan dengan bidang kompetensi siswa. Secara umum, siswa melalui tahapan berikut.',
+          'Pengenalan Lingkungan Kerja: Siswa mengenal tim, alur kerja, dan aturan kerja sebelum mulai mengerjakan tugas.',
+          'Pengerjaan Tugas Sesuai Bidang: Siswa mengerjakan tugas yang berkaitan dengan jurusannya, misalnya membantu pembuatan website, menyiapkan konten promosi digital, atau merancang materi visual.',
+          'Evaluasi dan Dokumentasi: Hasil kerja ditinjau bersama pembimbing, lalu didokumentasikan untuk keperluan laporan PKL.',
+        ],
+      },
+      {
+        heading: 'Kompetensi yang Dikembangkan',
+        body: [
+          'Selain keterampilan teknis sesuai jurusan, PKL melatih kemampuan yang dibutuhkan di dunia kerja:',
+        ],
+        list: [
+          'Keterampilan teknis di bidang digital',
+          'Disiplin dan tanggung jawab dalam bekerja',
+          'Komunikasi dengan rekan kerja dan pembimbing',
+          'Kerja sama dalam tim',
+          'Penyusunan laporan dan dokumentasi kegiatan',
+        ],
+      },
+      {
+        heading: 'Alur Pelaksanaan dan Pembimbingan',
+        body: [
+          'Tahapan Pelaksanaan:',
+        ],
+        list: [
+          'Sekolah atau siswa menghubungi tim dan menyampaikan kebutuhan PKL.',
+          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
+          'Siswa mengikuti pengenalan lingkungan kerja dan pembagian tugas.',
+          'Siswa mengerjakan tugas dengan pembimbingan.',
+          'Siswa menyusun laporan dan mengikuti evaluasi di akhir PKL.',
+        ],
+        bodyAfter: [
+          'Pembimbingan: Siswa didampingi pembimbing yang memberi arahan tugas dan masukan atas hasil kerja. Guru pembimbing sekolah dapat berkoordinasi dengan tim untuk memantau perkembangan siswa.',
+          'Informasi Pelaksanaan: Jadwal dan lama PKL mengikuti ketentuan sekolah dan disepakati bersama tim sebelum PKL dimulai. Untuk informasi biaya, fasilitas, serta sertifikat atau surat keterangan PKL, silakan tanyakan langsung kepada tim PixxelPro Digital.',
+        ],
+      },
+      {
+        heading: 'Persyaratan dan Cara Pendaftaran',
+        body: [
+          'Persyaratan umumnya mengikuti ketentuan PKL dari sekolah, yaitu:',
+        ],
+        list: [
+          'Siswa SMK yang akan melaksanakan PKL',
+          'Surat pengantar atau permohonan PKL dari sekolah',
+          'Kesediaan mengikuti aturan kerja dan arahan pembimbing',
+        ],
+        bodyAfter: [
+          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat pendaftaran.',
+          'Cara Mendaftar: Siapkan persyaratan dari sekolah. Isi formulir pendaftaran atau hubungi tim melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim PixxelPro Digital. Ikuti arahan selanjutnya hingga jadwal PKL ditetapkan.',
+          'Sedang mencari tempat PKL SMK? Hubungi tim PixxelPro Digital sekarang melalui tombol pendaftaran atau WhatsApp di halaman ini.',
+        ],
+      },
+    ],
+    conclusion: 'Program PKL SMK di PixxelPro Digital memberikan pengalaman praktik langsung di bidang digital dengan pembimbingan dan dukungan dokumen.',
+    faqs: [
+      {
+        question: 'Jurusan SMK apa saja yang dapat mengikuti PKL?',
+        answer: 'Program ini ditujukan terutama bagi jurusan yang berkaitan dengan bidang digital, seperti RPL dan DKV. Jurusan lain dapat berkonsultasi dengan tim mengenai kesesuaiannya.',
+      },
+      {
+        question: 'Apakah PixxelPro Digital menerima siswa dari luar kota?',
+        answer: 'Ya. Program ini melayani siswa dari Malang Raya dan luar kota. Silakan berkonsultasi dengan tim sebelum mendaftar.',
+      },
+      {
+        question: 'Apa yang perlu disiapkan siswa sebelum PKL?',
+        answer: 'Siapkan surat pengantar dari sekolah, pahami jurusan dan bidang yang diminati, serta siapkan diri untuk mengikuti aturan kerja dan arahan pembimbing.',
+      },
+      {
+        question: 'Apakah siswa dari satu sekolah dapat mendaftar bersama?',
+        answer: 'Hal ini dapat dibahas langsung dengan tim PixxelPro Digital sesuai kebutuhan sekolah dan kesiapan pelaksanaan.',
+      },
+      {
+        question: 'Apakah siswa harus menyusun laporan PKL?',
+        answer: 'Sebagian besar sekolah mewajibkan laporan PKL. Kegiatan siswa dapat didokumentasikan sebagai bahan laporan sesuai ketentuan sekolah.',
+      },
+      {
+        question: 'Berapa biaya PKL dan apakah ada sertifikat?',
+        answer: 'Informasi biaya serta sertifikat atau surat keterangan PKL disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Program PKL SMK',
+      title: 'Cari Tempat PKL SMK di Malang? Daftar Sekarang!',
+      desc: 'Praktik langsung di bidang digital dengan pembimbingan. Terbuka untuk siswa SMK dari Malang Raya dan luar kota.',
+      btnLabel: 'Daftar PKL via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-31',
+    slug: 'pelatihan-jurnalistik-sekolah-siswa-guru',
+    title: 'Pelatihan Jurnalistik Sekolah untuk Siswa dan Guru',
+    metaTitle: 'Pelatihan Jurnalistik Sekolah untuk Siswa dan Guru',
+    excerpt: 'Pelatihan jurnalistik sekolah membekali siswa dan guru dengan teknik berita, wawancara, editing, dan etika media. Kenali dukungan digital PixxelPro Digital.',
+    category: 'Jurnalistik',
+    categorySlug: 'jurnalistik',
+    date: '25 November 2026',
+    isoDate: '2026-11-25T13:00:00+07:00',
+    readTime: '12 menit baca',
+    featured: false,
+    image: '/images/blog/pelatihan-jurnalistik-siswa-smk-di-pixxelpro-digital-malang.webp',
+    imageAlt: 'pelatihan-jurnalistik-siswa-smk-di-pixxelpro-digital-malang',
+    secondImage: {
+      src: '/images/blog/siswa-smk-presentasi-proyek-jurnalistik-di-pixxelpro-digital-malang.webp',
+      alt: 'siswa-smk-presentasi-proyek-jurnalistik-di-pixxelpro-digital-malang',
+      caption: 'Siswa SMK presentasi proyek jurnalistik di PixxelPro Digital Malang.',
+    },
+    readAlso: {
+      title: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
+      slug: 'publikasi-berita-kegiatan-sekolah',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'pelatihan jurnalistik sekolah',
+      'literasi media',
+      'reporter siswa',
+      'teknik wawancara',
+      'penulisan berita',
+      'editing',
+      'etika publikasi',
+      'PixxelPro Digital',
+    ],
+    intro: 'Pelatihan jurnalistik sekolah mengajarkan siswa dan guru mencari fakta, mewawancarai narasumber, menulis berita, menyunting, serta menerbitkan konten etis.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Pelatihan membangun keterampilan komunikasi dan literasi informasi.',
+          'Materi mencakup unsur berita, wawancara, penulisan, editing, dan etika.',
+          'Praktik liputan memberi pengalaman langsung dengan bimbingan guru.',
+          'Tim media sekolah membutuhkan pembagian peran dan prosedur publikasi.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat pelatihan jurnalistik sekolah?',
+        body: [
+          'Pelatihan jurnalistik sekolah membantu peserta memahami cara mengolah informasi menjadi berita yang akurat, menarik, dan bertanggung jawab. Kegiatan ini mengembangkan keterampilan menulis, bertanya, mengamati, bekerja sama, serta berpikir kritis.',
+          'Siswa belajar membedakan fakta dan opini, mengenali sumber, serta menyusun informasi secara runtut. Keterampilan tersebut dapat digunakan dalam majalah sekolah, website, buletin, laporan kegiatan, dan proyek pembelajaran lintas mata pelajaran.',
+          'Guru memperoleh metode untuk membimbing siswa melakukan liputan secara aman dan terstruktur. Pelatihan juga dapat memperkuat budaya dokumentasi sekolah, asalkan publikasi tidak mengabaikan privasi atau menjadikan siswa sebagai alat promosi tanpa persetujuan.',
+        ],
+      },
+      {
+        heading: 'Materi apa saja yang perlu dipelajari peserta?',
+        body: [
+          'Materi pelatihan jurnalistik sekolah sebaiknya menggabungkan dasar teori dengan praktik sederhana. Peserta perlu memahami unsur berita, sumber informasi, wawancara, penulisan, editing, dan etika publikasi.',
+          'Materi dasar meliputi siapa, apa, kapan, di mana, mengapa, dan bagaimana suatu peristiwa terjadi. Peserta belajar memilih fakta utama, menulis judul yang jelas, serta membuat paragraf pembuka yang langsung menjawab inti berita.',
+          'Materi lanjutan dapat mencakup teknik observasi, penulisan caption, fotografi jurnalistik, pemeriksaan fakta, pengelolaan website, dan distribusi konten. Materi dipilih sesuai tingkat pengalaman peserta dan fasilitas sekolah.',
+        ],
+      },
+      {
+        heading: 'Bagaimana mengajarkan teknik wawancara kepada siswa?',
+        body: [
+          'Teknik wawancara dapat diajarkan melalui latihan menyusun pertanyaan, mendengarkan jawaban, mencatat informasi, dan melakukan konfirmasi. Siswa perlu memahami bahwa wawancara adalah proses mencari keterangan, bukan sekadar mengumpulkan kutipan.',
+          'Mulailah dengan topik yang dekat dengan lingkungan sekolah, seperti kegiatan kelas atau program ekstrakurikuler. Siswa membuat daftar pertanyaan terbuka yang mendorong narasumber menjelaskan tujuan, proses, dan pengalaman.',
+          'Setelah latihan, siswa menyusun ringkasan jawaban dan memeriksa kembali informasi penting. Guru dapat memberi umpan balik pada ketepatan pertanyaan, kesopanan, dan kemampuan menjaga konteks kutipan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana praktik menulis berita dalam pelatihan?',
+        body: [
+          'Praktik menulis berita membantu peserta menerapkan materi dengan mengolah peristiwa nyata menjadi naskah singkat. Latihan sebaiknya memiliki tujuan jelas dan kesempatan revisi.',
+          'Peserta dapat melakukan liputan kegiatan sekolah yang telah mendapat izin. Mereka mengumpulkan fakta dasar, mencatat kutipan, memilih foto, lalu menulis berita dengan struktur informasi utama di awal dan detail setelahnya.',
+          'Guru atau editor siswa memeriksa fakta, alur, ejaan, dan kelengkapan konteks. Naskah yang belum siap tidak harus langsung diterbitkan. Proses revisi menjadi bagian penting pembelajaran agar peserta memahami standar kualitas.',
+        ],
+      },
+      {
+        heading: 'Bagaimana membentuk tim jurnalistik sekolah?',
+        body: [
+          'Tim jurnalistik sekolah membutuhkan pembagian peran, jadwal kerja, panduan editorial, dan jalur persetujuan. Struktur sederhana membantu siswa bekerja teratur tanpa membuat kegiatan terasa seperti beban administratif.',
+          'Peran dapat mencakup reporter, fotografer, editor, pengelola website, dan koordinator liputan. Pada tim kecil, satu siswa dapat memegang lebih dari satu tugas dengan pendampingan. Guru pembina bertanggung jawab memastikan kegiatan sesuai kebijakan sekolah.',
+          'Buat kalender liputan berdasarkan agenda sekolah dan topik edukatif. Setiap artikel memiliki penanggung jawab dan status kerja, seperti bahan terkumpul, penulisan, editing, persetujuan, dan terbit. Catatan tersebut membantu tim mengelola tenggat.',
+        ],
+      },
+      {
+        heading: 'Apa etika yang harus dipahami reporter siswa?',
+        body: [
+          'Reporter siswa harus menghormati privasi, meminta izin, menyampaikan informasi secara akurat, dan menghindari tindakan yang merugikan pihak lain. Etika menjadi dasar setiap proses liputan.',
+          'Siswa tidak boleh mengarang kutipan, mengubah fakta, menyebarkan rumor, atau memotret situasi pribadi tanpa izin. Informasi tentang teman sekolah harus ditangani secara hati-hati, terutama jika menyangkut data pribadi atau kondisi sensitif.',
+          'Guru pembina perlu menetapkan prosedur ketika siswa menemukan informasi yang berisiko atau belum terverifikasi. Reporter dapat diarahkan untuk menghentikan publikasi dan meminta bantuan orang dewasa yang bertanggung jawab.',
+        ],
+      },
+      {
+        heading: 'Bagaimana mengukur keberhasilan pelatihan jurnalistik?',
+        body: [
+          'Keberhasilan pelatihan dapat dinilai dari peningkatan keterampilan peserta dan kualitas hasil praktik, bukan hanya jumlah artikel yang diterbitkan. Penilaian perlu sesuai tujuan pembelajaran.',
+          'Gunakan rubrik sederhana yang memeriksa ketepatan fakta, kelengkapan unsur berita, struktur, bahasa, kutipan, dan etika. Bandingkan tugas awal dengan tugas akhir untuk melihat perkembangan peserta.',
+          'Umpan balik sebaiknya spesifik dan membangun. Tunjukkan bagian yang sudah kuat serta hal yang perlu diperbaiki. Sekolah juga dapat menilai konsistensi tim, kerja sama, dan kemampuan mengikuti proses editorial.',
+        ],
+      },
+      {
+        heading: 'Jurnalistik sekolah di era informasi digital',
+        body: [
+          'Jurnalistik sekolah membantu siswa menghadapi arus informasi digital dengan kebiasaan memeriksa sumber dan menyampaikan fakta. Keterampilan ini relevan saat siswa membaca, membuat, dan membagikan konten di internet.',
+          'APJII mencatat penetrasi internet Indonesia sebesar 80,66 persen pada 2025. Angka tersebut memperlihatkan luasnya penggunaan internet, sekaligus menegaskan pentingnya pendidikan literasi media dan tanggung jawab dalam publikasi digital.',
+          'Pelatihan perlu menjelaskan bahwa konten yang cepat dibagikan belum tentu benar. Peserta harus memeriksa sumber, tanggal, konteks, dan bukti sebelum menyebarkan informasi. Sekolah dapat menggunakan latihan analisis berita untuk membangun kebiasaan tersebut.',
+        ],
+      },
+      {
+        heading: 'Pelatihan jurnalistik sekolah di Malang',
+        body: [
+          'Sekolah di Malang dapat menyelenggarakan pelatihan jurnalistik melalui ekstrakurikuler, kegiatan pengembangan diri, atau kerja sama dengan praktisi komunikasi. Materi dapat disesuaikan dengan kebutuhan tim media dan fasilitas sekolah.',
+          'Wilayah Jawa memiliki penetrasi internet 84,69 persen menurut APJII pada 2025. Kondisi ini membuat keterampilan publikasi digital relevan, tetapi pelatihan tetap perlu memperhatikan akses perangkat, koneksi, dan kemampuan peserta yang beragam.',
+          'Sekolah dapat mengembangkan kolaborasi dengan penyedia layanan digital untuk mengenalkan alur kerja konten dan website. PixxelPro Digital dapat dihubungi melalui kanal resminya untuk konsultasi kebutuhan digital serta memperoleh informasi terbaru mengenai kesempatan magang atau pengalaman praktik.',
+        ],
+      },
+    ],
+    conclusion: 'Pelatihan jurnalistik sekolah membangun keterampilan mencari fakta, menulis, wawancara, editing, dan literasi media.',
+    conclusionClosing: 'Praktik yang aman membutuhkan pembina, pembagian peran, rubrik penilaian, dan prosedur persetujuan. Untuk kebutuhan pengembangan konten digital atau informasi tempat magang, sekolah dan siswa dapat menghubungi kanal resmi PixxelPro Digital.',
+    faqs: [
+      {
+        question: 'Apakah pelatihan jurnalistik cocok untuk pemula?',
+        answer: 'Ya. Materi dapat dimulai dari unsur berita, observasi, wawancara dasar, dan latihan menulis singkat dengan pendampingan.',
+      },
+      {
+        question: 'Apakah siswa harus langsung menerbitkan berita?',
+        answer: 'Tidak. Siswa dapat berlatih dan merevisi naskah terlebih dahulu. Publikasi dilakukan setelah fakta, izin, dan standar sekolah terpenuhi.',
+      },
+      {
+        question: 'Siapa yang sebaiknya menjadi pembina jurnalistik sekolah?',
+        answer: 'Guru atau staf yang mampu membimbing penulisan, etika, dan proses publikasi dapat menjadi pembina, dengan dukungan pihak sekolah.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Pelatihan Jurnalistik Sekolah',
+      title: 'Ingin Mengembangkan Tim Jurnalistik di Sekolah Anda?',
+      desc: 'PixxelPro Digital membantu sekolah di Malang membangun kemampuan jurnalistik siswa dan guru dengan pendampingan konten digital.',
+      btnLabel: 'Konsultasi Konten via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
+    },
+  },
+  {
     id: 'post-15',
     slug: 'optimasi-website-umkm-dasar-seo',
     title: 'Optimasi Website UMKM: Dasar SEO yang Perlu Dibenahi',
@@ -3693,7 +3610,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
     date: '25 November 2026',
-    isoDate: '2026-11-25T10:00:00+07:00',
+    isoDate: '2026-11-25T11:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/optimasi-website-1.webp',
@@ -4098,6 +4015,413 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    id: 'post-30',
+    slug: 'program-magang',
+    title: 'Program Magang PixxelPro Digital',
+    metaTitle: 'Tempat Magang Malang: Daftar PKL, Prakerin & Internship',
+    excerpt: 'Cari tempat magang Malang? Pilih PKL, Prakerin, Magang Industri, atau Internship sesuai kompetensi. Melayani Malang Raya & luar kota.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '24 November 2026',
+    isoDate: '2026-11-24T17:00:00+07:00',
+    readTime: '8 menit baca',
+    featured: true,
+    image: '/images/blog/tempat-magang-malang-peserta-diskusi.webp',
+    imageAlt: 'tempat-magang-malang-peserta-diskusi',
+    secondImage: {
+      src: '/images/blog/program-magang-pilihan-kompetensi-2.webp',
+      alt: 'program-magang-pilihan-kompetensi',
+      caption: 'Peserta magang memilih program berdasarkan kompetensi dan jurusan.',
+    },
+    readAlso: {
+      title: 'Program Magang Digital Marketing di PixxelPro Digital',
+      slug: 'magang-digital-marketing',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'tempat magang Malang',
+      'PKL',
+      'prakerin',
+      'magang industri',
+      'internship',
+      'PixxelPro Digital',
+    ],
+    intro: 'Mencari tempat magang Malang yang sesuai dengan bidang dan kebutuhan Anda? PixxelPro Digital menyediakan program magang di bidang digital, mulai dari PKL, prakerin, magang industri, hingga internship. Program ini melayani siswa SMK, mahasiswa, serta sekolah dan kampus dari Malang Raya maupun luar kota.',
+    sections: [
+      {
+        heading: 'Ringkasan Program Magang di PixxelPro Digital',
+        body: [
+          'Istilah PKL, prakerin, magang industri, dan internship sering dipakai bergantian karena sama-sama berarti belajar langsung di dunia kerja. Perbedaannya biasanya terletak pada jenjang pendidikan peserta dan istilah yang dipakai oleh sekolah atau kampus.',
+          'PKL (Praktik Kerja Lapangan): PKL umumnya diikuti siswa SMK sebagai bagian dari kurikulum. Peserta menerapkan keterampilan dari jurusannya dalam kegiatan kerja di bidang digital dengan arahan pembimbing.',
+          'Prakerin (Praktik Kerja Industri): Prakerin adalah sebutan lain yang dipakai sejumlah sekolah untuk praktik kerja di dunia usaha dan industri. Pelaksanaannya serupa dengan PKL, yaitu belajar langsung sambil dibimbing.',
+          'Magang Industri: Magang industri cocok bagi peserta yang ingin mengenal alur kerja di lingkungan industri digital, baik dari SMK maupun perguruan tinggi, sesuai ketentuan sekolah atau kampus masing-masing.',
+          'Internship: Internship adalah istilah magang yang banyak dipakai mahasiswa dan lulusan baru untuk menambah pengalaman kerja dan memperkuat portofolio.',
+        ],
+      },
+      {
+        heading: 'Pilihan Program Berdasarkan Kompetensi',
+        body: [
+          'Program magang dikelompokkan berdasarkan bidang kompetensi, sehingga peserta dapat memilih yang paling sesuai dengan jurusan dan tujuan belajarnya.',
+          'Pengembangan Website: PKL RPL dan Magang Web Developer â€” Cocok bagi siswa jurusan RPL dan mahasiswa yang ingin belajar membuat website melalui proyek, mulai dari perancangan tampilan hingga pengujian hasil.',
+          'Digital Marketing â€” Cocok bagi peserta yang tertarik pada pembuatan konten, pengelolaan media sosial, dan strategi promosi digital.',
+          'Multimedia: PKL DKV dan Magang Jurnalistik â€” Cocok bagi siswa DKV dan peserta yang tertarik pada desain visual, produksi konten kreatif, serta penulisan jurnalistik.',
+          'Informasi lengkap tiap program, termasuk kegiatan dan persyaratannya, dapat Anda tanyakan langsung kepada tim PixxelPro Digital.',
+        ],
+      },
+      {
+        heading: 'Siapa yang Cocok Mengikuti Program Magang?',
+        body: [
+          'Siswa SMK: Siswa yang akan melaksanakan PKL atau prakerin dan ingin berpraktik di bidang digital sesuai jurusannya.',
+          'Mahasiswa: Mahasiswa yang membutuhkan tempat magang atau internship untuk menambah pengalaman, menyusun laporan, dan membangun portofolio.',
+          'Sekolah dan Kampus: Guru pembimbing, koordinator PKL, maupun koordinator magang kampus yang sedang mencari mitra tempat magang untuk peserta didiknya.',
+        ],
+      },
+      {
+        heading: 'Tips Memilih Tempat Magang di Malang',
+        body: [
+          'Sebelum menentukan pilihan, pertimbangkan hal-hal berikut:',
+        ],
+        list: [
+          'Kesesuaian program dengan jurusan dan kompetensi yang ingin dikembangkan',
+          'Kejelasan kegiatan yang akan dikerjakan selama magang',
+          'Adanya pembimbingan dan masukan atas hasil kerja',
+          'Kesesuaian jadwal dengan ketentuan sekolah atau kampus',
+          'Hasil yang dapat dibawa pulang, seperti laporan dan portofolio',
+        ],
+      },
+      {
+        heading: 'Alur Umum dan Cara Mendaftar',
+        body: [],
+        list: [
+          'Tentukan program yang sesuai dengan jurusan dan tujuan Anda.',
+          'Siapkan persyaratan dari sekolah atau kampus.',
+          'Hubungi tim PixxelPro Digital melalui formulir pendaftaran atau WhatsApp yang tersedia di halaman ini.',
+          'Tunggu konfirmasi dan arahan pelaksanaan dari tim.',
+        ],
+        bodyAfter: [
+          'Siap mencari tempat magang di Malang? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
+        ],
+      },
+    ],
+    conclusion: 'PixxelPro Digital menyediakan program magang di bidang digital untuk siswa SMK dan mahasiswa, mulai dari PKL, prakerin, magang industri, hingga internship.',
+    faqs: [
+      {
+        question: 'Apa perbedaan PKL, prakerin, magang industri, dan internship?',
+        answer: 'Keempatnya merujuk pada kegiatan belajar di dunia kerja. PKL dan prakerin umumnya dipakai di SMK, sedangkan magang industri dan internship lebih sering dipakai di perguruan tinggi dan dunia profesional.',
+      },
+      {
+        question: 'Apakah PixxelPro Digital menerima peserta dari luar kota?',
+        answer: 'Ya. PixxelPro Digital melayani peserta dari Malang Raya dan luar kota. Peserta dari luar kota dapat berkonsultasi dengan tim sebelum mendaftar.',
+      },
+      {
+        question: 'Program mana yang cocok untuk saya?',
+        answer: 'Pilihlah berdasarkan jurusan dan minat Anda, misalnya pengembangan website, digital marketing, atau multimedia. Jika masih ragu, tim PixxelPro Digital siap membantu menentukan program yang sesuai.',
+      },
+      {
+        question: 'Berapa lama durasi magang?',
+        answer: 'Durasi mengikuti ketentuan sekolah atau kampus masing-masing dan dibahas bersama tim sebelum program dimulai.',
+      },
+      {
+        question: 'Apakah ada biaya dan sertifikat?',
+        answer: 'Informasi biaya serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Program Magang PixxelPro Digital',
+      title: 'Cari Tempat Magang di Malang? Daftar Sekarang!',
+      desc: 'PKL, Prakerin, Magang Industri, atau Internship di bidang digital. Terbuka untuk siswa SMK dan mahasiswa.',
+      btnLabel: 'Tanya Kuota & Posisi Magang',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-29',
+    slug: 'magang-mahasiswa',
+    title: 'Program Magang Mahasiswa di PixxelPro Digital',
+    metaTitle: 'Magang Mahasiswa Web Developer: Program & Cara Mendaftar',
+    excerpt: 'Magang mahasiswa web developer dengan proyek website dan pembimbingan. Melayani kampus Malang Raya & luar kota. Lihat syarat & cara daftar.',
+    category: 'Internship Mahasiswa',
+    categorySlug: 'internship-mahasiswa',
+    date: '24 November 2026',
+    isoDate: '2026-11-24T15:00:00+07:00',
+    readTime: '8 menit baca',
+    featured: false,
+    image: '/images/blog/magang-web-developer-mahasiswa-kode-website.webp',
+    imageAlt: 'magang-web-developer-mahasiswa-kode-website',
+    secondImage: {
+      src: '/images/blog/magang-mahasiswa-presentasi-prototipe-2.webp',
+      alt: 'magang-mahasiswa-presentasi-prototipe',
+      caption: 'Mahasiswa magang mempresentasikan prototipe proyek website.',
+    },
+    readAlso: {
+      title: 'Program Magang PixxelPro Digital',
+      slug: 'program-magang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'magang mahasiswa',
+      'magang web developer mahasiswa',
+      'magang web developer',
+      'proyek website',
+      'PixxelPro Digital',
+    ],
+    intro: 'Mencari tempat magang mahasiswa yang memberi pengalaman langsung di bidang digital? PixxelPro Digital menyelenggarakan program magang mahasiswa dengan fokus pada pengembangan website, termasuk magang web developer mahasiswa. Program ini melayani mahasiswa dari kampus di Malang Raya maupun luar kota.',
+    sections: [
+      {
+        heading: 'Mengenal Program Magang Mahasiswa',
+        body: [
+          'Program magang mahasiswa di PixxelPro Digital memberi kesempatan belajar di lingkungan kerja digital sambil menerapkan ilmu dari bangku kuliah. Pada jalur magang web developer, peserta terlibat dalam pengerjaan proyek website bersama pembimbing.',
+          'Bagi mahasiswa yang mencari magang web developer untuk menambah pengalaman, menyusun laporan magang, dan membangun portofolio, program ini menjadi tempat belajar sambil praktik.',
+        ],
+      },
+      {
+        heading: 'Siapa yang Dapat Mengikuti Program?',
+        body: [
+          'Program ini ditujukan bagi mahasiswa yang membutuhkan tempat magang di bidang pengembangan website, terutama dari program studi teknologi informasi, seperti Informatika, Sistem Informasi, dan Teknik Komputer.',
+          'Untuk Mahasiswa: Mahasiswa dari program studi lain yang tertarik pada pengembangan website dapat menanyakan kesesuaian program langsung kepada tim sebelum mendaftar.',
+          'Untuk Kampus: Koordinator magang atau dosen pembimbing dapat menghubungi tim PixxelPro Digital untuk membahas kebutuhan magang dan koordinasi pelaksanaan.',
+        ],
+      },
+      {
+        heading: 'Kegiatan dan Proyek yang Dikerjakan',
+        body: [
+          'Selama magang web developer, mahasiswa mengerjakan proyek website dengan arahan pembimbing. Secara umum, kegiatan mencakup tahapan berikut.',
+          'Analisis Kebutuhan dan Rancangan: Mahasiswa memahami tujuan proyek, lalu menyusun struktur halaman dan rancangan antarmuka website.',
+          'Pengembangan Website: Rancangan dikembangkan menjadi halaman website yang berfungsi, dengan memanfaatkan keterampilan pemrograman yang dipelajari di perkuliahan.',
+          'Pengujian dan Peningkatan Kualitas: Hasil pekerjaan diuji, diperiksa kesalahannya, dan ditingkatkan agar website nyaman digunakan di berbagai perangkat.',
+          'Dokumentasi dan Presentasi Hasil: Mahasiswa mendokumentasikan pekerjaannya dan memaparkan hasilnya sebagai bahan laporan magang dan portofolio.',
+        ],
+      },
+      {
+        heading: 'Kompetensi yang Dikembangkan',
+        body: [
+          'Magang web developer melatih kompetensi yang relevan dengan karier di bidang teknologi:',
+        ],
+        list: [
+          'Pengembangan tampilan dan fungsi website',
+          'Penerapan logika pemrograman pada proyek',
+          'Pengujian dan perbaikan kualitas hasil kerja',
+          'Penyusunan dokumentasi teknis dan laporan magang',
+          'Komunikasi, kerja tim, dan manajemen waktu',
+        ],
+        bodyAfter: [
+          'Hasil pekerjaan selama magang dapat menjadi bahan portofolio saat melamar pekerjaan atau magang berikutnya.',
+        ],
+      },
+      {
+        heading: 'Alur Pelaksanaan dan Pembimbingan',
+        body: [
+          'Tahapan Pelaksanaan:',
+        ],
+        list: [
+          'Mahasiswa atau kampus menghubungi tim dan menyampaikan kebutuhan magang.',
+          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
+          'Peserta mengikuti pengenalan program dan pembagian tugas proyek.',
+          'Peserta mengerjakan proyek website dengan pembimbingan.',
+          'Peserta menyusun laporan magang dan mengikuti evaluasi akhir.',
+        ],
+        bodyAfter: [
+          'Pembimbingan: Peserta didampingi pembimbing yang mengarahkan pengerjaan proyek dan memberi masukan. Dosen pembimbing dari kampus dapat berkoordinasi dengan tim mengenai perkembangan mahasiswa.',
+          'Informasi Pelaksanaan: Durasi dan jadwal magang mengikuti ketentuan kampus dan disepakati bersama tim sebelum program dimulai. Informasi mengenai lokasi pelaksanaan, biaya, serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim saat konsultasi pendaftaran.',
+        ],
+      },
+      {
+        heading: 'Persyaratan dan Cara Pendaftaran',
+        body: [
+          'Persyaratan umumnya mengikuti ketentuan magang dari kampus, yaitu:',
+        ],
+        list: [
+          'Mahasiswa aktif dari perguruan tinggi',
+          'Surat pengantar atau permohonan magang dari kampus',
+          'Data diri dan, bila ada, contoh karya atau portofolio',
+          'Kesediaan mengikuti arahan pembimbing dan jadwal pelaksanaan',
+        ],
+        bodyAfter: [
+          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat Anda mendaftar atau berkonsultasi.',
+          'Cara Mendaftar: Siapkan persyaratan dari kampus. Isi formulir pendaftaran atau hubungi tim PixxelPro Digital melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim. Ikuti arahan selanjutnya hingga jadwal magang ditetapkan.',
+          'Siap memulai magang mahasiswa? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
+        ],
+      },
+    ],
+    conclusion: 'Program magang mahasiswa di PixxelPro Digital memberikan pengalaman langsung mengerjakan proyek website dengan pembimbingan dan dukungan dokumen.',
+    faqs: [
+      {
+        question: 'Apakah harus bisa coding untuk mengikuti magang web developer?',
+        answer: 'Pemahaman dasar pemrograman dari perkuliahan sangat membantu. Jika Anda ragu dengan kemampuan awal, konsultasikan dengan tim PixxelPro Digital sebelum mendaftar.',
+      },
+      {
+        question: 'Program studi apa saja yang dapat mendaftar?',
+        answer: 'Program ini terutama ditujukan bagi mahasiswa teknologi informasi. Mahasiswa dari program studi lain dapat berkonsultasi mengenai kesesuaian program.',
+      },
+      {
+        question: 'Apakah PixxelPro Digital menerima mahasiswa dari luar kota?',
+        answer: 'Ya. PixxelPro Digital melayani mahasiswa dari kampus di Malang Raya dan luar kota. Silakan berkonsultasi dengan tim sebelum mendaftar.',
+      },
+      {
+        question: 'Apa yang didapat setelah menyelesaikan magang?',
+        answer: 'Peserta memperoleh pengalaman mengerjakan proyek website serta bahan untuk laporan magang dan portofolio. Informasi sertifikat atau surat keterangan disampaikan oleh tim.',
+      },
+      {
+        question: 'Berapa lama durasi dan biaya magang?',
+        answer: 'Durasi mengikuti ketentuan kampus, sedangkan informasi biaya disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Program Magang Mahasiswa',
+      title: 'Siap Memulai Magang Web Developer di PixxelPro Digital?',
+      desc: 'Kerjakan proyek website nyata dengan pembimbingan. Terbuka untuk mahasiswa dari Malang Raya dan luar kota.',
+      btnLabel: 'Daftar Magang via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
+    id: 'post-28',
+    slug: 'magang-digital-marketing',
+    title: 'Program Magang Digital Marketing di PixxelPro Digital',
+    metaTitle: 'Magang Digital Marketing: Praktik Langsung & Cara Daftar',
+    excerpt: 'Magang digital marketing untuk mahasiswa & siswa SMK: praktik konten, media sosial, dan analisis dengan pembimbingan. Daftar sekarang!',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '24 November 2026',
+    isoDate: '2026-11-24T13:00:00+07:00',
+    readTime: '8 menit baca',
+    featured: false,
+    image: '/images/blog/magang-digital-marketing-analisis-performa.webp',
+    imageAlt: 'magang-digital-marketing-analisis-performa',
+    secondImage: {
+      src: '/images/blog/magang-digital-marketing-rencana-konten-2.webp',
+      alt: 'magang-digital-marketing-rencana-konten',
+      caption: 'Peserta magang digital marketing menyusun rencana konten promosi.',
+    },
+    readAlso: {
+      title: 'Program Magang PixxelPro Digital',
+      slug: 'program-magang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'magang digital marketing',
+      'perencanaan konten',
+      'media sosial',
+      'SEO',
+      'analisis performa',
+      'PixxelPro Digital',
+    ],
+    intro: 'Ingin belajar strategi promosi digital langsung dari praktiknya? PixxelPro Digital menyelenggarakan program magang digital marketing bagi mahasiswa dan siswa SMK yang tertarik pada konten, media sosial, dan promosi online. Program ini melayani peserta dari Malang Raya maupun luar kota.',
+    sections: [
+      {
+        heading: 'Mengenal Program Magang Digital Marketing',
+        body: [
+          'Digital marketing adalah kegiatan memasarkan produk, layanan, atau merek melalui kanal digital seperti website, media sosial, dan mesin pencari. Dalam program magang digital marketing di PixxelPro Digital, peserta belajar menjalankan kegiatan tersebut dengan pembimbingan.',
+          'Program ini cocok bagi peserta yang ingin memahami cara kerja promosi digital, sekaligus membangun pengalaman dan portofolio di bidang pemasaran online.',
+        ],
+      },
+      {
+        heading: 'Siapa yang Dapat Mengikuti Program?',
+        body: [
+          'Program ini terbuka bagi mahasiswa dan siswa SMK yang tertarik pada pemasaran digital, pembuatan konten, dan analisis performa promosi online.',
+          'Untuk Mahasiswa dan Siswa SMK: Peserta dari berbagai jurusan, misalnya bisnis, komunikasi, desain, atau teknologi informasi, dapat berkonsultasi dengan tim untuk memastikan kesesuaian program dengan kebutuhan magang.',
+          'Untuk Sekolah dan Kampus: Guru pembimbing, dosen pembimbing, atau koordinator magang dapat menghubungi tim untuk membahas kebutuhan dan ketentuan pelaksanaan.',
+        ],
+      },
+      {
+        heading: 'Kegiatan dan Proyek yang Dikerjakan',
+        body: [
+          'Kegiatan magang digital marketing umumnya mengikuti siklus promosi digital berikut.',
+          'Perencanaan Konten: Peserta mempelajari target audiens, menentukan tema, dan menyusun rencana konten promosi.',
+          'Pembuatan dan Publikasi Konten: Peserta membuat materi promosi, seperti teks dan visual untuk media sosial atau website, lalu mempublikasikannya sesuai arahan pembimbing.',
+          'Dasar Optimasi Mesin Pencari (SEO): Peserta mengenal dasar SEO, yaitu cara membuat konten lebih mudah ditemukan oleh orang yang mencari informasi di mesin pencari.',
+          'Analisis Performa: Peserta membaca data performa konten, seperti jangkauan dan interaksi, lalu menarik kesimpulan untuk perbaikan strategi berikutnya.',
+        ],
+      },
+      {
+        heading: 'Kompetensi yang Dikembangkan',
+        body: [
+          'Magang digital marketing melatih kompetensi yang dibutuhkan di dunia pemasaran online:',
+        ],
+        list: [
+          'Perencanaan dan pembuatan konten promosi',
+          'Pengelolaan media sosial secara terarah',
+          'Pemahaman dasar SEO dan perilaku pencari informasi',
+          'Membaca data dan menyusun ringkasan performa',
+          'Komunikasi dan kerja sama tim kreatif',
+        ],
+      },
+      {
+        heading: 'Alur Pelaksanaan dan Pembimbingan',
+        body: [
+          'Tahapan Pelaksanaan:',
+        ],
+        list: [
+          'Peserta atau institusi menghubungi tim dan menyampaikan kebutuhan magang.',
+          'Tim PixxelPro Digital memberikan konfirmasi dan arahan pelaksanaan.',
+          'Peserta mengikuti pengenalan program dan pembagian tugas.',
+          'Peserta menjalankan kegiatan digital marketing dengan pembimbingan.',
+          'Peserta menyusun laporan dan mengikuti evaluasi di akhir program.',
+        ],
+        bodyAfter: [
+          'Pembimbingan: Pembimbing memberi arahan tugas, meninjau hasil konten, dan memberi masukan agar peserta terus berkembang. Pembimbing dari sekolah atau kampus dapat berkoordinasi dengan tim mengenai perkembangan peserta.',
+          'Informasi Pelaksanaan: Durasi dan jadwal magang mengikuti ketentuan sekolah atau kampus dan dibahas bersama tim sebelum program dimulai. Informasi biaya, fasilitas, serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim saat konsultasi pendaftaran.',
+        ],
+      },
+      {
+        heading: 'Persyaratan dan Cara Pendaftaran',
+        body: [
+          'Persyaratan umumnya mengikuti ketentuan magang dari sekolah atau kampus, yaitu:',
+        ],
+        list: [
+          'Mahasiswa atau siswa SMK yang akan melaksanakan magang',
+          'Surat pengantar atau permohonan magang dari sekolah atau kampus',
+          'Ketertarikan pada konten dan promosi digital',
+          'Kesediaan mengikuti arahan pembimbing dan jadwal pelaksanaan',
+        ],
+        bodyAfter: [
+          'Persyaratan lengkap dan terbaru dikonfirmasi oleh tim saat Anda mendaftar atau berkonsultasi.',
+          'Cara Mendaftar: Siapkan persyaratan dari sekolah atau kampus. Isi formulir pendaftaran atau hubungi tim PixxelPro Digital melalui WhatsApp yang tersedia di halaman ini. Tunggu konfirmasi dari tim. Ikuti arahan selanjutnya hingga jadwal magang ditetapkan.',
+          'Tertarik magang digital marketing? Hubungi tim PixxelPro Digital melalui tombol pendaftaran atau WhatsApp di halaman ini.',
+        ],
+      },
+    ],
+    conclusion: 'Program magang digital marketing di PixxelPro Digital melatih peserta dengan praktik langsung di bidang konten, media sosial, SEO, dan analisis performa.',
+    faqs: [
+      {
+        question: 'Apakah harus punya pengalaman digital marketing sebelumnya?',
+        answer: 'Tidak harus. Ketertarikan dan kemauan belajar menjadi modal penting. Jika Anda ragu dengan kemampuan awal, konsultasikan dengan tim sebelum mendaftar.',
+      },
+      {
+        question: 'Apakah siswa SMK dapat mengikuti magang digital marketing?',
+        answer: 'Program ini terbuka bagi mahasiswa dan siswa SMK. Silakan konsultasikan kesesuaian jurusan Anda dengan tim PixxelPro Digital.',
+      },
+      {
+        question: 'Apakah PixxelPro Digital menerima peserta dari luar kota?',
+        answer: 'Ya. PixxelPro Digital melayani peserta dari Malang Raya dan luar kota. Peserta dari luar kota dapat berkonsultasi dengan tim sebelum mendaftar.',
+      },
+      {
+        question: 'Apa yang dapat dibawa pulang setelah magang?',
+        answer: 'Peserta memperoleh pengalaman praktik promosi digital serta bahan untuk laporan magang dan portofolio, seperti contoh konten yang pernah dikerjakan.',
+      },
+      {
+        question: 'Berapa durasi, biaya, dan apakah ada sertifikat?',
+        answer: 'Durasi mengikuti ketentuan sekolah atau kampus. Informasi biaya serta sertifikat atau surat keterangan magang disampaikan langsung oleh tim PixxelPro Digital saat konsultasi pendaftaran.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Program Magang Digital Marketing',
+      title: 'Tertarik Magang Digital Marketing di PixxelPro Digital?',
+      desc: 'Belajar konten, media sosial, SEO, dan analisis performa dengan pembimbingan langsung. Terbuka untuk mahasiswa dan siswa SMK.',
+      btnLabel: 'Daftar Magang via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+  {
     id: 'post-12',
     slug: 'magang-mahasiswa-1-2-bulan',
     title: 'Magang Mahasiswa 1-2 Bulan, Apa yang Bisa Dicapai dan Cara Merencanakannya',
@@ -4106,7 +4430,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
     date: '24 November 2026',
-    isoDate: '2026-11-24T10:00:00+07:00',
+    isoDate: '2026-11-24T11:00:00+07:00',
     readTime: '10 menit baca',
     featured: true,
     image: '/images/blog/mahasiswa-magang-1-2-bulan-rencana-mingguan.webp',
@@ -4537,6 +4861,476 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    id: 'post-27',
+    slug: 'publikasi-berita-kegiatan-sekolah',
+    title: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
+    metaTitle: 'Proses Publikasi Berita Kegiatan Sekolah yang Efektif',
+    excerpt: 'Pelajari proses publikasi berita kegiatan sekolah mulai dari peliputan, wawancara, penulisan hingga persetujuan. Konsultasi konten digital melalui PixxelPro Digital.',
+    category: 'Jurnalistik',
+    categorySlug: 'jurnalistik',
+    date: '23 November 2026',
+    isoDate: '2026-11-23T17:00:00+07:00',
+    readTime: '11 menit baca',
+    featured: false,
+    image: '/images/blog/siswa-smk-belajar-fotografi-jurnalistik-di-pixxelpro-digital-malang.webp',
+    imageAlt: 'siswa-smk-belajar-fotografi-jurnalistik-di-pixxelpro-digital-malang',
+    secondImage: {
+      src: '/images/blog/siswa-smk-mengedit-artikel-berita-sekolah-di-pixxelpro-digital-malang.webp',
+      alt: 'siswa-smk-mengedit-artikel-berita-sekolah-di-pixxelpro-digital-malang',
+      caption: 'Siswa SMK mengedit artikel berita sekolah di PixxelPro Digital Malang.',
+    },
+    readAlso: {
+      title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
+      slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'publikasi berita kegiatan sekolah',
+      'peliputan sekolah',
+      'reporter siswa',
+      'wawancara',
+      'dokumentasi foto',
+      'website sekolah',
+      'verifikasi',
+      'PixxelPro Digital',
+    ],
+    intro: 'Publikasi berita kegiatan sekolah dilakukan melalui perencanaan liputan, pengumpulan fakta, wawancara, penulisan, pemeriksaan, dan penerbitan resmi.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Rencanakan tujuan liputan dan informasi yang perlu dikumpulkan.',
+          'Gunakan fakta, kutipan terkonfirmasi, dan foto berizin.',
+          'Tulis berita dengan informasi utama di paragraf awal.',
+          'Periksa naskah sebelum diterbitkan di kanal sekolah.',
+        ],
+      },
+      {
+        heading: 'Bagaimana merencanakan publikasi berita kegiatan sekolah?',
+        body: [
+          'Publikasi berita kegiatan sekolah dimulai dengan menentukan tujuan liputan, pembaca, dan informasi yang perlu diketahui masyarakat. Perencanaan membuat reporter tidak hanya mendokumentasikan acara, tetapi juga menangkap makna kegiatan.',
+          'Sebelum acara, catat nama kegiatan, penyelenggara, waktu, lokasi, sasaran, agenda, dan narasumber. Tentukan siapa yang bertugas mencatat, mengambil foto, melakukan wawancara, serta memeriksa naskah. Pembagian tugas mengurangi informasi yang terlewat.',
+          'Buat daftar pertanyaan yang berfokus pada tujuan, proses, dan hasil kegiatan. Pertanyaan terbuka memberi kesempatan narasumber menjelaskan pengalaman atau dampak kegiatan. Reporter tetap perlu mendengarkan dan menyesuaikan pertanyaan berdasarkan jawaban, bukan hanya membaca daftar.',
+        ],
+      },
+      {
+        heading: 'Informasi apa yang perlu dikumpulkan saat peliputan?',
+        body: [
+          'Peliputan sekolah yang baik mengumpulkan fakta dasar, konteks, detail kegiatan, dan keterangan dari pihak yang relevan. Informasi tersebut menjadi bahan berita yang dapat diverifikasi.',
+          'Catat tanggal dan tempat secara tepat, nama serta jabatan narasumber, jumlah peserta jika tersedia, urutan kegiatan, dan tujuan program. Jika angka peserta belum pasti, jangan menebak. Konfirmasikan data kepada panitia atau dokumen resmi.',
+          'Foto dapat memperkuat berita jika menggambarkan kegiatan secara relevan. Ambil keterangan tentang siapa, apa, dan di mana foto dibuat. Hindari foto yang memperlihatkan data pribadi, situasi sensitif, atau peserta didik tanpa izin yang sesuai.',
+        ],
+      },
+      {
+        heading: 'Bagaimana melakukan wawancara untuk berita sekolah?',
+        body: [
+          'Wawancara berita sekolah dilakukan dengan pertanyaan jelas, sopan, dan sesuai peran narasumber. Tujuannya memperoleh informasi langsung serta penjelasan yang membantu pembaca memahami kegiatan.',
+          'Narasumber dapat berupa kepala sekolah, guru pembina, panitia, siswa peserta, atau mitra kegiatan. Pertanyaan kepada setiap pihak sebaiknya berbeda. Penyelenggara menjelaskan tujuan dan proses, sedangkan peserta dapat berbagi pengalaman sesuai kesediaannya.',
+          'Catat jawaban atau rekam dengan izin. Setelah wawancara, periksa kembali nama, jabatan, dan kutipan. Kutipan tidak boleh dipotong sehingga maknanya berubah. Jika ada bagian yang kurang jelas, lakukan konfirmasi sebelum artikel diselesaikan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menulis berita kegiatan sekolah yang mudah dibaca?',
+        body: [
+          'Berita kegiatan sekolah yang mudah dibaca menyampaikan inti peristiwa sejak paragraf pertama, lalu menjelaskan detail dan konteks secara bertahap. Struktur ini membantu pembaca memahami artikel meskipun hanya membaca bagian awal.',
+          'Paragraf pembuka dapat memuat kegiatan, penyelenggara, waktu, lokasi, dan tujuan utama. Paragraf berikutnya menjelaskan rangkaian acara, pihak yang terlibat, kutipan, serta hasil atau pembelajaran. Gunakan subjudul jika artikel cukup panjang.',
+          'Pilih judul yang spesifik dan tidak berlebihan. Hindari judul yang hanya berbunyi \'Kegiatan Berlangsung Meriah\' tanpa menjelaskan kegiatan apa. Kata kunci seperti nama program atau sekolah dapat digunakan secara natural jika relevan dengan isi.',
+        ],
+      },
+      {
+        heading: 'Bagaimana proses editing dan verifikasi sebelum publikasi?',
+        body: [
+          'Editing dan verifikasi memastikan berita sekolah akurat, runtut, dan sesuai standar komunikasi lembaga. Pemeriksaan perlu dilakukan sebelum naskah diunggah atau dibagikan.',
+          'Periksa ejaan, struktur kalimat, nama, tanggal, tempat, angka, kutipan, serta keterangan foto. Pastikan setiap klaim dapat ditelusuri ke dokumen atau narasumber. Jika terdapat informasi yang belum terkonfirmasi, hapus atau tandai untuk klarifikasi.',
+          'Editor juga memeriksa apakah artikel terlalu promosi, berulang, atau tidak memberikan konteks. Persetujuan pihak sekolah sebaiknya fokus pada fakta, privasi, dan kebijakan publikasi. Perubahan tidak boleh menghapus informasi penting yang diperlukan pembaca untuk memahami peristiwa.',
+        ],
+      },
+      {
+        heading: 'Di mana berita kegiatan sekolah sebaiknya dipublikasikan?',
+        body: [
+          'Berita sekolah dapat diterbitkan di website resmi, buletin digital, media sosial, atau kanal komunikasi sekolah. Kanal utama sebaiknya menjadi sumber lengkap yang dapat dirujuk kembali.',
+          'Website sekolah cocok untuk artikel yang membutuhkan arsip dan informasi lebih lengkap. Media sosial dapat menyajikan ringkasan, foto pilihan, dan tautan menuju berita utama. Buletin dapat mengumpulkan beberapa artikel sesuai periode penerbitan.',
+          'Pastikan tautan, judul, gambar, dan tampilan artikel berfungsi pada perangkat seluler. Jika berita dibagikan melalui beberapa kanal, gunakan informasi yang konsisten dan arahkan pembaca ke halaman resmi agar tidak terjadi perbedaan versi.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menjaga etika foto dan privasi siswa?',
+        body: [
+          'Publikasi sekolah harus melindungi privasi dan keselamatan peserta didik. Dokumentasi hanya digunakan sesuai izin, tujuan, dan kebijakan sekolah yang berlaku.',
+          'Hindari menampilkan data identitas, alamat, informasi kesehatan, atau situasi pribadi yang tidak relevan. Untuk siswa di bawah umur, ikuti prosedur persetujuan orang tua atau wali dan ketentuan sekolah. Beri pilihan bagi peserta yang tidak ingin difoto.',
+          'Foto tidak boleh diberi keterangan yang keliru atau digunakan untuk menyiratkan hal yang tidak terjadi. Jika ada kesalahan, segera koreksi caption atau ganti gambar. Perlindungan siswa lebih penting daripada mengejar jumlah foto atau jangkauan publikasi.',
+        ],
+      },
+      {
+        heading: 'Apa peran website dalam publikasi berita sekolah?',
+        body: [
+          'Website sekolah berfungsi sebagai arsip utama berita, informasi program, dan kegiatan pendidikan. Struktur yang rapi membantu pembaca menemukan berita terbaru maupun dokumentasi sebelumnya.',
+          'Artikel perlu memiliki judul, tanggal terbit, penulis atau unit terkait, gambar utama, isi yang terstruktur, serta kategori yang relevan. Kategori seperti kegiatan, prestasi, program, dan informasi sekolah memudahkan navigasi jika diterapkan konsisten.',
+          'Website juga perlu dirawat secara teknis. Pastikan halaman dapat dibuka, gambar tidak terlalu berat, dan tautan internal bekerja. Artikel yang informatif tidak akan optimal jika halaman sulit diakses atau tampilan membingungkan.',
+        ],
+      },
+      {
+        heading: 'Publikasi berita kegiatan sekolah di Malang',
+        body: [
+          'Sekolah di Malang dapat mengangkat kegiatan belajar, praktik kejuruan, kemitraan industri, program literasi, prestasi, dan aktivitas masyarakat sekolah. Konteks lokal memberi pembaca pemahaman tentang relevansi kegiatan.',
+          'APJII melaporkan penetrasi internet Jawa Timur sebesar 82,19 persen pada 2025. Data ini menunjukkan bahwa kanal digital memiliki peran penting dalam penyebaran informasi, tetapi sekolah tetap perlu mempertimbangkan perbedaan akses dan kebiasaan pembaca.',
+          'Untuk pengembangan website, artikel, dan komunikasi digital sekolah, PixxelPro Digital dapat menjadi tujuan konsultasi melalui kanal resminya. Sekolah atau siswa yang mencari tempat magang juga perlu memeriksa informasi dan persyaratan magang langsung dari PixxelPro Digital.',
+        ],
+      },
+    ],
+    conclusion: 'Publikasi berita kegiatan sekolah yang baik memerlukan perencanaan, peliputan faktual, wawancara, penulisan, verifikasi, dan persetujuan.',
+    conclusionClosing: 'Website resmi dapat menjadi arsip utama, sementara media sosial membantu distribusi. Untuk dukungan konten digital atau informasi magang, gunakan kanal resmi PixxelPro Digital.',
+    faqs: [
+      {
+        question: 'Berapa panjang berita kegiatan sekolah?',
+        answer: 'Panjang berita menyesuaikan kompleksitas kegiatan. Artikel sebaiknya cukup untuk menjelaskan fakta dan konteks tanpa mengulang informasi.',
+      },
+      {
+        question: 'Apakah setiap kegiatan sekolah harus dipublikasikan?',
+        answer: 'Tidak. Pilih kegiatan yang memiliki informasi bermanfaat, relevan, dan layak dibagikan sesuai kebijakan sekolah.',
+      },
+      {
+        question: 'Siapa yang menyetujui berita sebelum terbit?',
+        answer: 'Sekolah dapat menunjuk editor atau penanggung jawab komunikasi untuk memeriksa fakta, privasi, dan kesesuaian kebijakan.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Publikasi Berita Sekolah',
+      title: 'Butuh Bantuan Menulis dan Mempublikasikan Berita Sekolah?',
+      desc: 'PixxelPro Digital membantu sekolah di Malang menyusun berita kegiatan yang akurat dan terstruktur.',
+      btnLabel: 'Konsultasi Konten via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
+    },
+  },
+  {
+    id: 'post-26',
+    slug: 'memilih-jasa-penulisan-artikel-instansi',
+    title: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
+    metaTitle: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
+    excerpt: 'Pelajari cara memilih jasa penulisan artikel instansi berdasarkan brief, akurasi, revisi, dan kebutuhan publikasi. Konsultasikan konten digital ke PixxelPro Digital.',
+    category: 'Jurnalistik',
+    categorySlug: 'jurnalistik',
+    date: '23 November 2026',
+    isoDate: '2026-11-23T15:00:00+07:00',
+    readTime: '10 menit baca',
+    featured: false,
+    image: '/images/blog/siswa-smk-magang-meninjau-portofolio-artikel-di-pixxelpro-digital-malang.webp',
+    imageAlt: 'siswa-smk-magang-meninjau-portofolio-artikel-di-pixxelpro-digital-malang',
+    secondImage: {
+      src: '/images/blog/siswa-smk-melakukan-wawancara-dengan-mentor-di-pixxelpro-digital-malang.webp',
+      alt: 'siswa-smk-melakukan-wawancara-dengan-mentor-di-pixxelpro-digital-malang',
+      caption: 'Siswa SMK melakukan wawancara dengan mentor di PixxelPro Digital Malang.',
+    },
+    readAlso: {
+      title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
+      slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'jasa penulisan artikel instansi',
+      'brief artikel',
+      'penulis jurnalistik',
+      'wawancara',
+      'editing',
+      'verifikasi fakta',
+      'publikasi digital',
+      'PixxelPro Digital',
+    ],
+    intro: 'Jasa penulisan artikel instansi yang tepat memiliki proses pengumpulan data, verifikasi, penyuntingan, dan kesepakatan revisi yang jelas sejak awal.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Tentukan tujuan dan format artikel sebelum mencari penulis.',
+          'Periksa portofolio, proses kerja, dan standar akurasi.',
+          'Sepakati biaya, tenggat, revisi, dan hak penggunaan naskah.',
+          'Pastikan artikel tidak memuat klaim yang belum diverifikasi.',
+        ],
+      },
+      {
+        heading: 'Apa yang perlu diperiksa sebelum memesan jasa penulisan artikel instansi?',
+        body: [
+          'Sebelum memesan jasa penulisan artikel instansi, tentukan tujuan komunikasi, pembaca, kanal publikasi, dan jenis tulisan yang dibutuhkan. Kejelasan kebutuhan membantu penyedia memberi ruang lingkup kerja yang realistis.',
+          'Tentukan apakah tulisan berupa berita kegiatan, artikel edukasi, profil program, laporan kegiatan, atau konten website. Setiap format membutuhkan bahan dan pendekatan berbeda. Artikel berita memerlukan fakta peristiwa dan konfirmasi, sedangkan artikel edukasi membutuhkan penjelasan yang tersusun serta sumber pendukung.',
+          'Buat brief singkat yang memuat topik, tujuan, target pembaca, pesan utama, narasumber, tenggat, dan format akhir. Brief tidak harus rumit, tetapi harus cukup untuk menghindari asumsi. Bila ada istilah internal, lampirkan definisi atau dokumen resmi.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menilai portofolio dan kemampuan penulis?',
+        body: [
+          'Portofolio menunjukkan kemampuan penulis dalam menyusun informasi, menggunakan bahasa, dan menyesuaikan gaya dengan kebutuhan publikasi. Pilih contoh yang dekat dengan jenis artikel yang akan dipesan, bukan hanya tulisan yang terlihat menarik.',
+          'Periksa struktur judul, paragraf pembuka, alur informasi, penggunaan kutipan, dan konsistensi fakta. Artikel yang baik memberi konteks kepada pembaca yang tidak hadir dalam kegiatan. Untuk layanan sekolah, contoh artikel pendidikan atau kegiatan institusi dapat membantu menilai kecocokan.',
+          'Portofolio tidak selalu membuktikan bahwa penulis mengerjakan seluruh proses secara mandiri. Tanyakan peran penulis, editor, dan pihak lain bila relevan. Penilaian sebaiknya menggabungkan contoh hasil, komunikasi, dan penjelasan alur kerja.',
+        ],
+      },
+      {
+        heading: 'Apa saja yang harus disepakati dalam ruang lingkup layanan?',
+        body: [
+          'Ruang lingkup layanan perlu menjelaskan hasil kerja yang diterima, tahapan pengerjaan, dan tanggung jawab pemesan. Kesepakatan tertulis mengurangi salah paham mengenai apa yang termasuk dalam harga.',
+          'Ruang lingkup dapat mencakup wawancara, pengolahan bahan, penulisan, editing, optimasi struktur SEO, caption foto, atau pengunggahan ke website. Tidak semua paket mencakup seluruh aktivitas tersebut. Pastikan setiap tambahan pekerjaan dibicarakan sebelum mulai.',
+          'Tentukan format dokumen, panjang tulisan, jumlah artikel, tenggat, jumlah revisi, serta apakah naskah disertai foto atau metadata. Jika publikasi dilakukan oleh pihak pemesan, sepakati siapa yang bertanggung jawab mengunggah dan memeriksa tampilan akhir.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memastikan akurasi artikel instansi?',
+        body: [
+          'Akurasi artikel instansi dapat dinilai dari penggunaan sumber yang jelas, konfirmasi informasi penting, dan kesediaan penulis memperbaiki kesalahan faktual. Naskah tidak boleh mengisi detail yang belum diketahui dengan perkiraan.',
+          'Nama, jabatan, tanggal, lokasi, angka, dan kutipan harus diperiksa. Dokumen resmi dan narasumber berwenang dapat menjadi sumber utama. Jika terdapat perbedaan informasi, penulis perlu meminta klarifikasi sebelum menetapkan versi yang akan digunakan.',
+          'Instansi sebaiknya menunjuk satu orang pemeriksa fakta. Pemeriksaan internal membantu memastikan informasi sesuai dokumen dan kebijakan lembaga, tetapi tidak boleh digunakan untuk mengubah fakta demi pencitraan atau menghilangkan konteks penting.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memahami biaya dan revisi penulisan?',
+        body: [
+          'Biaya jasa penulisan artikel dapat berbeda berdasarkan panjang naskah, kebutuhan riset, wawancara, tingkat teknis, jumlah artikel, dan layanan tambahan. Harga perlu dibandingkan berdasarkan ruang lingkup yang setara.',
+          'Mintalah rincian apakah biaya mencakup wawancara, penyuntingan, revisi, optimasi SEO, dan penyerahan file. Hindari menilai harga hanya dari jumlah kata karena proses pengumpulan data dan verifikasi dapat menjadi bagian penting dari pekerjaan.',
+          'Revisi sebaiknya dibedakan antara koreksi fakta, perbaikan bahasa, dan perubahan brief. Kesepakatan revisi menjelaskan jumlah putaran, batas waktu masukan, serta biaya jika arah artikel berubah setelah penulisan dimulai.',
+        ],
+      },
+      {
+        heading: 'Apa tanda jasa penulisan artikel yang perlu diwaspadai?',
+        body: [
+          'Tanda yang perlu diwaspadai adalah janji peringkat mesin pencari yang pasti, klaim tanpa bukti, proses kerja yang tidak transparan, atau penolakan melakukan pemeriksaan fakta.',
+          'Penulis yang bertanggung jawab menjelaskan keterbatasan hasil dan tidak menjanjikan angka kunjungan atau peringkat tertentu. SEO merupakan proses yang dipengaruhi kondisi website, persaingan, kualitas konten, dan perubahan mesin pencari.',
+          'Perhatikan pula penggunaan konten salinan, kutipan tanpa sumber, serta foto yang tidak memiliki izin. Minta penjelasan tentang orisinalitas naskah dan hak penggunaan. Jika kebutuhan menyangkut informasi publik, prioritaskan akurasi dan keterbukaan.',
+        ],
+      },
+      {
+        heading: 'Mengapa artikel instansi perlu disesuaikan dengan kanal digital?',
+        body: [
+          'Artikel untuk website, media sosial, dan buletin memiliki kebutuhan penyajian yang berbeda. Penyesuaian kanal membuat informasi lebih mudah dibaca tanpa mengubah substansi fakta.',
+          'Website dapat memuat artikel lebih lengkap dengan subjudul dan tautan pendukung. Media sosial membutuhkan ringkasan yang langsung menyampaikan inti dan mengarahkan pembaca ke sumber lengkap. Buletin dapat menggunakan gaya yang lebih terkurasi sesuai pembacanya.',
+          'Jangan menyalin artikel panjang ke semua kanal tanpa penyesuaian. Gunakan judul, ringkasan, dan format yang cocok, lalu pastikan tautan menuju publikasi resmi berfungsi. Konten yang konsisten membantu pembaca mengenali sumber informasi.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menyiapkan kerja sama berulang dengan penulis?',
+        body: [
+          'Kerja sama berulang akan lebih efisien jika instansi memiliki panduan gaya, alur persetujuan, dan kalender publikasi. Sistem tersebut menjaga konsistensi sekaligus mempercepat persiapan artikel berikutnya.',
+          'Panduan gaya dapat berisi penulisan nama lembaga, jabatan, singkatan, format tanggal, nada bahasa, struktur berita, serta aturan penggunaan foto. Kalender publikasi membantu tim mengumpulkan bahan sebelum tenggat.',
+          'Setelah artikel terbit, evaluasi berdasarkan ketepatan fakta, keterbacaan, kesesuaian brief, dan kemudahan proses. Evaluasi tidak harus berupa laporan kompleks; catatan singkat tentang apa yang perlu diperbaiki sudah dapat membantu kerja berikutnya.',
+        ],
+      },
+      {
+        heading: 'Jasa penulisan artikel instansi di Malang',
+        body: [
+          'Sekolah dan instansi di Malang dapat mencari layanan yang memahami kebutuhan komunikasi lokal, koordinasi narasumber, serta publikasi digital. Kedekatan wilayah dapat memudahkan pertemuan, tetapi kualitas tetap ditentukan oleh proses dan kompetensi.',
+          'APJII mencatat penetrasi internet Jawa sebesar 84,69 persen pada survei 2025. Data ini menunjukkan relevansi kanal digital di wilayah Jawa, namun bukan jaminan bahwa setiap artikel akan menjangkau audiens tertentu. Distribusi dan kualitas konten tetap perlu direncanakan.',
+          'Untuk kebutuhan artikel, website, dan komunikasi digital yang terintegrasi, PixxelPro Digital dapat menjadi titik konsultasi melalui kanal resminya. Informasi mengenai tempat magang atau peluang belajar praktik digital juga perlu diperiksa melalui pengumuman resmi PixxelPro Digital.',
+        ],
+      },
+    ],
+    conclusion: 'Pilih jasa penulisan artikel instansi berdasarkan kecocokan portofolio, transparansi proses, verifikasi fakta, dan kesepakatan hasil kerja.',
+    conclusionClosing: 'Brief yang jelas dan pemeriksaan internal membuat artikel lebih akurat serta mudah dipublikasikan. Untuk kebutuhan konten digital atau informasi magang, hubungi kanal resmi PixxelPro Digital.',
+    faqs: [
+      {
+        question: 'Apakah jasa penulisan artikel instansi termasuk wawancara?',
+        answer: 'Wawancara dapat termasuk layanan jika disepakati dalam ruang lingkup. Pastikan jumlah narasumber dan metode wawancara ditentukan sejak awal.',
+      },
+      {
+        question: 'Apakah naskah boleh direvisi setelah selesai?',
+        answer: 'Revisi biasanya dapat dilakukan sesuai kesepakatan. Koreksi fakta penting dipisahkan dari perubahan brief atau penambahan materi baru.',
+      },
+      {
+        question: 'Apakah penulis bisa menjamin artikel berada di halaman pertama Google?',
+        answer: 'Tidak ada jaminan peringkat yang dapat diberikan secara bertanggung jawab karena hasil pencarian dipengaruhi banyak faktor.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Jasa Penulisan Artikel Instansi',
+      title: 'Butuh Artikel Profesional untuk Instansi Anda?',
+      desc: 'PixxelPro Digital menyediakan jasa penulisan artikel dengan proses verifikasi fakta dan pendampingan editorial.',
+      btnLabel: 'Konsultasi Artikel via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
+    },
+  },
+  {
+    id: 'post-25',
+    slug: 'jasa-jurnalistik-penulisan-artikel-sekolah-instansi-malang',
+    title: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
+    metaTitle: 'Jasa Jurnalistik dan Penulisan Artikel untuk Sekolah dan Instansi di Malang',
+    excerpt: 'Jasa jurnalistik dan penulisan artikel di Malang untuk sekolah serta instansi. Susun berita kegiatan dan konten informatif bersama PixxelPro Digital.',
+    category: 'Jurnalistik',
+    categorySlug: 'jurnalistik',
+    date: '23 November 2026',
+    isoDate: '2026-11-23T13:00:00+07:00',
+    readTime: '14 menit baca',
+    featured: true,
+    image: '/images/blog/siswa-smk-diskusi-jurnalistik-bersama-mentor.webp',
+    imageAlt: 'siswa-smk-diskusi-jurnalistik-bersama-mentor',
+    secondImage: {
+      src: '/images/blog/siswa-smk-magang-menulis-artikel-berita.webp',
+      alt: 'siswa-smk-magang-menulis-artikel-berita',
+      caption: 'Siswa SMK magang menulis artikel berita kegiatan sekolah bersama pembimbing.',
+    },
+    readAlso: {
+      title: 'Cara Memilih Jasa Penulisan Artikel Instansi yang Tepat',
+      slug: 'memilih-jasa-penulisan-artikel-instansi',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi di Malang',
+      'berita sekolah',
+      'artikel instansi',
+      'publikasi kegiatan',
+      'konten informatif',
+      'dokumentasi',
+      'pelatihan jurnalistik',
+      'PixxelPro Digital',
+    ],
+    intro: 'Jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi di Malang membantu menyampaikan kegiatan, program, dan informasi secara jelas, akurat, serta terstruktur.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Penulisan jurnalistik mengubah informasi kegiatan menjadi berita yang faktual dan mudah dipahami.',
+          'Sekolah dan instansi dapat menggunakan artikel untuk dokumentasi, komunikasi publik, dan penguatan informasi digital.',
+          'Proses kerja ideal mencakup brief, pengumpulan data, wawancara, penulisan, verifikasi, dan persetujuan.',
+          'Publikasi perlu memperhatikan akurasi, privasi, izin foto, serta identitas pihak yang diberitakan.',
+        ],
+      },
+      {
+        heading: 'Apa itu jasa jurnalistik dan penulisan artikel untuk sekolah dan instansi?',
+        body: [
+          'Jasa jurnalistik dan penulisan artikel adalah layanan pengolahan informasi menjadi berita, artikel kegiatan, profil program, atau tulisan informatif yang siap dipublikasikan. Layanan ini membantu organisasi menyampaikan fakta dengan struktur yang runtut, bahasa yang sesuai pembaca, dan fokus pada informasi yang benar-benar penting.',
+          'Untuk sekolah, tulisan dapat memuat kegiatan belajar, prestasi siswa, program keahlian, kunjungan industri, penerimaan peserta didik, atau agenda sekolah. Untuk instansi, artikel dapat menjelaskan program layanan, kegiatan resmi, kolaborasi, pengumuman, dan capaian organisasi. Bentuk tulisan dipilih berdasarkan tujuan komunikasi, bukan sekadar panjang artikel.',
+          'Berita jurnalistik berbeda dari promosi langsung. Berita mengutamakan fakta, konteks, narasumber, dan kepentingan pembaca. Artikel informatif dapat memberi penjelasan lebih luas, sedangkan konten promosi bertujuan mengenalkan layanan. Menentukan jenis tulisan sejak awal membuat pesan lebih tepat dan mengurangi risiko informasi terasa berlebihan.',
+        ],
+      },
+      {
+        heading: 'Mengapa publikasi berita kegiatan sekolah penting?',
+        body: [
+          'Publikasi berita kegiatan sekolah membantu warga sekolah dan masyarakat mengetahui aktivitas pendidikan melalui informasi yang dapat dibaca kembali. Artikel yang tertata juga menjadi dokumentasi digital untuk program, kegiatan siswa, kerja sama, dan pencapaian yang relevan.',
+          'Berita sekolah dapat mendukung komunikasi antara sekolah, siswa, orang tua, alumni, mitra industri, dan masyarakat. Informasi yang jelas menjelaskan tujuan kegiatan, pihak yang terlibat, waktu pelaksanaan, serta hasil atau pembelajaran yang diperoleh. Dengan demikian, publikasi bukan hanya menyebut acara berlangsung, tetapi juga menerangkan nilai kegiatan.',
+          'Konten digital perlu disusun dengan memperhatikan keterbacaan di ponsel. Judul sebaiknya spesifik, paragraf tidak terlalu panjang, dan informasi utama ditempatkan di awal. Foto pendukung harus relevan dan memiliki keterangan yang menjelaskan situasi, bukan hanya menjadi hiasan.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat jasa penulisan artikel instansi?',
+        body: [
+          'Jasa penulisan artikel instansi membantu tim komunikasi mengubah bahan kegiatan dan informasi layanan menjadi tulisan yang konsisten. Layanan ini dapat digunakan saat staf memiliki data, tetapi membutuhkan bantuan menyusun struktur, melakukan wawancara, atau mengedit naskah.',
+          'Artikel instansi dapat menjelaskan kegiatan pelayanan, agenda sosialisasi, program kerja, kolaborasi, dan informasi publik. Bahasa yang jelas mengurangi kemungkinan pembaca salah memahami tujuan atau prosedur. Naskah yang rapi juga memudahkan proses pemeriksaan internal sebelum dipublikasikan.',
+          'Manfaatnya bergantung pada kualitas bahan dan proses persetujuan. Penulis tidak seharusnya mengisi kekosongan informasi dengan asumsi. Jika data belum tersedia, bagian tersebut perlu dikonfirmasi kepada penanggung jawab atau ditulis secara terbatas agar tidak menimbulkan klaim yang keliru.',
+        ],
+      },
+      {
+        heading: 'Bagaimana proses kerja jasa jurnalistik di Malang?',
+        body: [
+          'Proses jasa jurnalistik yang baik dimulai dari penjelasan tujuan publikasi dan pengumpulan bahan, kemudian dilanjutkan dengan verifikasi, penulisan, penyuntingan, dan persetujuan. Alur ini membantu menjaga akurasi sekaligus memastikan artikel sesuai kebutuhan sekolah atau instansi.',
+          'Brief awal memuat topik, sasaran pembaca, waktu kegiatan, lokasi, narasumber, pesan utama, kanal publikasi, dan tenggat. Bahan dapat berupa agenda, siaran pers, catatan kegiatan, foto, dokumen resmi, atau kontak narasumber. Untuk kegiatan yang membutuhkan detail, wawancara langsung atau daring dapat dilakukan.',
+          'Setelah bahan terkumpul, penulis menyusun sudut berita dan kerangka. Naskah kemudian diperiksa untuk memastikan nama, jabatan, tanggal, angka, kutipan, dan konteks benar. Pihak pemesan perlu memiliki kesempatan melakukan pemeriksaan fakta, tetapi perubahan sebaiknya tidak mengubah fakta atau menjadikan berita sebagai klaim yang tidak terbukti.',
+        ],
+      },
+      {
+        heading: 'Informasi apa yang perlu disiapkan sebelum memesan artikel?',
+        body: [
+          'Brief yang lengkap membantu penulis menghasilkan artikel yang relevan tanpa terlalu banyak revisi. Sekolah atau instansi sebaiknya menyiapkan informasi dasar, dokumen pendukung, serta orang yang berwenang mengonfirmasi fakta.',
+          'Informasi utama meliputi nama kegiatan, penyelenggara, waktu dan tempat, tujuan, peserta, rangkaian aktivitas, hasil, serta kutipan narasumber yang telah disetujui. Jika ada istilah khusus, nama program, atau singkatan, sertakan penjelasan agar penulis tidak salah mengartikan.',
+          'Foto dan video harus memiliki izin penggunaan yang sesuai. Untuk peserta didik, terutama anak di bawah umur, sekolah perlu mengikuti kebijakan perlindungan peserta didik dan persetujuan yang berlaku. Hindari mengirim data pribadi yang tidak diperlukan, seperti alamat rumah, nomor identitas, atau informasi sensitif.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan berita, artikel informatif, dan konten promosi?',
+        body: [
+          'Berita, artikel informatif, dan konten promosi memiliki tujuan berbeda sehingga struktur dan gaya bahasanya juga tidak sama. Memilih format yang tepat membantu pembaca memahami apakah tulisan menyampaikan kejadian, menjelaskan topik, atau menawarkan layanan.',
+          'Berita berfokus pada peristiwa aktual dan fakta yang dapat diverifikasi. Artikel informatif mengembangkan penjelasan suatu tema, misalnya manfaat program literasi atau pengenalan jurusan. Konten promosi menonjolkan penawaran dan ajakan, tetapi tetap harus jujur serta tidak membuat klaim tanpa dasar.',
+          'Ketiga format dapat digunakan dalam strategi komunikasi sekolah atau instansi. Satu kegiatan dapat menghasilkan berita untuk dokumentasi, artikel penjelas tentang program, dan materi promosi untuk agenda berikutnya. Setiap format sebaiknya memiliki tujuan dan kanal yang jelas agar tidak saling tumpang tindih.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menjaga akurasi dan etika jurnalistik?',
+        body: [
+          'Akurasi dijaga melalui pemeriksaan sumber, konfirmasi narasumber, pencocokan dokumen, dan penyuntingan sebelum publikasi. Etika jurnalistik juga menuntut penghormatan terhadap privasi, konteks, dan hak pihak yang diberitakan.',
+          'Penulis perlu membedakan fakta, pendapat, dan interpretasi. Kutipan tidak boleh diubah sehingga maknanya berbeda. Jika informasi masih belum terkonfirmasi, artikel tidak boleh menyajikannya sebagai kepastian. Kesalahan yang ditemukan setelah terbit sebaiknya diperbaiki secara transparan sesuai kebijakan penerbit.',
+          'Publikasi sekolah perlu memperhatikan perlindungan anak, izin dokumentasi, dan konteks foto. Jangan menampilkan identitas atau kondisi pribadi peserta didik yang tidak relevan. Untuk instansi, periksa apakah informasi termasuk data publik atau memerlukan persetujuan sebelum dibagikan.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memilih layanan jurnalistik yang sesuai?',
+        body: [
+          'Pemilihan layanan jurnalistik sebaiknya mempertimbangkan portofolio relevan, cara pengumpulan data, standar pemeriksaan fakta, kejelasan revisi, dan hak penggunaan naskah. Harga saja tidak cukup untuk menilai kesesuaian layanan.',
+          'Periksa apakah penyedia memahami kebutuhan pendidikan dan komunikasi institusi. Tanyakan apakah layanan mencakup wawancara, penyuntingan, penulisan caption foto, optimasi struktur artikel, atau publikasi. Pastikan ruang lingkup dan tanggung jawab setiap pihak dijelaskan sebelum pekerjaan dimulai.',
+          'Untuk kebutuhan berulang, sekolah atau instansi dapat menyepakati panduan gaya yang berisi penggunaan nama lembaga, istilah, format tanggal, gaya kutipan, dan struktur artikel. Panduan tersebut menjaga konsistensi saat beberapa penulis terlibat.',
+        ],
+      },
+      {
+        heading: 'Bagaimana publikasi digital mendukung jangkauan informasi?',
+        body: [
+          'Publikasi digital membuat artikel dapat dibagikan melalui situs, media sosial, buletin, dan kanal komunikasi resmi. Artikel yang memiliki judul deskriptif dan informasi lengkap lebih mudah ditemukan serta dipahami pembaca.',
+          'APJII melaporkan penetrasi internet Indonesia mencapai 80,66 persen pada 2025, setara sekitar 229,4 juta pengguna. Angka tersebut menunjukkan besarnya konteks audiens yang dapat mengakses informasi digital, meskipun akses dan kebiasaan membaca berbeda antardaerah dan kelompok.',
+          'Data tersebut tidak menjamin setiap artikel akan dibaca atau mendapat peringkat tinggi. Kualitas informasi, relevansi topik, pengalaman pengguna, konsistensi publikasi, dan distribusi tetap berpengaruh. Sekolah dan instansi perlu melihat publikasi sebagai bagian dari komunikasi yang berkelanjutan, bukan hanya mengejar jumlah kunjungan.',
+        ],
+      },
+      {
+        heading: 'Kesalahan umum dalam penulisan berita sekolah dan instansi',
+        body: [
+          'Kesalahan yang sering terjadi adalah naskah terlalu seremonial, tidak menjelaskan manfaat kegiatan, atau hanya memuat daftar pejabat tanpa konteks. Artikel yang informatif perlu menjawab apa yang terjadi dan mengapa pembaca perlu mengetahuinya.',
+          'Kesalahan lain adalah judul terlalu umum, kutipan tanpa konfirmasi, tanggal yang tidak jelas, serta penggunaan foto tanpa keterangan. Pengulangan kata kunci secara berlebihan juga membuat tulisan terasa tidak alami dan mengganggu pembaca.',
+          'Perbaikan dapat dilakukan dengan menempatkan informasi utama di paragraf awal, menyertakan detail yang relevan, memeriksa fakta, dan menghapus kalimat yang tidak menambah informasi. Sebelum publikasi, baca naskah dari sudut pandang orang yang tidak hadir dalam kegiatan.',
+        ],
+      },
+      {
+        heading: 'Pelatihan jurnalistik sekolah sebagai penguatan keterampilan',
+        body: [
+          'Pelatihan jurnalistik sekolah membantu siswa memahami cara mencari informasi, melakukan wawancara, menulis berita, menyunting naskah, dan menerapkan etika publikasi. Kegiatan ini dapat menjadi bagian dari pengembangan majalah sekolah, tim media, atau ekstrakurikuler jurnalistik.',
+          'Materi pelatihan dapat mencakup unsur berita, teknik observasi, pertanyaan wawancara, struktur piramida terbalik, penulisan caption, verifikasi fakta, dan perlindungan privasi. Praktik langsung lebih bermanfaat apabila siswa mengerjakan berita sederhana dengan bimbingan dan umpan balik.',
+          'Pelatihan tidak harus menghasilkan publikasi besar. Tujuan utamanya adalah membangun kebiasaan menyampaikan informasi secara akurat dan bertanggung jawab. Sekolah dapat mengembangkan jadwal liputan, pembagian peran editor dan reporter, serta prosedur persetujuan sebelum konten diterbitkan.',
+        ],
+      },
+      {
+        heading: 'Jasa jurnalistik untuk sekolah dan instansi di Malang',
+        body: [
+          'Jasa jurnalistik di Malang dapat membantu sekolah dan instansi menyiapkan publikasi kegiatan, artikel program, serta informasi lembaga yang sesuai kebutuhan pembaca lokal. Kedekatan wilayah dapat memudahkan koordinasi, wawancara, dan pemahaman konteks kegiatan.',
+          'Malang memiliki lingkungan pendidikan, organisasi, dan kegiatan masyarakat yang beragam. Artikel lokal sebaiknya menyebut konteks wilayah secara tepat, bukan menambahkan nama kota sekadar untuk optimasi. Lokasi, nama lembaga, dan informasi kegiatan perlu dikonfirmasi sebelum dimasukkan ke naskah.',
+          'Untuk kebutuhan konten digital yang lebih luas, publikasi jurnalistik dapat diselaraskan dengan pengelolaan website dan strategi komunikasi. PixxelPro Digital dapat menjadi tujuan konsultasi untuk kebutuhan konten dan pengembangan digital, termasuk informasi mengenai kesempatan magang yang tersedia melalui kanal resminya.',
+        ],
+      },
+    ],
+    conclusion: 'Jasa jurnalistik dan penulisan artikel membantu sekolah serta instansi di Malang menyampaikan informasi yang jelas, akurat, dan bermanfaat.',
+    conclusionClosing: 'Hasil terbaik dimulai dari brief lengkap, sumber tepercaya, verifikasi, etika publikasi, dan proses persetujuan yang tertib. Untuk kebutuhan konten digital serta informasi tempat magang, arahkan komunikasi melalui kanal resmi PixxelPro Digital.',
+    faqs: [
+      {
+        question: 'Apa saja layanan jasa jurnalistik untuk sekolah?',
+        answer: 'Layanan dapat mencakup penulisan berita kegiatan, artikel program, wawancara, penyuntingan, caption foto, dan pendampingan publikasi sesuai ruang lingkup yang disepakati.',
+      },
+      {
+        question: 'Apakah artikel sekolah harus selalu berupa berita?',
+        answer: 'Tidak. Sekolah dapat menerbitkan berita aktual, artikel informatif, profil program, atau konten edukasi. Format dipilih berdasarkan tujuan dan bahan yang tersedia.',
+      },
+      {
+        question: 'Berapa lama penulisan artikel jurnalistik?',
+        answer: 'Waktu pengerjaan bergantung pada kelengkapan bahan, kebutuhan wawancara, panjang artikel, tingkat verifikasi, dan proses persetujuan.',
+      },
+      {
+        question: 'Apakah jasa jurnalistik menjamin artikel masuk halaman pertama Google?',
+        answer: 'Tidak. Penyedia jasa tidak dapat menjamin peringkat tertentu. SEO dipengaruhi banyak faktor, termasuk relevansi, kualitas situs, persaingan, dan pengalaman pengguna.',
+      },
+      {
+        question: 'Bagaimana menghubungi PixxelPro Digital?',
+        answer: 'Gunakan kanal resmi PixxelPro Digital untuk konsultasi kebutuhan konten, publikasi digital, atau informasi kesempatan magang yang sedang dibuka.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Jasa Jurnalistik & Penulisan Artikel Malang',
+      title: 'Butuh Artikel Berkualitas untuk Sekolah atau Instansi Anda?',
+      desc: 'PixxelPro Digital menyediakan jasa jurnalistik dan penulisan artikel untuk sekolah serta instansi di Malang dengan proses verifikasi dan pendampingan.',
+      btnLabel: 'Konsultasi Konten via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20kebutuhan%20konten%20dan%20penulisan%20artikel.',
+    },
+  },
+  {
     id: 'post-9',
     slug: 'program-magang-pkl-rpl',
     title: 'Tempat PKL RPL Malang: PKL Berbasis Proyek Website',
@@ -4545,7 +5339,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '23 November 2026',
-    isoDate: '2026-11-23T08:00:00+07:00',
+    isoDate: '2026-11-23T11:00:00+07:00',
     readTime: '11 menit baca',
     featured: false,
     image: '/images/blog/tempat-pkl-rpl-malang-proyek-website.webp',
@@ -4729,7 +5523,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
     date: '23 November 2026',
-    isoDate: '2026-11-23T08:00:00+07:00',
+    isoDate: '2026-11-23T09:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/layanan-digital-agency-1.webp',
@@ -4970,6 +5764,490 @@ export const blogPosts: BlogPost[] = [
       btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20pemilik%20UMKM%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20pemasaran%20digital%20bisnis%20saya.',
     },
   },
+  // post-44: perbedaan-magang-pkl-internship (PILLAR, 21 Nov)
+  {
+    id: 'post-44',
+    slug: 'perbedaan-magang-pkl-internship',
+    title: 'Perbedaan Magang, PKL, dan Internship Beserta Tujuannya',
+    metaTitle: 'Perbedaan Magang, PKL, dan Internship: Tujuan dan Manfaat',
+    excerpt: 'Kenali perbedaan magang, PKL, dan internship, tujuan, manfaat, serta cara memilih program pengalaman kerja yang sesuai. Pelajari dan siapkan diri.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '21 November 2026',
+    isoDate: '2026-11-21T17:00:00+07:00',
+    readTime: '14 menit baca',
+    featured: true,
+    image: '/images/blog/peserta-magang-digital-bekerja-di-ruang-praktik.webp',
+    imageAlt: 'Siswa dan mahasiswa berdiskusi dengan mentor saat menjalani praktik kerja di lingkungan kantor',
+    secondImage: {
+      src: '/images/blog/diskusi-peserta-magang-digital-menganalisis-desain-laptop.webp',
+      alt: 'Peserta magang digital marketing mempelajari pembuatan konten dan strategi media sosial',
+      caption: 'Pembimbing memberikan arahan tugas praktik kepada peserta internship di ruang kerja.',
+    },
+    readAlso: {
+      title: 'Persiapan Sebelum PKL, Magang, atau Internship',
+      slug: 'persiapan-sebelum-pkl-magang-internship',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'perbedaan magang PKL dan internship',
+      'perbedaan magang dan PKL',
+      'apa itu internship',
+      'tujuan magang',
+      'manfaat PKL',
+      'panduan magang',
+      'PixxelPro Digital',
+    ],
+    intro: 'Perbedaan magang, PKL, dan internship terutama terletak pada konteks program, peserta, tujuan pembelajaran, serta aturan penyelenggaraannya. PKL umumnya menjadi bagian dari kurikulum sekolah atau pendidikan, magang dapat menjadi program pelatihan kerja maupun pembelajaran terstruktur, sedangkan internship merupakan istilah bahasa Inggris yang sering digunakan untuk pengalaman kerja sementara bagi pelajar, mahasiswa, atau lulusan. Dalam praktik di Indonesia, istilah internship dan magang sering digunakan dengan makna yang berdekatan.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [
+          'Walaupun nama program berbeda, ketiganya dapat memberi kesempatan peserta untuk mengenal lingkungan kerja, menerapkan pengetahuan, membangun keterampilan, dan memahami tanggung jawab profesional. Nama program saja tidak cukup untuk menilai kualitasnya. Peserta perlu melihat tujuan, tugas, mentor, durasi, fasilitas, evaluasi, dan kesesuaian dengan kompetensi yang ingin dikembangkan.',
+        ],
+        list: [
+          'PKL biasanya merupakan kegiatan praktik yang terkait dengan kurikulum sekolah atau institusi pendidikan.',
+          'Magang merupakan program pembelajaran atau pelatihan di lingkungan kerja; ketentuan program formal perlu dilihat dari penyelenggara dan peraturannya.',
+          'Internship adalah istilah bahasa Inggris yang umum dipakai untuk pengalaman kerja sementara dan sering setara dengan magang.',
+          'Tujuan utama ketiganya adalah menghubungkan teori dengan praktik, mengembangkan kompetensi, dan meningkatkan kesiapan kerja.',
+          'Tempat belajar yang tepat menyediakan tugas relevan, arahan mentor, evaluasi, dan pengalaman yang bisa dijelaskan dalam portofolio.',
+        ],
+      },
+      {
+        heading: 'Apa pengertian magang, PKL, dan internship?',
+        body: [
+          'Magang adalah kegiatan belajar melalui pengalaman kerja yang dirancang untuk mengembangkan pengetahuan, keterampilan, dan sikap profesional peserta. Peserta biasanya ditempatkan di perusahaan, instansi, organisasi, atau lingkungan kerja lain untuk menjalankan tugas yang memiliki tujuan pembelajaran. Bentuk dan aturan magang dapat berbeda berdasarkan program, status peserta, serta ketentuan penyelenggara.',
+          'Praktik Kerja Lapangan atau PKL merupakan kegiatan pembelajaran yang membawa peserta didik ke lingkungan kerja nyata. Pada pendidikan vokasi, PKL membantu siswa mengenali proses kerja, standar operasional, budaya industri, dan penerapan kompetensi yang dipelajari di sekolah. PKL umumnya memiliki hubungan langsung dengan kurikulum, guru pembimbing, dan penilaian sekolah.',
+          'Internship merupakan istilah bahasa Inggris untuk pengalaman kerja sementara yang biasanya berorientasi pada pembelajaran. Di Indonesia, kata internship sering digunakan dalam iklan program perusahaan, lembaga, atau pelatihan, dan banyak orang menggunakannya sebagai padanan magang. Namun, definisi resmi, hak peserta, dan tanggung jawab penyelenggara harus mengikuti ketentuan program yang berlaku, bukan semata-mata istilah yang digunakan.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan magang, PKL, dan internship?',
+        body: [
+          'Perbedaan paling mudah dilihat dari siapa yang mengatur program dan untuk apa kegiatan dilakukan. PKL biasanya ditetapkan sebagai bagian dari proses pendidikan; magang dapat menjadi bagian dari pelatihan kerja atau pembelajaran yang lebih luas; internship merupakan sebutan umum berbahasa Inggris yang dipakai untuk program pengalaman kerja.',
+          'PKL sekolah biasanya melibatkan koordinasi sekolah dan tempat praktik, termasuk penentuan kompetensi, jadwal, pembimbing, dan laporan. Magang formal di dalam negeri memiliki ketentuan penyelenggaraan tersendiri, termasuk perjanjian, program, pembimbing, dan evaluasi. Internship di perusahaan dapat memiliki format yang beragam, sehingga peserta perlu membaca deskripsi, kontrak atau dokumen program, dan aturan yang berlaku.',
+          'Istilah tersebut tidak selalu membentuk tiga kategori yang benar-benar terpisah. Satu program yang disebut internship oleh perusahaan bisa saja dipahami peserta sebagai magang. Sebaliknya, sekolah dapat menyebut kegiatan praktik di perusahaan sebagai PKL, meskipun perusahaan menggunakan istilah intern. Konteks pendidikan dan dokumen program lebih penting daripada labelnya.',
+        ],
+      },
+      {
+        heading: 'Perbandingan singkat berdasarkan konteks',
+        body: [],
+        list: [
+          '<strong>PKL:</strong> biasanya ditujukan kepada siswa atau peserta pendidikan dan berkaitan dengan capaian kurikulum.',
+          '<strong>Magang:</strong> dapat diikuti oleh peserta dalam program pelatihan atau pengembangan kompetensi; cakupan dan persyaratannya bergantung pada program.',
+          '<strong>Internship:</strong> istilah yang lazim digunakan untuk posisi pengalaman kerja sementara; bentuk program dapat berbeda antarorganisasi.',
+        ],
+      },
+      {
+        heading: 'Siapa yang biasanya mengikuti PKL, magang, dan internship?',
+        body: [
+          'PKL umumnya diikuti siswa sekolah menengah kejuruan atau peserta pendidikan yang diwajibkan menjalani pembelajaran praktik. Program ini membantu peserta menguji kompetensi di lingkungan kerja, belajar mengikuti prosedur, dan membangun kebiasaan profesional sebelum lulus.',
+          'Magang dapat diikuti pelajar, mahasiswa, lulusan, atau kelompok peserta lain sesuai persyaratan penyelenggara. Program tertentu memiliki syarat usia, pendidikan, status kelulusan, kemampuan, atau dokumen administrasi. Karena persyaratan berbeda, peserta sebaiknya memeriksa pengumuman resmi sebelum mendaftar.',
+          'Internship sering ditawarkan untuk mahasiswa, lulusan baru, atau individu yang ingin memperoleh pengalaman di bidang tertentu. Posisi intern dapat tersedia di bidang pemasaran, desain, administrasi, teknologi, layanan pelanggan, media, pendidikan, dan banyak sektor lainnya. Kesesuaian latar belakang bukan satu-satunya faktor; kemampuan dasar, sikap belajar, dan kesiapan mengikuti proses juga dapat dipertimbangkan.',
+        ],
+      },
+      {
+        heading: 'Apa tujuan magang siswa dan mahasiswa?',
+        body: [
+          'Tujuan magang siswa dan mahasiswa adalah memperkuat kompetensi melalui pengalaman langsung, mengenalkan standar kerja, serta membantu peserta memahami hubungan antara teori dan kebutuhan pekerjaan. Program yang baik memberikan tugas nyata dengan tingkat tanggung jawab yang sesuai, bukan hanya aktivitas rutin tanpa arahan.',
+          'Bagi siswa, kegiatan praktik dapat memperkuat keterampilan sesuai konsentrasi keahlian, menumbuhkan etos kerja, melatih disiplin, dan mengenalkan budaya industri. Bagi mahasiswa, internship atau magang dapat memperluas pemahaman bidang studi, menguji minat karier, membangun jejaring, serta memperoleh pengalaman yang mendukung transisi ke pekerjaan setelah lulus.',
+          'Tujuan tambahan adalah melatih komunikasi, kerja sama, manajemen waktu, pemecahan masalah, dan kemampuan menerima umpan balik. Keterampilan ini sering dibutuhkan lintas pekerjaan. Peserta sebaiknya mencatat perkembangan, meminta arahan ketika menghadapi tugas baru, dan mengumpulkan bukti hasil kerja yang diperbolehkan untuk portofolio.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat mengikuti kegiatan praktik kerja?',
+        body: [
+          'Manfaat kegiatan praktik kerja terasa ketika peserta terlibat dalam proses kerja yang terarah dan mendapatkan umpan balik. Pengalaman tersebut dapat memperjelas kompetensi yang sudah dikuasai dan area yang masih perlu diperbaiki. Peserta juga dapat memahami bagaimana tim bekerja, bagaimana target ditetapkan, dan bagaimana kualitas hasil dinilai.',
+          'Manfaat bagi peserta antara lain memperoleh pengalaman, memperluas wawasan profesi, meningkatkan keterampilan teknis, melatih komunikasi, membangun kebiasaan disiplin, dan mengenali bidang yang cocok. Manfaat bagi sekolah atau kampus adalah memperkuat hubungan pembelajaran dengan dunia kerja dan mendapatkan masukan tentang kompetensi yang perlu diperbarui.',
+          'Bagi perusahaan, program praktik dapat menjadi kesempatan berbagi pengetahuan, memperkenalkan proses kerja, dan mengenali calon talenta. Namun, manfaat tersebut bukan alasan untuk menggantikan pekerjaan karyawan dengan peserta tanpa pembelajaran, pendampingan, atau kejelasan program. Kualitas kegiatan tetap bergantung pada desain dan pelaksanaannya.',
+        ],
+      },
+      {
+        heading: 'Bagaimana cara kerja program PKL atau magang?',
+        body: [
+          'Program praktik yang terstruktur umumnya dimulai dari penentuan tujuan, seleksi atau penempatan, orientasi, pelaksanaan tugas, pendampingan, evaluasi, dan penutupan. Setiap tahap membantu peserta memahami ekspektasi serta memastikan pengalaman yang didapat relevan dengan bidang yang dipelajari.',
+        ],
+        list: [
+          '<strong>1. Menentukan tujuan dan bidang:</strong> Peserta dan penyelenggara perlu menentukan kompetensi yang ingin dikembangkan. Tujuan yang jelas dapat berupa mempelajari alur pemasaran digital, mengelola administrasi, membuat desain, membantu layanan pelanggan, menguji perangkat lunak, atau memahami proses produksi. Tujuan sebaiknya realistis dan dapat dievaluasi.',
+          '<strong>2. Menjalani seleksi atau penempatan:</strong> Proses penempatan dapat melibatkan formulir, CV, wawancara, tes dasar, atau penyesuaian kebutuhan organisasi. Peserta perlu menyampaikan minat, kemampuan, jadwal, dan kebutuhan pembelajaran dengan jujur. Penempatan yang sesuai membantu peserta belajar lebih efektif.',
+          '<strong>3. Mengikuti orientasi dan arahan mentor:</strong> Orientasi menjelaskan aturan, budaya, keselamatan, alat kerja, komunikasi, serta tugas peserta. Mentor atau pembimbing berperan memberi instruksi, memeriksa hasil, dan membantu peserta memahami proses. Peserta sebaiknya mengetahui siapa yang dihubungi saat menemui kendala.',
+          '<strong>4. Melaksanakan tugas dan mencatat perkembangan:</strong> Selama kegiatan, peserta menjalankan tugas bertahap, meminta klarifikasi, menyimpan catatan proses, dan mendokumentasikan hasil yang boleh dipublikasikan. Catatan tersebut berguna untuk laporan sekolah, evaluasi, dan portofolio pribadi.',
+          '<strong>5. Evaluasi dan penutupan:</strong> Evaluasi dapat menilai keterampilan, kedisiplinan, komunikasi, pemahaman prosedur, kualitas tugas, dan perkembangan peserta. Pada akhir program, peserta dapat meminta umpan balik serta surat keterangan atau dokumen penyelesaian sesuai kebijakan penyelenggara.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memilih tempat magang atau internship yang tepat?',
+        body: [
+          'Tempat magang yang tepat memiliki tugas sesuai tujuan peserta, pembimbing yang dapat diakses, jadwal dan aturan yang jelas, serta kesempatan memperoleh pengalaman nyata. Jangan memilih hanya berdasarkan nama perusahaan atau janji sertifikat; periksa kegiatan yang akan dijalankan dan bagaimana peserta dibimbing.',
+          'Sebelum mendaftar, pelajari profil organisasi, bidang kerja, deskripsi program, durasi, lokasi, jam kegiatan, metode evaluasi, fasilitas, dan dokumen yang diberikan. Tanyakan apakah peserta akan mengerjakan proyek atau tugas yang relevan, bagaimana mentor memberi feedback, serta apakah hasil kerja dapat digunakan sebagai portofolio dengan izin.',
+          'Jika ingin menambah keterampilan digital dan pemasaran, peserta dapat mempertimbangkan program pembelajaran atau pengalaman praktik di PixxelPro Digital Malang. Pastikan untuk memeriksa informasi program, aktivitas, jadwal, dan ketentuan terbaru langsung dari penyelenggara agar pilihan sesuai kebutuhan belajar.',
+        ],
+      },
+      {
+        heading: 'Apa kesalahan umum saat mengikuti PKL atau magang?',
+        body: [
+          'Kesalahan umum adalah menganggap praktik kerja hanya formalitas untuk memenuhi syarat sekolah atau kampus. Sikap tersebut dapat membuat peserta melewatkan kesempatan belajar, membangun relasi profesional, dan menghasilkan bukti kompetensi. Peserta sebaiknya memperlakukan tugas sederhana sebagai latihan memahami standar kerja.',
+          'Kesalahan lainnya adalah tidak bertanya ketika instruksi tidak jelas, terlambat tanpa komunikasi, tidak mencatat tugas, menunda pekerjaan, atau menggunakan hasil kerja organisasi tanpa izin. Peserta juga perlu menghindari klaim berlebihan dalam CV. Jelaskan kontribusi secara konkret dan sesuai kenyataan.',
+          'Program yang kurang terarah juga perlu diwaspadai. Jika tugas tidak sesuai tujuan, pembimbing tidak jelas, atau aturan tidak transparan, peserta sebaiknya mendiskusikan masalah dengan pihak sekolah, kampus, atau penyelenggara program. Untuk program pemagangan formal, periksa ketentuan yang mengatur hak dan kewajiban peserta.',
+        ],
+      },
+      {
+        heading: 'Data pemagangan di Indonesia',
+        body: [
+          'Data pemerintah menunjukkan pemagangan menjadi salah satu jalur pengembangan kompetensi yang digunakan secara luas. <a href="https://data.go.id/dataset/dataset/jumlah-peserta-pemagangan-dalam-negeri-tahun-2024" target="_blank" rel="noopener noreferrer">Data.go.id yang bersumber dari Kementerian Ketenagakerjaan</a> mencatat 44.717 peserta pemagangan dalam negeri pada Semester I hingga Semester II 2024. Angka ini menunjukkan jumlah peserta yang tercatat dalam program pemagangan pada periode tersebut, bukan jumlah keseluruhan siswa PKL atau semua internship informal.',
+          '<a href="https://kemnaker.go.id/news/detail/pendaftaran-program-magang-nasional-batch-i-ditutup-kemnaker-apresiasi-antusiasme-pendaftar-dan-perusahaan" target="_blank" rel="noopener noreferrer">Kementerian Ketenagakerjaan juga melaporkan pada 16 Oktober 2025</a> bahwa Program Magang Nasional Batch I menerima 156.159 pendaftar dan melibatkan 1.668 perusahaan penyelenggara. Jumlah pendaftar tidak sama dengan jumlah peserta yang diterima atau menyelesaikan program, sehingga angka tersebut perlu dibaca sesuai konteksnya.',
+        ],
+      },
+      {
+        heading: 'Apa aturan dan hal yang perlu dipahami peserta?',
+        body: [
+          'Ketentuan program dapat berbeda antara PKL pendidikan, program internship perusahaan, dan pemagangan formal. Peserta perlu membaca dokumen program, memahami jadwal, tugas, pembimbing, evaluasi, hak dan kewajiban, serta mekanisme jika terjadi kendala. Hindari menyimpulkan status atau hak peserta hanya dari nama program.',
+          'Untuk pemagangan dalam negeri formal, Permenaker Nomor 6 Tahun 2020 mengatur penyelenggaraan pemagangan, termasuk perjanjian, program, jangka waktu, uang saku, pembimbing, evaluasi, dan sertifikat atau surat keterangan. Peserta dapat membaca regulasi melalui JDIH Kemnaker untuk memahami konteks ketentuan yang berlaku.',
+        ],
+      },
+    ],
+    conclusion: 'Magang, PKL, dan internship memiliki tujuan yang saling berdekatan, yaitu memberi pengalaman belajar di lingkungan kerja, mengembangkan keterampilan, dan memperkuat kesiapan profesional. PKL biasanya terikat dengan kurikulum pendidikan, magang dapat menjadi program pelatihan atau pengalaman kerja, sedangkan internship adalah istilah yang umum dipakai untuk program intern. Untuk memilih program, utamakan tujuan belajar, tugas relevan, mentor, kejelasan aturan, dan kesempatan berkembang.',
+    conclusionClosing: 'Siswa, mahasiswa, atau lulusan yang ingin menambah pengalaman dapat mencari program praktik sesuai bidangnya, termasuk opsi pembelajaran digital dan pemasaran di PixxelPro Digital Malang. Pastikan informasi program terbaru diverifikasi sebelum mendaftar.',
+    faqs: [
+      {
+        question: 'Apakah internship sama dengan magang?',
+        answer: 'Dalam penggunaan umum, internship sering berarti magang atau pengalaman kerja sementara. Namun, detail program, status peserta, hak, kewajiban, dan persyaratan dapat berbeda, sehingga dokumen penyelenggara tetap perlu diperiksa.',
+      },
+      {
+        question: 'Apa perbedaan PKL dan magang untuk siswa SMK?',
+        answer: 'PKL biasanya merupakan kegiatan kurikulum sekolah yang memiliki tujuan pembelajaran dan penilaian. Magang dapat memiliki cakupan lebih luas, termasuk pelatihan kerja atau program yang tidak secara khusus menjadi bagian kurikulum siswa.',
+      },
+      {
+        question: 'Apakah mahasiswa bisa mengikuti PKL?',
+        answer: 'Mahasiswa dapat mengikuti kegiatan praktik lapangan, kerja praktik, internship, atau magang sesuai kebijakan kampus dan penyelenggara. Nama kegiatan dan pengakuan akademiknya bergantung pada aturan institusi.',
+      },
+      {
+        question: 'Apakah peserta magang pasti mendapatkan pekerjaan?',
+        answer: 'Tidak. Magang memberi pengalaman dan dapat membuka kesempatan rekrutmen, tetapi tidak menjamin peserta akan diangkat menjadi karyawan. Keputusan bergantung pada kebutuhan organisasi, kinerja, proses seleksi, dan kondisi lain.',
+      },
+      {
+        question: 'Apa yang harus diperiksa sebelum menerima program?',
+        answer: 'Periksa tugas, mentor, durasi, jadwal, aturan, fasilitas, evaluasi, dokumen program, dan kesesuaian dengan tujuan belajar. Jika ada hal yang tidak jelas, tanyakan sebelum menyetujui program.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Mulai Perjalananmu',
+      title: 'Siap Memulai Pengalaman Magang atau PKL?',
+      desc: 'Konsultasikan program magang yang sesuai dengan tujuan belajar dan bidang minatmu bersama tim PixxelPro Digital Malang.',
+      btnLabel: 'Hubungi Kami via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+
+  // post-43: persiapan-sebelum-pkl-magang-internship (Cluster 3, 21 Nov)
+  {
+    id: 'post-43',
+    slug: 'persiapan-sebelum-pkl-magang-internship',
+    title: 'Persiapan Sebelum PKL, Magang, atau Internship',
+    metaTitle: 'Persiapan Sebelum PKL, Magang, atau Internship',
+    excerpt: 'Siapkan diri sebelum PKL, magang, atau internship dengan panduan dokumen, sikap, target belajar, komunikasi, dan portofolio agar praktik lebih terarah.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '21 November 2026',
+    isoDate: '2026-11-21T15:00:00+07:00',
+    readTime: '13 menit baca',
+    featured: false,
+    image: '/images/blog/persiapan-dokumen-calon-peserta-magang-digital.webp',
+    imageAlt: 'Calon peserta magang menyiapkan CV dan dokumen administrasi sebelum mulai praktik kerja',
+    secondImage: {
+      src: '/images/blog/suasana-ruang-praktik-magang-digital.webp',
+      alt: 'Mentor menjelaskan target belajar dan tugas awal kepada peserta internship',
+      caption: 'Peserta PKL membuat catatan pengalaman dan menyusun portofolio hasil praktik.',
+    },
+    readAlso: {
+      title: 'Perbedaan Magang, PKL, dan Internship Beserta Tujuannya',
+      slug: 'perbedaan-magang-pkl-internship',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'persiapan sebelum magang',
+      'persiapan PKL',
+      'dokumen magang',
+      'target belajar magang',
+      'tips hari pertama magang',
+      'panduan magang',
+      'PixxelPro Digital',
+    ],
+    intro: 'Persiapan sebelum magang membantu peserta menjalani PKL, magang, atau internship dengan lebih terarah. Siapkan dokumen, pahami program dan tugas, tetapkan target belajar, pelajari tempat kerja, dan latih komunikasi profesional. Persiapan yang baik membuat peserta lebih siap mengikuti arahan, menyelesaikan pekerjaan, serta memanfaatkan pengalaman praktik.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Pastikan dokumen, jadwal, lokasi, kontak pembimbing, dan aturan program sudah diketahui.',
+          'Pelajari bidang organisasi dan tugas yang akan dilakukan sebelum hari pertama.',
+          'Tentukan target keterampilan yang realistis dan bisa dievaluasi.',
+          'Latih komunikasi, kedisiplinan, dan sikap terbuka terhadap feedback.',
+          'Siapkan catatan pembelajaran dan portofolio yang tidak melanggar kerahasiaan.',
+        ],
+      },
+      {
+        heading: 'Mengapa persiapan sebelum magang penting?',
+        body: [
+          'Persiapan membantu peserta mengurangi kebingungan saat mulai bekerja. Peserta yang memahami jadwal, lokasi, aturan, tugas, dan kontak pembimbing dapat lebih fokus pada pembelajaran. Persiapan juga memberi kesempatan untuk mengidentifikasi kebutuhan keterampilan dan pertanyaan sebelum kegiatan dimulai.',
+          'Kegiatan praktik sering melibatkan situasi baru, perangkat kerja, istilah, dan budaya organisasi. Peserta mungkin belum mengetahui alur komunikasi atau standar hasil. Dengan membaca informasi program dan berlatih keterampilan dasar, peserta dapat beradaptasi lebih baik dan tidak terlalu bergantung pada arahan untuk hal-hal administratif.',
+          'Persiapan bukan berarti harus menguasai semua pekerjaan sebelum masuk. Tujuan praktik adalah belajar. Peserta cukup membangun dasar yang relevan, memahami ekspektasi, dan siap bertanya ketika menghadapi hal yang belum diketahui.',
+        ],
+      },
+      {
+        heading: 'Dokumen apa saja yang perlu disiapkan?',
+        body: [
+          'Dokumen yang dibutuhkan bergantung pada program, tetapi calon peserta biasanya perlu memastikan identitas, CV, surat pengantar atau surat penempatan, formulir, jadwal, dan dokumen persyaratan lain tersedia. Periksa daftar resmi dari sekolah, kampus, atau penyelenggara agar tidak mengirim dokumen yang tidak diperlukan.',
+          'CV sebaiknya memuat informasi yang relevan dan benar, seperti pendidikan, keterampilan, pengalaman organisasi, proyek, sertifikat, dan kontak. Untuk peserta yang belum memiliki pengalaman kerja, proyek sekolah, tugas, kegiatan organisasi, atau karya pribadi dapat menjadi contoh kemampuan. Hindari mencantumkan klaim yang tidak dapat dibuktikan.',
+          'Jika diminta portofolio, pilih karya yang sesuai dengan bidang. Beri keterangan singkat mengenai tujuan, proses, peran, dan hasil. Pastikan materi milik orang lain atau organisasi tidak digunakan tanpa izin. Jika program membutuhkan surat dari institusi pendidikan, koordinasikan dengan pihak yang berwenang.',
+        ],
+      },
+      {
+        heading: 'Bagaimana memahami program dan tempat kerja sebelum mulai?',
+        body: [
+          'Pelajari profil organisasi, produk atau layanan, bidang pekerjaan, dan deskripsi program. Informasi ini membantu peserta memahami konteks tugas serta menyiapkan pertanyaan yang lebih spesifik. Jangan hanya mengandalkan unggahan media sosial; baca juga informasi program dan komunikasi resmi.',
+          'Pastikan peserta mengetahui alamat atau lokasi kerja, jam mulai, jadwal, aturan berpakaian, alat yang perlu dibawa, metode komunikasi, dan kontak mentor. Jika kegiatan dilakukan secara online atau hybrid, pahami platform, akses, dan aturan koordinasi yang digunakan.',
+          'Peserta dapat membuat daftar pertanyaan sebelum hari pertama, seperti siapa mentor, tugas awal, target mingguan, bagaimana mengirim hasil, dan kapan feedback diberikan. Pertanyaan tersebut menunjukkan kesiapan dan membantu menghindari kesalahpahaman.',
+        ],
+      },
+      {
+        heading: 'Bagaimana menetapkan target belajar selama magang?',
+        body: [
+          'Target belajar sebaiknya spesifik, realistis, dan sesuai bidang. Contohnya, memahami alur kerja tim, mempelajari satu alat, mengerjakan tugas dengan standar tertentu, atau menyelesaikan proyek kecil dengan arahan mentor. Target yang jelas membantu peserta melihat perkembangan.',
+          'Buat target awal dan tinjau secara berkala. Jika tugas berubah, diskusikan apakah target perlu disesuaikan. Jangan menetapkan target terlalu banyak hingga mengganggu tugas utama atau kualitas pekerjaan. Fokus pada beberapa kompetensi yang benar-benar ingin dikembangkan.',
+        ],
+        bodyAfter: [
+          '<strong>Contoh target yang dapat digunakan:</strong>',
+        ],
+      },
+      {
+        heading: 'Contoh target belajar',
+        body: [],
+        list: [
+          'Memahami prosedur dan alur kerja dasar dalam minggu pertama.',
+          'Menyelesaikan tugas awal sesuai instruksi dan tenggat.',
+          'Meningkatkan keterampilan komunikasi dengan menyampaikan progres secara teratur.',
+          'Mendapat feedback dan menerapkan setidaknya satu perbaikan pada tugas berikutnya.',
+          'Mencatat keterampilan serta hasil kerja yang boleh dimasukkan ke portofolio.',
+        ],
+      },
+      {
+        heading: 'Apa yang perlu dilatih sebelum hari pertama?',
+        body: [
+          'Latih keterampilan dasar yang berkaitan dengan bidang, seperti penggunaan perangkat lunak, penulisan, presentasi, pengelolaan file, riset, pelayanan, atau komunikasi. Latihan singkat dapat membantu peserta lebih siap mengikuti tugas awal, tetapi jangan berhenti belajar ketika kegiatan praktik dimulai.',
+          'Keterampilan komunikasi juga penting. Berlatih memperkenalkan diri, menjelaskan kemampuan, mengajukan pertanyaan, dan memberi update singkat dapat membantu peserta berinteraksi dengan mentor dan tim. Gunakan bahasa yang sopan, jelas, dan sesuai konteks organisasi.',
+          'Biasakan mengatur waktu, memeriksa instruksi, membuat catatan, dan menyelesaikan tugas sesuai prioritas. Hal-hal sederhana tersebut membantu peserta menjaga keandalan dan menunjukkan tanggung jawab.',
+        ],
+      },
+      {
+        heading: 'Bagaimana bersikap pada hari pertama PKL atau internship?',
+        body: [
+          'Hari pertama sebaiknya digunakan untuk mengenal lingkungan, memahami aturan, dan membangun komunikasi. Datang atau masuk ruang kerja sesuai jadwal, memperkenalkan diri, mendengarkan orientasi, mencatat informasi penting, dan memastikan memahami tugas awal merupakan langkah yang baik.',
+          'Peserta tidak perlu berpura-pura mengetahui semua hal. Jika instruksi belum jelas, tanyakan dengan sopan. Jika melakukan kesalahan, sampaikan, pahami penyebab, dan perbaiki. Sikap mau belajar dan bertanggung jawab lebih berguna daripada menutupi masalah.',
+          'Pahami batas penggunaan perangkat, data, akun, dan fasilitas. Jangan mengambil foto, merekam, mengunggah, atau membagikan informasi internal tanpa izin. Etika dan keamanan informasi merupakan bagian dari kesiapan kerja.',
+        ],
+      },
+      {
+        heading: 'Bagaimana mengelola tugas dan feedback?',
+        body: [
+          'Catat tugas, tenggat, prioritas, dan hasil yang diharapkan. Jika mendapat beberapa tugas, konfirmasi prioritas dengan mentor. Ketika tugas selesai, sampaikan status dan tanyakan apakah perlu revisi. Kebiasaan ini mengurangi risiko pekerjaan terlewat.',
+          'Feedback perlu diterima sebagai informasi untuk berkembang. Dengarkan poin yang disampaikan, minta contoh jika belum paham, lalu catat langkah perbaikan. Setelah menerapkan saran, periksa apakah hasil sudah memenuhi standar. Proses ini membantu peserta mengembangkan keterampilan secara bertahap.',
+          'Jika mengalami kesulitan, jangan menunggu hingga tenggat terlewati. Beri tahu mentor lebih awal, jelaskan bagian yang sudah dicoba, dan ajukan pertanyaan yang spesifik. Komunikasi proaktif dapat membantu menemukan solusi dan menunjukkan tanggung jawab.',
+        ],
+      },
+      {
+        heading: 'Bagaimana membangun portofolio dari pengalaman praktik?',
+        body: [
+          'Portofolio dapat berisi contoh tugas, proyek, proses, atau keterampilan yang diperoleh selama kegiatan. Pilih materi yang relevan dengan bidang dan jelaskan kontribusi pribadi secara akurat. Portofolio tidak harus besar; beberapa contoh yang jelas lebih baik daripada banyak materi tanpa konteks.',
+          'Gunakan struktur sederhana: tujuan tugas, peran peserta, alat atau metode, proses, hasil, dan pembelajaran. Jika hasil kerja milik organisasi atau berisi informasi rahasia, mintalah izin atau buat versi demonstrasi yang tidak menggunakan data internal.',
+          'Peserta juga dapat menuliskan refleksi singkat tentang keterampilan yang berkembang, tantangan, dan perbaikan yang dilakukan. Refleksi membantu saat menyusun CV, laporan, atau menjelaskan pengalaman dalam wawancara.',
+        ],
+      },
+      {
+        heading: 'Apa yang harus diperhatikan terkait aturan dan hak peserta?',
+        body: [
+          'Aturan berbeda berdasarkan jenis program. PKL pendidikan biasanya mengikuti kebijakan sekolah atau kampus dan kesepakatan penempatan. Internship perusahaan dapat memiliki ketentuan internal. Pemagangan formal dalam negeri memiliki peraturan khusus, termasuk aspek perjanjian, program, pembimbing, jangka waktu, dan evaluasi.',
+          'Permenaker Nomor 6 Tahun 2020 menjelaskan penyelenggaraan pemagangan dalam negeri. Peserta perlu membaca dokumen program dan memahami ketentuan yang berlaku, termasuk hak, kewajiban, dan prosedur ketika menghadapi kendala. Jangan menganggap semua program yang menggunakan istilah magang otomatis memiliki format yang sama.',
+        ],
+      },
+      {
+        heading: 'Di mana mencari program dan pengalaman belajar?',
+        body: [
+          'Peluang praktik dapat ditemukan melalui sekolah, kampus, portal karier, perusahaan, lembaga pelatihan, atau komunitas profesi. Bandingkan program berdasarkan relevansi tugas, mentor, aturan, jadwal, lokasi, evaluasi, dan peluang mengembangkan keterampilan.',
+          'Untuk bidang digital, pemasaran, dan konten, peserta dapat mencari informasi program atau pengalaman praktik di PixxelPro Digital Malang. Sebelum mendaftar, verifikasi jenis program yang tersedia, persyaratan, durasi, aktivitas, dan fasilitas langsung kepada penyelenggara.',
+        ],
+      },
+    ],
+    conclusion: 'Persiapan sebelum PKL, magang, atau internship meliputi dokumen, pemahaman program, target belajar, keterampilan dasar, komunikasi, dan etika. Peserta yang mempersiapkan hal-hal tersebut dapat lebih fokus pada pembelajaran dan mengembangkan pengalaman menjadi bukti kompetensi.',
+    conclusionClosing: 'Pilih program yang memberi tugas relevan, mentor, evaluasi, dan aturan jelas. Jika ingin mempelajari digital marketing atau keterampilan konten, cek informasi program PixxelPro Digital Malang dan pastikan detail kegiatan sesuai kebutuhan.',
+    faqs: [
+      {
+        question: 'Apa yang paling penting disiapkan sebelum magang?',
+        answer: 'Pastikan dokumen, jadwal, lokasi, kontak pembimbing, aturan, dan tujuan belajar diketahui. Persiapkan keterampilan dasar yang relevan serta daftar pertanyaan untuk hari pertama.',
+      },
+      {
+        question: 'Apakah harus memiliki pengalaman sebelum internship?',
+        answer: 'Tidak selalu. Banyak program dirancang untuk peserta pemula. Proyek sekolah, organisasi, latihan pribadi, dan kemampuan dasar dapat menjadi bekal, sesuai persyaratan program.',
+      },
+      {
+        question: 'Bagaimana jika belum memahami tugas saat magang?',
+        answer: 'Baca instruksi, catat bagian yang belum jelas, tanyakan kepada mentor, dan sampaikan kendala lebih awal. Jangan mengarang hasil atau menyembunyikan kesalahan.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Mulai Perjalananmu',
+      title: 'Siap Memulai PKL, Magang, atau Internship?',
+      desc: 'Konsultasikan persiapan dan program magang yang sesuai dengan tujuan belajarmu bersama tim PixxelPro Digital Malang.',
+      btnLabel: 'Hubungi Kami via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+
+  // post-42: apa-perbedaan-pkl-magang-internship (Cluster 1, 21 Nov)
+  {
+    id: 'post-42',
+    slug: 'apa-perbedaan-pkl-magang-internship',
+    title: 'Apa Perbedaan PKL, Magang, dan Internship?',
+    metaTitle: 'Apa Perbedaan PKL, Magang, dan Internship?',
+    excerpt: 'Pahami perbedaan PKL, magang, dan internship dari peserta, tujuan, aturan, dan konteks program. Kenali istilahnya sebelum memilih pengalaman kerja.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '21 November 2026',
+    isoDate: '2026-11-21T13:00:00+07:00',
+    readTime: '12 menit baca',
+    featured: false,
+    image: '/images/blog/peserta-magang-digital-bekerja-di-komputer.webp',
+    imageAlt: 'Siswa SMK melakukan praktik kerja lapangan dengan bimbingan instruktur di perusahaan',
+    secondImage: {
+      src: '/images/blog/diskusi-dan-bimbingan-kegiatan-magang-digital.webp',
+      alt: 'Mahasiswa mengikuti internship dan berdiskusi dengan mentor mengenai tugas proyek',
+      caption: 'Peserta magang mempelajari proses kerja dan keterampilan profesional di ruang kantor.',
+    },
+    readAlso: {
+      title: 'Perbedaan Magang, PKL, dan Internship Beserta Tujuannya',
+      slug: 'perbedaan-magang-pkl-internship',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'apa perbedaan PKL dan magang',
+      'perbedaan PKL magang internship',
+      'apa itu PKL',
+      'apa itu internship',
+      'panduan magang',
+      'PixxelPro Digital',
+    ],
+    intro: 'Apa perbedaan PKL dan magang? PKL biasanya merupakan praktik pembelajaran yang terkait kurikulum pendidikan, sedangkan magang dapat berupa program pelatihan kerja atau pengalaman belajar di organisasi. Internship adalah istilah bahasa Inggris yang umum digunakan untuk kegiatan intern dan sering dipakai sebagai padanan magang, tetapi aturan dan tujuan program harus diperiksa secara spesifik.',
+    sections: [
+      {
+        heading: 'Apa itu Praktik Kerja Lapangan (PKL)?',
+        body: [
+          'Praktik Kerja Lapangan atau PKL adalah kegiatan pembelajaran yang memberikan kesempatan peserta didik mengenal pekerjaan secara langsung di tempat kerja. Dalam pendidikan vokasi, PKL membantu menghubungkan kompetensi yang diajarkan di sekolah dengan penerapan di industri, dunia usaha, atau dunia kerja.',
+          'PKL biasanya memiliki tujuan pendidikan, kompetensi yang diharapkan, guru pembimbing, pembimbing dari tempat praktik, dan proses penilaian. Peserta dapat belajar tentang prosedur, standar kualitas, komunikasi, disiplin, dan tanggung jawab. Kegiatan ini juga dapat memberi gambaran mengenai kebutuhan keterampilan yang akan dihadapi setelah lulus.',
+          'Dalam panduan PKL pendidikan vokasi, praktik lapangan dibahas sebagai bagian pembelajaran bagi peserta didik SMK/MAK. Namun, istilah PKL dapat digunakan institusi pendidikan lain sesuai program dan kurikulumnya. Karena itu, peserta perlu mengikuti ketentuan sekolah atau kampus yang mengatur pelaksanaan praktik.',
+        ],
+      },
+      {
+        heading: 'Magang adalah kegiatan apa?',
+        body: [
+          'Magang adalah kegiatan belajar dan pengembangan kompetensi melalui keterlibatan dalam aktivitas kerja. Program magang dapat diselenggarakan oleh perusahaan, lembaga pelatihan, instansi, atau pihak lain. Peserta dapat memperoleh pengalaman langsung, arahan pembimbing, latihan keterampilan, dan pemahaman tentang budaya kerja.',
+          'Magang tidak selalu menjadi kewajiban kurikulum sekolah. Sebagian program ditujukan kepada mahasiswa atau lulusan, sebagian merupakan program pelatihan kerja, dan sebagian lagi diselenggarakan sebagai pengalaman praktis untuk bidang tertentu. Syarat, durasi, proses seleksi, dan fasilitas mengikuti program masing-masing.',
+          'Pemagangan formal dalam negeri memiliki ketentuan yang perlu diperhatikan, termasuk perjanjian pemagangan dan program yang dijalankan. Peserta sebaiknya membaca dokumen resmi agar mengetahui hak, kewajiban, jadwal, serta mekanisme evaluasi.',
+        ],
+      },
+      {
+        heading: 'Internship adalah apa dan apakah berbeda dari magang?',
+        body: [
+          'Internship adalah istilah bahasa Inggris yang lazim digunakan untuk pengalaman kerja sementara dengan tujuan pembelajaran atau pengenalan profesi. Di Indonesia, perusahaan sering memakai kata internship dalam lowongan untuk posisi intern, sementara peserta dan masyarakat menggunakan istilah magang.',
+          'Perbedaan istilah tidak otomatis menunjukkan perbedaan kualitas atau status. Program internship bisa memiliki struktur formal, proyek, mentor, dan evaluasi, atau dapat berupa pengalaman singkat dengan format yang lebih sederhana. Hal yang perlu dilihat adalah deskripsi tugas, tujuan, durasi, pembimbing, dan ketentuan program.',
+          'Dalam komunikasi sehari-hari, internship dan magang sering dianggap sama. Untuk kepentingan administratif, akademik, atau aturan ketenagakerjaan, peserta harus merujuk pada dokumen penyelenggara dan peraturan yang relevan, bukan sekadar menerjemahkan istilah.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan PKL, magang, dan internship dari segi peserta?',
+        body: [
+          'PKL sering berhubungan dengan siswa atau peserta didik yang menjalankan kegiatan praktik sebagai bagian dari pendidikan. Magang dapat diikuti kelompok peserta yang lebih beragam, bergantung pada persyaratan program. Internship juga sering ditawarkan kepada mahasiswa, lulusan baru, atau calon pekerja yang ingin mengenal suatu profesi.',
+          'Perbedaan peserta ini bukan aturan universal untuk semua organisasi. Ada mahasiswa yang menjalani program bernama PKL atau kerja praktik, ada siswa yang mengikuti program magang di luar kegiatan sekolah, dan ada perusahaan yang membuka internship bagi kandidat dengan kriteria tertentu. Konteks dan dokumen program menjadi acuan.',
+        ],
+      },
+      {
+        heading: 'Apa perbedaan tujuan ketiga program?',
+        body: [
+          'PKL terutama membantu peserta mencapai kompetensi pembelajaran dan memahami penerapannya di tempat kerja. Magang berfokus pada pengembangan keterampilan melalui pelatihan dan praktik, sedangkan internship umumnya memberi pengalaman kerja sementara dan mengenalkan peserta pada bidang profesional.',
+          'Tujuan ketiganya dapat tumpang tindih. Peserta bisa meningkatkan kemampuan teknis, komunikasi, kerja tim, disiplin, pemecahan masalah, dan pemahaman budaya kerja. Program yang baik menjelaskan kompetensi apa yang dipelajari, tugas apa yang akan dikerjakan, dan bagaimana kemajuan dievaluasi.',
+          'Sebelum menerima program, tanyakan target belajar, hasil kerja yang diharapkan, mentor, evaluasi, dan dokumen penyelesaian. Pertanyaan ini membantu peserta mengetahui apakah program cocok dengan kebutuhan mereka, bukan hanya memilih berdasarkan nama.',
+        ],
+      },
+      {
+        heading: 'Bagaimana membedakan program berdasarkan dokumen dan pelaksanaan?',
+        body: [
+          'Cara paling tepat membedakan program adalah membaca informasi resmi penyelenggara dan melihat pelaksanaannya. Nama program dapat digunakan berbeda antarorganisasi, tetapi dokumen biasanya menjelaskan tujuan, peserta, durasi, tugas, pembimbing, jadwal, evaluasi, dan ketentuan.',
+        ],
+      },
+      {
+        heading: 'Periksa tujuan dan status kegiatan',
+        body: [
+          'Apakah program merupakan bagian dari kurikulum? Apakah peserta menjalani pelatihan terstruktur? Apakah ada proyek atau tugas yang mendukung pembelajaran? Jawaban ini membantu memahami konteks kegiatan.',
+        ],
+      },
+      {
+        heading: 'Periksa pendampingan',
+        body: [
+          'Pembimbing perlu memberikan arahan, umpan balik, dan ruang untuk bertanya. Jika peserta hanya diberi tugas tanpa penjelasan, tujuan pembelajaran dapat sulit tercapai. Peserta sebaiknya mengetahui mentor atau kontak penanggung jawab.',
+        ],
+      },
+      {
+        heading: 'Periksa hak dan kewajiban',
+        body: [
+          'Baca aturan kehadiran, jadwal, uang saku atau fasilitas jika ada, keselamatan, penggunaan data, dan penyelesaian program. Untuk pemagangan formal, rujuk aturan resmi dan perjanjian program.',
+        ],
+      },
+      {
+        heading: 'Contoh penggunaan istilah di sekolah, kampus, dan perusahaan',
+        body: [
+          'Sekolah dapat menyebut penempatan siswa di perusahaan sebagai PKL karena kegiatan tersebut merupakan bagian kurikulum. Kampus dapat menyebut praktik di organisasi sebagai kerja praktik, magang, atau internship, sesuai kebijakan akademik. Perusahaan dapat mengiklankan posisi intern dengan istilah internship untuk menjelaskan pengalaman kerja sementara.',
+          'Contoh ini menunjukkan istilah tidak selalu eksklusif. Siswa atau mahasiswa perlu memahami apakah program mengakui kegiatan untuk kebutuhan akademik, apakah ada penilaian, dan apakah dokumen yang diberikan sesuai persyaratan sekolah atau kampus.',
+        ],
+      },
+      {
+        heading: 'Data pemagangan dan konteks program',
+        body: [
+          '<a href="https://data.go.id/dataset/dataset/jumlah-peserta-pemagangan-dalam-negeri-tahun-2024" target="_blank" rel="noopener noreferrer">Data.go.id yang mengutip Kementerian Ketenagakerjaan</a> mencatat 44.717 peserta pemagangan dalam negeri sepanjang Semester I hingga Semester II tahun 2024. Angka ini merujuk pada peserta pemagangan yang tercatat, bukan keseluruhan peserta PKL pendidikan atau internship dengan format lain.',
+        ],
+      },
+    ],
+    conclusion: 'PKL, magang, dan internship memiliki tujuan yang berdekatan, tetapi konteksnya dapat berbeda. PKL umumnya merupakan pembelajaran praktik dalam pendidikan, magang dapat berupa pelatihan atau pengembangan kompetensi, dan internship merupakan istilah yang sering dipakai untuk pengalaman kerja sementara. Sebelum mendaftar, pahami tujuan, tugas, pembimbing, aturan, dan manfaat program.',
+    conclusionClosing: 'Jika ingin mengembangkan pengalaman di bidang digital atau pemasaran, calon peserta juga dapat mencari informasi program pembelajaran dan praktik di PixxelPro Digital Malang. Pastikan rincian program terbaru dikonfirmasi langsung.',
+    faqs: [
+      {
+        question: 'Apakah PKL sama dengan magang?',
+        answer: 'Keduanya sama-sama memberi pengalaman praktik, tetapi PKL biasanya berkaitan dengan kurikulum pendidikan, sementara magang dapat mencakup program pelatihan kerja yang lebih luas.',
+      },
+      {
+        question: 'Internship adalah magang dalam bahasa Inggris?',
+        answer: 'Dalam penggunaan umum, internship sering diterjemahkan sebagai magang atau pengalaman kerja sementara. Detail program dan aturan tetap bergantung pada penyelenggara.',
+      },
+      {
+        question: 'Apakah internship selalu untuk mahasiswa?',
+        answer: 'Tidak. Program internship dapat ditujukan kepada mahasiswa, lulusan baru, atau peserta lain sesuai persyaratan yang ditetapkan organisasi.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Mulai Perjalananmu',
+      title: 'Ingin Memulai Pengalaman Praktik Kerja?',
+      desc: 'Konsultasikan program magang atau PKL yang sesuai dengan minat dan tujuan belajarmu bersama tim PixxelPro Digital Malang.',
+      btnLabel: 'Hubungi Kami via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
   {
     id: 'post-6',
     slug: 'magang-mahasiswa-teknik-informatika-malang',
@@ -4979,7 +6257,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
     date: '21 November 2026',
-    isoDate: '2026-11-21T08:00:00+07:00',
+    isoDate: '2026-11-21T12:00:00+07:00',
     readTime: '12 menit baca',
     featured: true,
     image: '/images/blog/magang-mahasiswa-teknik.webp',
@@ -5187,7 +6465,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
     date: '21 November 2026',
-    isoDate: '2026-11-21T08:00:00+07:00',
+    isoDate: '2026-11-21T10:00:00+07:00',
     readTime: '10 menit baca',
     featured: false,
     image: '/images/blog/digital-agency.webp',
@@ -5478,6 +6756,446 @@ export const blogPosts: BlogPost[] = [
       btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20posisi%20magang%20sesuai%20jurusan%20saya.',
     },
   },
+  // post-41: tempat-pkl-jurusan-rpl-malang (PILLAR, 20 Nov)
+  {
+    id: 'post-41',
+    slug: 'tempat-pkl-jurusan-rpl-malang',
+    title: 'Tempat PKL Jurusan RPL Malang: Panduan Memilih dan Mendaftar',
+    metaTitle: 'Tempat PKL Jurusan RPL Malang: Panduan Lengkap 2026',
+    excerpt: 'Cari tempat PKL jurusan RPL Malang? Kenali jenis tempat, cara memilih, syarat, dan tips diterima agar PKL lancar. Baca panduan lengkapnya sekarang juga.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '20 November 2026',
+    isoDate: '2026-11-20T17:00:00+07:00',
+    readTime: '14 menit baca',
+    featured: true,
+    image: '/images/blog/tempat-pkl-jurusan-rpl-malang.webp',
+    imageAlt: 'Siswa RPL belajar coding bersama mentor di tempat PKL',
+    secondImage: {
+      src: '/images/blog/tempat-pkl-jurusan-rpl-malang-2.webp',
+      alt: 'Siswa dan guru meninjau CV untuk PKL',
+      caption: 'Siswa RPL berdiskusi dengan mentor mengenai proyek pengembangan web selama PKL.',
+    },
+    readAlso: {
+      title: 'Kegiatan Anak RPL Saat PKL: Tugas Harian, Mingguan, dan Logbook',
+      slug: 'kegiatan-anak-rpl-saat-pkl',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'tempat PKL jurusan RPL Malang',
+      'PKL RPL Malang',
+      'magang RPL SMK',
+      'tempat magang RPL',
+      'panduan PKL RPL',
+      'PixxelPro Digital',
+    ],
+    intro: 'Tempat PKL jurusan RPL Malang umumnya berupa software house, agensi digital, startup, instansi pemerintah, dan UMKM yang membutuhkan pengembangan web atau aplikasi.',
+    sections: [
+      {
+        heading: 'Apa Itu PKL Jurusan RPL dan Mengapa Penting bagi Siswa SMK?',
+        body: [
+          'PKL jurusan RPL adalah praktik kerja lapangan bagi siswa Rekayasa Perangkat Lunak untuk menerapkan keterampilan pemrograman dan pengembangan web di dunia kerja nyata.',
+          'Praktik Kerja Lapangan (PKL) merupakan bagian dari pembelajaran SMK yang mempertemukan siswa dengan dunia usaha dan dunia industri. Bagi siswa Rekayasa Perangkat Lunak (RPL), PKL menjadi kesempatan mencoba alur kerja pengembangan perangkat lunak yang sesungguhnya, mulai dari menerima brief, menulis kode, menguji hasil, sampai melaporkan progres kepada mentor.',
+          'Pentingnya pengalaman ini terlihat dari data ketenagakerjaan. Badan Pusat Statistik (BPS) mencatat tingkat pengangguran terbuka lulusan SMK sebesar 8,63 persen pada Agustus 2025, turun dari 9,01 persen pada Agustus 2024. Pada periode yang sama, tingkat pengangguran terbuka nasional berada di angka 4,85 persen. Data lengkapnya dapat dibaca pada <a href="https://www.bps.go.id/id/pressrelease/2025/11/05/2479/tingkat-pengangguran-terbuka--tpt--sebesar-4-85-persen--rata-rata-upah-buruh-sebesar-3-33-juta-rupiah-.html" target="_blank" rel="noopener noreferrer">rilis resmi BPS tentang tingkat pengangguran terbuka Agustus 2025</a>.',
+          'Angka tersebut tidak berarti PKL menjamin pekerjaan. Namun, PKL yang dipilih dengan tepat membantu siswa menyusun portofolio, memahami budaya kerja tim, dan membangun jejaring profesional sebelum lulus.',
+        ],
+        list: [
+          'Pengalaman memakai alat kerja nyata seperti Git, code editor, dan sistem manajemen tugas.',
+          'Kebiasaan bekerja dengan tenggat, revisi, dan komunikasi tim.',
+          'Bahan portofolio serta surat keterangan atau sertifikat PKL.',
+          'Gambaran jalur karier, misalnya web developer, penguji perangkat lunak, atau administrator situs.',
+        ],
+        bodyAfter: [
+          'Batasannya, kualitas pengalaman sangat bergantung pada tempat PKL, mentor, dan inisiatif siswa. Tempat yang hanya memberi tugas administratif akan memberi sedikit pelajaran teknis.',
+        ],
+      },
+      {
+        heading: 'Apa Bedanya PKL dengan Magang Rekayasa Perangkat Lunak SMK?',
+        body: [
+          'PKL adalah bagian kurikulum SMK yang diatur sekolah, sedangkan magang rekayasa perangkat lunak SMK adalah istilah umum untuk pengalaman kerja di perusahaan.',
+          'Dalam praktik, perusahaan dan siswa sering memakai kedua istilah secara bergantian. PKL merujuk pada kegiatan yang terikat program sekolah, lengkap dengan surat pengantar, guru pembimbing, penilaian, dan laporan. Magang rekayasa perangkat lunak SMK lebih sering dipakai dalam lowongan atau percakapan sehari-hari untuk menyebut pengalaman kerja sementara di perusahaan perangkat lunak.',
+        ],
+        list: [
+          '<strong>Dasar pelaksanaan:</strong> PKL diatur kurikulum dan kebijakan sekolah, sedangkan magang dapat mengikuti kebijakan perusahaan.',
+          '<strong>Penilaian:</strong> PKL umumnya dinilai oleh mentor industri dan guru pembimbing sekolah.',
+          '<strong>Durasi:</strong> lama PKL ditentukan sekolah dan kesepakatan dengan tempat PKL, sehingga dapat bervariasi.',
+          '<strong>Dokumen:</strong> PKL biasanya memerlukan surat pengantar, kesepakatan kerja sama, jurnal, dan laporan.',
+        ],
+        bodyAfter: [
+          'Saat mencari tempat, gunakan kedua istilah pada pencarian lowongan agar hasil lebih luas. Tetap konfirmasi ke sekolah bahwa tempat yang dipilih memenuhi ketentuan PKL.',
+        ],
+      },
+      {
+        heading: 'Apa Saja Jenis Tempat PKL RPL di Malang?',
+        body: [
+          'Jenis tempat PKL RPL di Malang meliputi software house, agensi digital, startup, instansi pemerintah, lembaga pendidikan, serta UMKM atau toko online yang memerlukan dukungan IT.',
+          'Malang Raya memiliki beragam pelaku usaha dan lembaga yang membutuhkan pengembangan web atau aplikasi. Jenis tempat berikut umumnya relevan untuk siswa RPL, dan ketersediaan kuota selalu perlu dikonfirmasi langsung kepada pihak terkait.',
+        ],
+      },
+      {
+        heading: 'Software House dan Agensi Digital',
+        body: [
+          'Software house membuat aplikasi atau sistem sesuai pesanan klien, sedangkan agensi digital biasanya membuat situs, konten, dan kampanye pemasaran. Di tempat seperti ini, siswa RPL berpeluang mengerjakan proyek nyata, mengikuti review kode, dan belajar alur kerja tim. Tempo kerja bisa cepat sehingga siswa perlu siap belajar mandiri.',
+        ],
+      },
+      {
+        heading: 'Startup dan Perusahaan Produk Digital',
+        body: [
+          'Startup mengembangkan produk sendiri, misalnya aplikasi layanan atau platform daring. Siswa dapat melihat siklus produk dari ide hingga rilis. Tantangannya, struktur bimbingan kadang belum tertata karena tim kecil, sehingga siswa perlu menanyakan siapa yang menjadi mentor harian.',
+        ],
+      },
+      {
+        heading: 'Instansi Pemerintah dan Lembaga Pendidikan',
+        body: [
+          'Dinas, kantor kelurahan atau desa, perguruan tinggi, dan sekolah umumnya memiliki kebutuhan pengelolaan sistem informasi dan situs web. Tugas dapat meliputi pembaruan konten situs, pengelolaan data, dan dukungan teknis. Ritme kerja biasanya lebih terstruktur, tetapi proyek pengembangan baru bisa terbatas.',
+        ],
+      },
+      {
+        heading: 'UMKM, Toko Online, dan Bisnis Lokal',
+        body: [
+          'Banyak usaha lokal membutuhkan situs profil, katalog produk, atau toko online. Siswa dapat membantu membangun atau merawat situs, termasuk situs berbasis WordPress. Skala proyek kecil sehingga siswa sering memegang tugas yang lebih luas, namun bimbingan teknis perlu dipastikan sejak awal.',
+        ],
+      },
+      {
+        heading: 'Bagaimana Cara Memilih Tempat PKL RPL yang Tepat?',
+        body: [
+          'Pilih tempat PKL RPL berdasarkan kesesuaian tugas dengan kompetensi, ketersediaan mentor, kejelasan proyek, jarak tempuh, dan dukungan sekolah, bukan hanya popularitas perusahaan. Pertimbangkan lima faktor berikut sebelum mengirim lamaran:',
+        ],
+        list: [
+          '<strong>Kesesuaian tugas:</strong> pastikan pekerjaan menyentuh pemrograman, basis data, pengujian, atau pengelolaan situs, bukan hanya input data atau fotokopi.',
+          '<strong>Mentor:</strong> tanyakan siapa pembimbing harian dan bagaimana bentuk review hasil kerja.',
+          '<strong>Teknologi:</strong> cocokkan dengan kemampuan dasar, misalnya HTML, CSS, JavaScript, PHP, atau WordPress.',
+          '<strong>Logistik:</strong> hitung jarak, biaya transportasi, jam kerja, dan kebutuhan tempat tinggal.',
+          '<strong>Dukungan sekolah:</strong> pastikan tempat PKL diizinkan sekolah dan ada kesepakatan resmi.',
+        ],
+        bodyAfter: [
+          'Siswa juga dapat menanyakan pengalaman kakak kelas yang pernah PKL di tempat tujuan melalui guru pembimbing. Informasi dari alumni umumnya lebih jujur dibanding profil promosi. Jangan memilih hanya karena nama besar, karena perusahaan besar belum tentu memberi tugas teknis kepada siswa PKL.',
+        ],
+      },
+      {
+        heading: 'Wilayah Mana di Malang yang Cocok untuk Mencari Tempat PKL?',
+        body: [
+          'Wilayah pencarian tempat PKL RPL dapat mencakup Kota Malang, Kabupaten Malang, dan Kota Batu, dengan pertimbangan jarak, biaya transportasi, dan kemudahan bimbingan sekolah.',
+          'Kota Malang terdiri atas lima kecamatan, yaitu Klojen, Blimbing, Kedungkandang, Sukun, dan Lowokwaru. Malang dikenal sebagai kota pendidikan dengan banyak perguruan tinggi, sehingga siswa dapat mempertimbangkan unit teknologi informasi kampus dan komunitas teknologi sebagai bagian dari pencarian.',
+          'Kabupaten Malang memiliki wilayah yang luas dengan usaha lokal dan kantor desa yang mulai membutuhkan layanan digital. Kota Batu, sebagai daerah wisata, memiliki usaha perhotelan dan pariwisata yang memerlukan situs dan sistem pemesanan.',
+        ],
+        list: [
+          'Jarak dari rumah atau kos ke tempat PKL pada jam berangkat dan pulang.',
+          'Biaya transportasi harian selama masa PKL.',
+          'Kondisi lalu lintas pada jam sibuk di jalur utama.',
+          'Izin orang tua apabila siswa perlu tinggal di dekat lokasi PKL.',
+        ],
+      },
+      {
+        heading: 'Apa Syarat dan Dokumen yang Perlu Disiapkan untuk Mendaftar PKL RPL?',
+        body: [
+          'Dokumen umum untuk mendaftar PKL RPL meliputi surat pengantar sekolah, CV, portofolio, rapor atau transkrip nilai, dan akun GitHub, tetapi persyaratan tiap tempat dapat berbeda. Setiap tempat PKL dapat menetapkan persyaratan sendiri, sehingga siswa perlu membaca instruksi lamaran dengan teliti.',
+        ],
+        list: [
+          'Surat pengantar atau surat permohonan PKL dari sekolah.',
+          'CV satu halaman yang memuat data diri, kompetensi, dan kontak.',
+          'Portofolio berupa tautan GitHub, demo web, atau proyek tugas sekolah.',
+          'Salinan rapor atau transkrip nilai bila diminta.',
+          'Surat izin orang tua atau wali.',
+          'Pas foto dan kartu pelajar bila diperlukan.',
+        ],
+        bodyAfter: [
+          'Simpan setiap berkas dalam format PDF dengan nama jelas, misalnya CV-NamaSiswa.pdf. Beberapa tempat juga meminta tes singkat atau wawancara teknis, sehingga siswa sebaiknya mengulang dasar HTML, CSS, JavaScript, dan basis data.',
+        ],
+      },
+      {
+        heading: 'Bagaimana Langkah Mendaftar PKL RPL Secara Bertahap?',
+        body: [
+          'Langkah mendaftar PKL RPL dimulai dari menentukan target tempat, menyiapkan berkas, mengirim lamaran, mengikuti wawancara, hingga menerima konfirmasi dan menandatangani kesepakatan melalui sekolah. Urutan berikut dapat disesuaikan dengan aturan masing-masing sekolah:',
+        ],
+        list: [
+          'Tentukan tiga sampai lima target tempat PKL sesuai kriteria tugas, jarak, dan mentor.',
+          'Konsultasikan daftar target dengan guru pembimbing atau bagian hubungan industri sekolah.',
+          'Lengkapi CV, portofolio, dan surat pengantar sekolah.',
+          'Kirim lamaran melalui email, formulir daring, atau datang langsung sesuai instruksi tempat PKL.',
+          'Ikuti wawancara atau tes singkat dengan sikap sopan dan jawaban jujur.',
+          'Lakukan tindak lanjut secara santun apabila belum ada kabar setelah beberapa hari.',
+          'Setelah diterima, selesaikan kesepakatan melalui sekolah dan tanyakan jadwal orientasi.',
+        ],
+      },
+      {
+        heading: 'Kegiatan Apa yang Biasa Dikerjakan Siswa RPL Saat PKL?',
+        body: [
+          'Siswa RPL saat PKL umumnya mengerjakan pembuatan halaman web, perawatan WordPress, pengujian aplikasi, perbaikan bug ringan, dokumentasi, dan penyusunan logbook harian di bawah arahan mentor.',
+          'Jenis tugas bergantung pada tempat PKL dan kemampuan siswa. Pada tahap awal, siswa biasanya mempelajari alat kerja dan standar penulisan kode. Setelah itu, siswa diberi tugas kecil, seperti mengubah desain menjadi halaman web, memperbarui konten situs, atau menguji fitur sebelum dirilis.',
+        ],
+      },
+      {
+        heading: 'Perbandingan Jenis Tempat PKL RPL di Malang',
+        body: [
+          'Setiap jenis tempat PKL RPL memiliki kelebihan dan batasan berbeda, sehingga siswa perlu menilai proyek, bimbingan, ritme kerja, dan peluang belajar sebelum memutuskan.',
+        ],
+        list: [
+          '<strong>Software house dan agensi digital:</strong> Kelebihan — proyek klien nyata dan alur kerja tim. Batasan — tempo cepat, perlu belajar mandiri. Cocok untuk siswa dengan dasar coding yang kuat.',
+          '<strong>Startup digital:</strong> Kelebihan — melihat siklus produk dan tim fleksibel. Batasan — bimbingan kadang belum tertata. Cocok untuk siswa yang proaktif.',
+          '<strong>Instansi dan lembaga pendidikan:</strong> Kelebihan — ritme terstruktur dan disiplin kerja. Batasan — proyek pengembangan baru bisa terbatas. Cocok untuk siswa yang menyukai pengelolaan sistem dan konten web.',
+          '<strong>UMKM dan toko online:</strong> Kelebihan — tugas luas dan hasil cepat terlihat. Batasan — bimbingan teknis perlu dipastikan. Cocok untuk siswa yang tertarik WordPress dan toko online.',
+        ],
+        bodyAfter: [
+          'Tabel tersebut bersifat umum. Kondisi nyata tiap tempat PKL dapat berbeda, sehingga siswa perlu bertanya langsung mengenai tugas dan mentor.',
+        ],
+      },
+      {
+        heading: 'Apa Kesalahan Umum Saat Mencari Tempat PKL RPL?',
+        body: [
+          'Kesalahan umum saat mencari tempat PKL RPL adalah mendaftar terlalu mepet, tidak menyiapkan portofolio, memilih tempat tanpa mentor, dan mengabaikan jarak serta ketentuan sekolah. Kesalahan lain yang sering terjadi dan cara menghindarinya:',
+        ],
+        list: [
+          '<strong>Mengirim satu lamaran saja:</strong> siapkan beberapa pilihan agar ada cadangan.',
+          '<strong>Memakai CV massal tanpa penyesuaian:</strong> sebutkan kompetensi yang relevan dengan kebutuhan tempat PKL.',
+          '<strong>Tidak menanyakan jenis tugas:</strong> tanyakan contoh pekerjaan sejak wawancara.',
+          '<strong>Mengabaikan komunikasi:</strong> balas pesan dan email dengan cepat dan sopan.',
+          '<strong>Menerima tempat tanpa persetujuan sekolah:</strong> tempat PKL perlu disetujui agar dokumen dan penilaian sah.',
+        ],
+      },
+      {
+        heading: 'Tips Agar Diterima dan Berkembang Selama PKL RPL',
+        body: [
+          'Siswa RPL lebih mudah diterima PKL jika memiliki portofolio nyata, komunikasi sopan, dan kemauan belajar, lalu mencatat progres harian secara konsisten selama pelaksanaan. Tips praktis yang dapat diterapkan:',
+        ],
+        list: [
+          'Buat dua atau tiga proyek kecil yang berjalan, misalnya situs profil atau aplikasi daftar tugas, lalu unggah ke GitHub.',
+          'Pelajari dasar Git agar mudah bekerja dalam tim.',
+          'Datang tepat waktu, berpakaian rapi, dan menaati aturan kerja.',
+          'Ajukan pertanyaan spesifik setelah mencoba menyelesaikan masalah sendiri.',
+          'Catat setiap tugas dalam logbook dan simpan bukti hasil kerja.',
+          'Minta umpan balik mentor secara berkala dan terapkan masukan tersebut.',
+        ],
+      },
+    ],
+    conclusion: 'Tempat PKL jurusan RPL Malang sebaiknya dipilih berdasarkan kualitas tugas dan bimbingan, bukan hanya reputasi.',
+    conclusionList: [
+      'Kenali jenis tempat PKL: software house, agensi digital, startup, instansi, dan UMKM.',
+      'Nilai kesesuaian tugas, mentor, teknologi, jarak, dan dukungan sekolah.',
+      'Siapkan CV, portofolio, GitHub, dan surat pengantar sebelum melamar.',
+      'Ajukan beberapa lamaran sekaligus dan konsultasikan dengan guru pembimbing.',
+      'Catat progres dalam logbook dan terus minta umpan balik mentor.',
+    ],
+    faqs: [
+      {
+        question: 'Kapan waktu terbaik mulai mencari tempat PKL RPL?',
+        answer: 'Waktu terbaik adalah beberapa bulan sebelum jadwal PKL dimulai, mengikuti kalender dan arahan sekolah. Pencarian lebih awal memberi waktu menyiapkan portofolio dan menunggu jawaban dari beberapa tempat.',
+      },
+      {
+        question: 'Apakah PKL RPL harus dilakukan di perusahaan IT?',
+        answer: 'PKL RPL tidak harus di perusahaan IT, asalkan tempat tersebut memiliki pekerjaan yang relevan, seperti pengelolaan situs, aplikasi internal, atau basis data, dan disetujui sekolah.',
+      },
+      {
+        question: 'Apakah siswa RPL boleh PKL di luar Malang?',
+        answer: 'Hal tersebut bergantung pada kebijakan sekolah dan kesiapan siswa. Siswa perlu berkonsultasi dengan guru pembimbing dan orang tua mengenai biaya, tempat tinggal, serta pengawasan.',
+      },
+      {
+        question: 'Apakah PKL RPL dibayar?',
+        answer: 'Uang saku atau kompensasi bervariasi dan tidak selalu tersedia. Siswa dapat menanyakan hal ini dengan sopan pada tahap wawancara dan menyesuaikannya dengan ketentuan sekolah.',
+      },
+      {
+        question: 'Apa yang sebaiknya dipelajari sebelum PKL RPL?',
+        answer: 'Dasar yang umum dibutuhkan adalah HTML, CSS, JavaScript, PHP atau bahasa server lain, SQL, dan Git. Penyesuaian dilakukan sesuai teknologi yang dipakai tempat PKL.',
+      },
+      {
+        question: 'Bagaimana jika tidak diterima di tempat pilihan pertama?',
+        answer: 'Siswa perlu menyiapkan beberapa tempat cadangan, memperbaiki portofolio, dan meminta masukan guru pembimbing. Penolakan sering berkaitan dengan kuota dan waktu, bukan hanya kemampuan siswa.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Mulai Perjalananmu',
+      title: 'Mencari Tempat PKL RPL di Malang?',
+      desc: 'Konsultasikan program PKL dan magang RPL yang sesuai dengan kompetensimu bersama tim PixxelPro Digital Malang.',
+      btnLabel: 'Hubungi Kami via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
+
+  // post-40: tujuan-manfaat-magang-siswa-mahasiswa (Cluster 2, 20 Nov)
+  {
+    id: 'post-40',
+    slug: 'tujuan-manfaat-magang-siswa-mahasiswa',
+    title: 'Tujuan dan Manfaat Magang untuk Siswa dan Mahasiswa',
+    metaTitle: 'Tujuan dan Manfaat Magang untuk Siswa dan Mahasiswa',
+    excerpt: 'Pelajari tujuan dan manfaat magang untuk siswa dan mahasiswa, mulai dari keterampilan, pengalaman kerja, komunikasi, hingga kesiapan karier. Kenali manfaatnya.',
+    category: 'Panduan Magang',
+    categorySlug: 'panduan-magang',
+    date: '20 November 2026',
+    isoDate: '2026-11-20T15:00:00+07:00',
+    readTime: '13 menit baca',
+    featured: false,
+    image: '/images/blog/aktivitas-praktik-digital-peserta-magang.webp',
+    imageAlt: 'Peserta magang menerima arahan mentor untuk mengembangkan keterampilan dan kesiapan kerja',
+    secondImage: {
+      src: '/images/blog/peserta-magang-digital-meninjau-hasil-pekerjaan.webp',
+      alt: 'Siswa dan mahasiswa mengerjakan tugas praktik serta berdiskusi dalam tim di lingkungan profesional',
+      caption: 'Peserta internship membuat catatan pembelajaran dan menyusun portofolio hasil praktik.',
+    },
+    readAlso: {
+      title: 'Perbedaan Magang, PKL, dan Internship Beserta Tujuannya',
+      slug: 'perbedaan-magang-pkl-internship',
+    },
+    author: {
+      name: 'Tim Edukasi PixxelPro Digital',
+      role: 'Pusat Pengembangan Magang & Edukasi',
+    },
+    tags: [
+      'tujuan magang siswa dan mahasiswa',
+      'manfaat magang',
+      'tujuan PKL',
+      'manfaat internship',
+      'kesiapan karier magang',
+      'panduan magang',
+      'PixxelPro Digital',
+    ],
+    intro: 'Tujuan magang siswa dan mahasiswa adalah memberi pengalaman belajar langsung di lingkungan kerja, mengembangkan keterampilan, dan membantu peserta memahami standar profesional. Kegiatan praktik yang terarah menghubungkan teori dengan tugas nyata, melatih sikap kerja, serta memberi gambaran tentang bidang karier sebelum peserta memasuki dunia kerja sepenuhnya.',
+    sections: [
+      {
+        heading: 'Ringkasan Inti',
+        body: [],
+        list: [
+          'Magang memberi pengalaman praktik dan membantu menerapkan pengetahuan yang dipelajari.',
+          'Peserta dapat mengembangkan keterampilan teknis dan soft skills seperti komunikasi, disiplin, dan kerja sama.',
+          'Pengalaman magang membantu mengenali minat, kekuatan, dan kebutuhan belajar.',
+          'Program berkualitas memiliki tujuan, tugas relevan, pembimbing, evaluasi, dan aturan yang jelas.',
+          'Pengalaman perlu dicatat dan dikembangkan menjadi bukti kompetensi atau portofolio yang sesuai izin.',
+        ],
+      },
+      {
+        heading: 'Mengapa siswa dan mahasiswa perlu mengikuti magang?',
+        body: [
+          'Siswa dan mahasiswa perlu memperoleh gambaran nyata tentang pekerjaan, proses organisasi, dan tuntutan profesi. Pembelajaran di kelas memberi dasar teori, tetapi pengalaman praktik membantu peserta memahami bagaimana pengetahuan digunakan, bagaimana masalah muncul, dan bagaimana keputusan dibuat dalam situasi kerja.',
+          'Magang juga membantu peserta membangun kebiasaan profesional. Peserta belajar hadir tepat waktu, berkomunikasi dengan rekan, mengikuti arahan, menjaga kualitas pekerjaan, mengelola prioritas, dan bertanggung jawab terhadap hasil. Kebiasaan ini menjadi bekal ketika memasuki pekerjaan atau menjalani proyek berikutnya.',
+          'Tujuan magang bukan sekadar memenuhi syarat administrasi. Peserta sebaiknya memiliki target pembelajaran yang dapat dicapai, seperti menguasai alat kerja, memahami alur tugas, membuat karya, melayani pelanggan, mengelola data, atau berkontribusi pada proyek tim. Target tersebut memudahkan evaluasi perkembangan.',
+        ],
+      },
+      {
+        heading: 'Apa tujuan magang bagi siswa SMK?',
+        body: [
+          'Bagi siswa SMK, magang atau PKL membantu menguatkan kompetensi sesuai program keahlian. Siswa dapat melihat standar industri, menerapkan pengetahuan sekolah, belajar menggunakan alat atau sistem, dan memahami budaya kerja yang mungkin berbeda dari lingkungan pembelajaran.',
+          'Kegiatan praktik juga dapat menumbuhkan kemandirian. Siswa perlu belajar meminta bantuan secara tepat, mengikuti prosedur, menerima koreksi, dan memperbaiki hasil kerja. Pengalaman menghadapi tugas dengan tenggat waktu membantu siswa mengembangkan tanggung jawab dan rasa percaya diri.',
+          'Siswa sebaiknya memilih penempatan yang berkaitan dengan kompetensi, atau setidaknya memberikan kesempatan belajar yang dapat mendukung tujuan pendidikan. Tugas yang terlalu jauh dari bidang pembelajaran perlu didiskusikan dengan guru pembimbing agar kegiatan tetap bermanfaat.',
+        ],
+      },
+      {
+        heading: 'Apa tujuan magang bagi mahasiswa?',
+        body: [
+          'Mahasiswa dapat menggunakan magang untuk memperdalam bidang studi, mengeksplorasi profesi, dan menguji ketertarikan terhadap lingkungan kerja tertentu. Pengalaman ini memberi konteks untuk materi akademik, membantu memahami kebutuhan industri, dan menambah wawasan tentang jalur karier.',
+          'Magang juga dapat melatih mahasiswa menyelesaikan masalah dengan batasan waktu, bekerja lintas fungsi, berkomunikasi dengan pihak berbeda, dan menyusun hasil yang dapat dinilai. Mahasiswa dapat memperoleh masukan tentang kemampuan yang sudah kuat dan kompetensi yang perlu ditingkatkan sebelum lulus.',
+          'Tidak semua program harus menghasilkan pekerjaan langsung. Program yang berorientasi pembelajaran tetap bernilai apabila memberi tugas bermakna, mentor, umpan balik, dan kesempatan refleksi. Mahasiswa perlu menilai kualitas pengalaman berdasarkan perkembangan kompetensi, bukan hanya peluang direkrut.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat magang untuk pengembangan hard skills?',
+        body: [
+          'Hard skills adalah keterampilan teknis yang dapat dipelajari dan digunakan dalam tugas tertentu. Magang memberi kesempatan mempraktikkan keterampilan dalam konteks kerja, misalnya menggunakan aplikasi, mengelola dokumen, membuat konten, menganalisis data, melakukan pelayanan, atau memahami proses operasional.',
+          'Keterampilan teknis dapat berkembang melalui latihan bertahap. Peserta biasanya mulai dari tugas dasar, mempelajari prosedur, lalu mengambil tanggung jawab lebih kompleks ketika siap. Mentor dapat membantu memastikan pekerjaan sesuai standar dan memberi umpan balik untuk memperbaiki kualitas.',
+          'Peserta sebaiknya mencatat alat, metode, dan hasil kerja yang dipelajari. Catatan ini dapat membantu menyusun CV, laporan praktik, atau portofolio. Informasi rahasia perusahaan dan data pelanggan tidak boleh dibagikan; dokumentasi harus mengikuti izin organisasi.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat magang untuk soft skills?',
+        body: [
+          'Soft skills mencakup kemampuan berkomunikasi, berkolaborasi, mengatur waktu, beradaptasi, menerima umpan balik, dan menyelesaikan masalah. Lingkungan kerja memberi kesempatan untuk mengembangkan kemampuan tersebut melalui interaksi dan tanggung jawab sehari-hari.',
+          'Komunikasi menjadi penting ketika peserta menerima instruksi, menyampaikan perkembangan, meminta klarifikasi, atau melaporkan kendala. Kerja sama membantu peserta memahami peran anggota tim, menyelaraskan tugas, dan menjaga hasil bersama. Manajemen waktu melatih peserta memprioritaskan pekerjaan dan mengantisipasi tenggat.',
+          'Sikap profesional tidak berarti peserta harus selalu mengetahui jawaban. Peserta yang mau belajar, terbuka terhadap koreksi, dan mampu menjelaskan kendala dengan jelas biasanya lebih mudah menerima arahan. Mengakui kesalahan dan memperbaikinya merupakan bagian dari proses belajar.',
+        ],
+      },
+      {
+        heading: 'Bagaimana magang membantu kesiapan karier?',
+        body: [
+          'Pengalaman magang membantu peserta mengenali pekerjaan yang disukai, memahami kebutuhan keterampilan, dan memperoleh contoh nyata untuk menjelaskan kemampuan saat melamar pekerjaan. Peserta dapat membangun jejaring profesional dengan mentor, rekan kerja, atau komunitas bidang yang dipelajari.',
+          'Pengalaman yang relevan dapat memperkuat CV apabila peserta menjelaskan kontribusi secara konkret. Hindari menuliskan klaim umum seperti \'menguasai semua pekerjaan\'. Lebih baik menyebut tugas, alat yang digunakan, proses yang dipelajari, dan hasil yang dapat dibuktikan tanpa melanggar kerahasiaan.',
+          'Magang tidak menjamin pekerjaan setelah program selesai. Namun, pengalaman, rekomendasi, dan pemahaman bidang dapat membantu peserta menyiapkan langkah berikutnya, seperti melanjutkan pendidikan, mengikuti pelatihan, membangun portofolio, atau mencari posisi pemula.',
+        ],
+      },
+      {
+        heading: 'Apa manfaat magang bagi perusahaan dan institusi pendidikan?',
+        body: [
+          'Perusahaan dapat menggunakan program magang untuk berbagi pengetahuan, mengenalkan budaya kerja, dan berinteraksi dengan calon talenta. Program yang terencana juga mendorong mentor menyusun arahan serta materi pembelajaran yang lebih sistematis.',
+          'Sekolah dan kampus dapat memperoleh masukan tentang kompetensi yang dibutuhkan, teknologi yang digunakan, dan standar kerja. Masukan tersebut dapat membantu pembelajaran menjadi lebih relevan. Kolaborasi harus tetap memperhatikan tujuan pendidikan dan perlindungan peserta.',
+          'Manfaat ini hanya dapat tercapai jika program dirancang secara bertanggung jawab. Peserta harus mendapat tugas sesuai tingkat kemampuan, pendampingan, aturan jelas, dan ruang untuk belajar. Program tidak seharusnya menjadikan peserta sebagai pengganti tenaga kerja tanpa tujuan pembelajaran.',
+        ],
+      },
+      {
+        heading: 'Data dan gambaran pemagangan',
+        body: [
+          '<a href="https://data.go.id/dataset/dataset/jumlah-peserta-pemagangan-dalam-negeri-tahun-2024" target="_blank" rel="noopener noreferrer">Data.go.id, yang memuat data dari Kementerian Ketenagakerjaan</a>, mencatat 44.717 peserta pemagangan dalam negeri selama Semester I hingga Semester II tahun 2024. Data ini menunjukkan bahwa pemagangan tercatat sebagai salah satu jalur pengembangan kompetensi, tetapi tidak mencakup semua kegiatan PKL atau internship informal.',
+        ],
+      },
+      {
+        heading: 'Bagaimana cara memperoleh manfaat maksimal dari magang?',
+        body: [
+          'Peserta dapat memaksimalkan pengalaman dengan menetapkan target, aktif bertanya, mencatat proses, meminta feedback, dan mengevaluasi perkembangan. Kebiasaan ini membuat kegiatan praktik lebih terarah dan memudahkan peserta menunjukkan hasil pembelajaran.',
+        ],
+      },
+      {
+        heading: 'Tentukan target belajar',
+        body: [
+          'Pilih beberapa keterampilan atau pengetahuan yang ingin dikuasai selama program. Target yang spesifik lebih mudah dinilai, misalnya memahami alur produksi konten, mempelajari pelayanan pelanggan, atau mampu menggunakan perangkat kerja tertentu.',
+        ],
+      },
+      {
+        heading: 'Aktif berkomunikasi',
+        body: [
+          'Jika instruksi kurang jelas, tanyakan dengan sopan dan ringkas. Berikan update ketika tugas selesai atau ketika ada kendala. Komunikasi yang baik membantu mentor mengetahui perkembangan dan mengarahkan peserta lebih tepat.',
+        ],
+      },
+      {
+        heading: 'Minta feedback secara berkala',
+        body: [
+          'Feedback dapat membantu peserta memahami kualitas hasil, prioritas perbaikan, dan ekspektasi. Catat saran yang diberikan lalu terapkan pada tugas berikutnya. Hindari menganggap koreksi sebagai kritik pribadi.',
+        ],
+      },
+      {
+        heading: 'Dokumentasikan pembelajaran',
+        body: [
+          'Buat catatan tugas, proses, keterampilan, dan refleksi. Jika hasil kerja dapat ditampilkan, pastikan mendapat izin dan tidak memuat data rahasia. Dokumentasi dapat membantu menyusun laporan dan portofolio.',
+        ],
+      },
+      {
+        heading: 'Kesalahan yang mengurangi manfaat magang',
+        body: [
+          'Beberapa kesalahan yang umum adalah pasif menunggu tugas, tidak menjaga komunikasi, mengabaikan tenggat, tidak mencatat pembelajaran, dan menganggap tugas sederhana tidak penting. Kebiasaan tersebut mengurangi kesempatan untuk mendapat tanggung jawab lebih besar.',
+          'Peserta juga perlu menghindari penggunaan informasi internal untuk kepentingan pribadi, membagikan karya tanpa izin, atau mengklaim kontribusi orang lain. Etika dan kepercayaan merupakan bagian penting dari kompetensi profesional.',
+          'Jika program tidak sesuai ekspektasi, komunikasikan dengan mentor atau pihak penyelenggara. Jelaskan tujuan belajar yang ingin dicapai dan tanyakan apakah ada tugas atau proyek tambahan yang sesuai. Jika masalah menyangkut keselamatan, perlakuan tidak layak, atau aturan yang tidak jelas, gunakan jalur pengaduan yang tersedia.',
+        ],
+      },
+      {
+        heading: 'Di mana mencari pengalaman magang yang relevan?',
+        body: [
+          'Peserta dapat mencari peluang melalui sekolah, kampus, portal karier, perusahaan, lembaga pelatihan, atau jaringan profesional. Periksa apakah program memberi tugas sesuai bidang, mentor, aturan, jadwal, dan evaluasi yang jelas.',
+          'Bagi peserta yang ingin belajar bidang digital, pemasaran, dan produksi konten, PixxelPro Digital Malang dapat menjadi salah satu tempat yang dituju untuk mencari informasi program. Verifikasi program yang tersedia, persyaratan, jadwal, dan aktivitas pembelajaran secara langsung sebelum mendaftar.',
+        ],
+      },
+    ],
+    conclusion: 'Magang siswa dan mahasiswa berfungsi sebagai jembatan antara pembelajaran dan praktik profesional. Manfaatnya meliputi keterampilan teknis, soft skills, wawasan karier, jejaring, dan pengalaman untuk menjelaskan kompetensi. Manfaat tersebut akan lebih terasa jika peserta memiliki target belajar, mentor, tugas relevan, dan kebiasaan mengevaluasi diri.',
+    conclusionClosing: 'Calon peserta yang ingin memperluas keterampilan digital dan pemasaran dapat mengecek informasi program praktik atau pembelajaran di PixxelPro Digital Malang, lalu memastikan kegiatan yang ditawarkan sesuai kebutuhan.',
+    faqs: [
+      {
+        question: 'Apa tujuan utama magang?',
+        answer: 'Tujuan utama magang adalah mengembangkan kompetensi melalui pengalaman langsung, memahami lingkungan kerja, dan meningkatkan kesiapan peserta menghadapi tugas profesional.',
+      },
+      {
+        question: 'Apakah magang bermanfaat meski tidak mendapat pekerjaan?',
+        answer: 'Ya. Magang dapat memberikan keterampilan, pengalaman, pemahaman karier, jejaring, dan bukti pembelajaran meskipun tidak berujung pada perekrutan.',
+      },
+      {
+        question: 'Keterampilan apa yang bisa didapat saat magang?',
+        answer: 'Peserta dapat mengembangkan hard skills sesuai bidang serta soft skills seperti komunikasi, kerja sama, disiplin, manajemen waktu, adaptasi, dan pemecahan masalah.',
+      },
+    ],
+    ctaBox: {
+      badge: 'Mulai Perjalananmu',
+      title: 'Ingin Merasakan Manfaat Magang Langsung?',
+      desc: 'Konsultasikan program magang dan pengalaman praktik yang sesuai dengan tujuan belajarmu bersama tim PixxelPro Digital Malang.',
+      btnLabel: 'Hubungi Kami via WhatsApp',
+      btnHref: 'https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20dan%20ingin%20konsultasi%20posisi.',
+    },
+  },
   {
     id: 'post-3',
     slug: 'magang-digital-agency-malang',
@@ -5486,7 +7204,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '20 November 2026',
-    isoDate: '2026-11-20T08:00:00+07:00',
+    isoDate: '2026-11-20T12:00:00+07:00',
     readTime: '6 menit baca',
     featured: false,
     image: '/images/blog/magang-digital-agency-malang-siswa-smk.webp',
@@ -5622,7 +7340,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
     date: '20 November 2026',
-    isoDate: '2026-11-20T08:00:00+07:00',
+    isoDate: '2026-11-20T10:00:00+07:00',
     readTime: '8 menit baca',
     featured: false,
     image: '/images/blog/magang-bisnis-digital-malang-1.webp',
