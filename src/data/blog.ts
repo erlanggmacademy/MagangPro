@@ -67,403 +67,469 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
 
-  // post-48: tugas-anak-magang-web-development (Pillar, 30 November 2026)
+  // post-49: tempat-pkl-rpl-malang (Cluster 1, 30 November 2026)
   {
-    id: "post-48",
-    slug: "tugas-anak-magang-web-development",
-    title: "Tugas Anak Magang Web Development dari HTML Dasar sampai Proyek Website",
-    metaTitle: "Tugas Anak Magang Web Development dari HTML sampai Proyek",
-    excerpt: "Kenali tugas anak magang web development, mulai HTML, CSS, JavaScript, WordPress, hingga proyek website nyata di PixxelPro Digital Malang. Daftar sekarang.",
+    id: "post-49",
+    slug: "tempat-pkl-rpl-malang",
+    title: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
+    metaTitle: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
+    excerpt: "Pelajari cara memilih tempat PKL RPL di Malang, mengenali perusahaan pengembang, menyiapkan portofolio, dan mengajukan PKL dengan lebih terarah.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
     date: "30 November 2026",
-    isoDate: "2026-11-30T17:00:00+07:00",
-    readTime: "14 menit baca",
-    featured: true,
-    image: "/images/blog/tugas-anak-magang-web-development-html-css.webp",
-    imageAlt: "Siswa SMK magang web development menulis kode HTML dan CSS di laptop didampingi mentor di PixxelPro Digital Malang",
+    isoDate: "2026-11-30T18:00:00+07:00",
+    readTime: "12 menit baca",
+    featured: false,
+    image: "/images/blog/code-generated-file-pixxelpro-workspace-mentoring.webp",
+    imageAlt: "Suasana mentoring dan bimbingan siswa PKL jurusan RPL di ruang kerja digital agency Malang",
     secondImage: {
-      src: "/images/blog/proyek-website-nyata-magang-web-development.webp",
-      alt: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata",
-      caption: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata.",
+      src: "/images/blog/belajar-pixxelpro.webp",
+      alt: "Siswa PKL RPL belajar pengembangan website dan perangkat lunak di PixxelPro Digital",
+      caption: "Kegiatan pendampingan teknis dan diskusi proyek bagi peserta PKL jurusan Rekayasa Perangkat Lunak.",
     },
     readAlso: {
-      title: "Kegiatan Anak RPL saat PKL di Digital Agency: Tugas, Proyek, dan Keterampilan",
-      slug: "kegiatan-anak-rpl-saat-pkl",
+      title: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
+      slug: "tempat-pkl-jurusan-rpl-tkj-malang",
     },
     author: {
       name: "Tim Edukasi PixxelPro Digital",
       role: "Pusat Pengembangan Magang & Edukasi",
     },
     tags: [
-      "tugas anak magang web development",
-      "magang web development",
-      "tugas magang programmer",
-      "magang WordPress",
-      "portofolio website magang",
-      "PixxelPro Digital Malang",
+      "tempat PKL RPL di Malang",
+      "PKL RPL Malang",
+      "kriteria tempat PKL RPL",
+      "portofolio PKL RPL",
+      "Rekayasa Perangkat Lunak",
+      "PixxelPro Digital",
     ],
-    intro: "Tugas anak magang web development umumnya dimulai dari HTML dan CSS dasar, naik ke JavaScript, Git, dan WordPress, lalu ditutup dengan proyek website nyata.",
+    intro: "Tempat PKL RPL di Malang sebaiknya memberi pengalaman terkait pengembangan, pengujian, atau pemeliharaan perangkat lunak. Siswa perlu memeriksa jenis proyek, pembimbing, tugas pemula, keamanan data, dan kesesuaian program dengan persetujuan sekolah.",
     sections: [
       {
         heading: "Ringkasan Inti",
         body: [
         ],
         list: [
-          "Tugas anak magang web development bergerak bertahap dari HTML dan CSS dasar, JavaScript, Git, WordPress, hingga proyek website nyata.",
-          "HTML/CSS dipakai 61,9 persen responden Stack Overflow Developer Survey 2025, sehingga menjadi fondasi sebelum tugas lanjutan.",
-          "Magang WordPress relevan karena WordPress dipakai 59,1 persen website dengan CMS yang diketahui menurut W3Techs per Juli 2026.",
-          "Hasil tugas sebaiknya didokumentasikan sebagai portofolio yang bisa ditunjukkan saat melamar kerja.",
-          "PixxelPro Digital di Malang membuka program magang untuk siswa SMK dan mahasiswa, termasuk jurusan RPL, dengan pelaksanaan sesuai kesepakatan.",
+          "Utamakan perusahaan yang memiliki aktivitas pengembangan atau pemeliharaan perangkat lunak.",
+          "Periksa ketersediaan mentor dan tugas pemula sebelum mengajukan permohonan.",
+          "Siapkan portofolio kecil yang dapat dijelaskan dan aman untuk dibagikan.",
         ],
       },
       {
-        heading: "Apa yang dikerjakan anak magang programmer di minggu pertama?",
+        heading: "Apa saja kriteria tempat PKL RPL yang layak dipilih?",
         body: [
-          "Anak magang programmer di minggu pertama umumnya mengerjakan HTML dan CSS dasar, seperti menyusun halaman statis, menata tampilan, dan memahami cara browser membaca kode.",
-          "Pada tahap awal, mentor biasanya ingin memastikan peserta paham fondasi sebelum menyentuh proyek yang sebenarnya.",
-          "Fondasi itu adalah HTML untuk struktur halaman dan CSS untuk tampilan. Menurut<a href=\"https://survey.stackoverflow.co/2025/technology\" target=\"_blank\" rel=\"noopener noreferrer\">Stack Overflow Developer Survey 2025</a>, HTML/CSS dipakai oleh 61,9 persen responden dan JavaScript oleh 66 persen. Angka ini menunjukkan bahwa ketiga bahasa tersebut memang menjadi bahasa dasar yang paling sering ditemui di dunia web.",
-          "Minggu pertama magang web development juga biasanya diisi pengenalan lingkungan kerja. Peserta memasang editor kode, belajar membuka folder proyek, memahami cara memeriksa halaman lewat developer tools di browser, dan mengenal aturan penamaan file yang rapi.",
+          "Tempat PKL RPL yang layak dipilih adalah lingkungan kerja yang memberi kesempatan siswa mengenal proses pengembangan perangkat lunak, bukan hanya menggunakan komputer untuk pekerjaan administrasi. Perusahaan dapat berupa software house, agensi web, tim pengembang internal, startup, atau unit IT organisasi. Ukuran bisnis bukan penentu utama; relevansi pekerjaan, pendampingan, dan keselamatan data jauh lebih penting.",
+          "Kriteria pertama adalah adanya pembimbing yang memahami pekerjaan teknis dan bersedia menjelaskan tugas. Kriteria kedua adalah tersedianya pekerjaan pemula yang dapat diselesaikan secara bertahap. Kriteria ketiga adalah kejelasan aturan penggunaan kode, akun, perangkat, dan data. Siswa perlu tahu apakah pekerjaan dilakukan pada proyek latihan, lingkungan pengembangan, atau sistem yang benar-benar digunakan pelanggan.",
+          "Kriteria berikutnya mencakup jam kerja, lokasi, transportasi, fasilitas dasar, dan prosedur komunikasi. Tanyakan apakah siswa perlu membawa laptop, apakah tersedia perangkat kerja, bagaimana izin sakit atau berhalangan, serta bagaimana evaluasi dilakukan. Jawaban yang jelas membantu siswa dan sekolah menilai kelayakan penempatan sebelum menyepakatinya.",
         ],
       },
       {
-        heading: "Bagaimana HTML dasar dilatih lewat tugas sederhana?",
+        heading: "Perusahaan seperti apa yang relevan untuk siswa RPL di Malang?",
         body: [
-          "Tugas HTML dasar biasanya berupa pembuatan halaman profil, halaman artikel, atau halaman daftar layanan. Peserta belajar memakai judul, paragraf, daftar, tautan, gambar, dan formulir dengan tag yang tepat. Peserta juga diperkenalkan pada HTML semantik, misalnya header, nav, main, section, dan footer, supaya halaman mudah dipahami pengguna maupun mesin pencari.",
-          "Mentor umumnya memeriksa dua hal, yaitu apakah halaman tampil benar dan apakah struktur kodenya rapi. Dokumentasi<a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML\" target=\"_blank\" rel=\"noopener noreferrer\">MDN Web Docs tentang HTML</a> menjadi rujukan yang lazim dipakai untuk memeriksa fungsi setiap tag.",
+          "Software house dan agensi pengembangan web merupakan pilihan yang mudah dipahami karena aktivitasnya berkaitan langsung dengan pembuatan aplikasi atau situs. Siswa dapat mempelajari bagaimana kebutuhan klien diterjemahkan menjadi fitur, bagaimana tampilan dibuat, dan bagaimana hasil diuji. Namun, calon peserta harus memeriksa apakah perusahaan menerima siswa dan menyediakan tugas yang sesuai dengan tingkat kemampuan.",
+          "Tim IT di kampus, sekolah, rumah sakit, hotel, kantor, atau organisasi lain juga dapat relevan. Tim tersebut mungkin mengelola situs, aplikasi internal, sistem informasi, atau dukungan perangkat lunak. Siswa perlu menanyakan aktivitas apa yang dapat diamati atau dibantu, karena tidak semua unit IT memiliki pekerjaan pemrograman yang dapat diberikan kepada peserta PKL.",
+          "Perusahaan rintisan digital dapat menawarkan pengalaman lintas fungsi, tetapi struktur kerja yang dinamis perlu dipahami. Pastikan terdapat pembimbing dan ruang lingkup tugas yang aman. Jangan menganggap siswa akan langsung membuat fitur utama produk. Kegiatan yang lebih sederhana seperti dokumentasi, pengujian, perbaikan tampilan, dan pembuatan modul latihan tetap dapat menjadi pengalaman belajar yang bernilai.",
         ],
       },
       {
-        heading: "Bagaimana CSS dan tampilan responsif dipelajari?",
+        heading: "Kegiatan apa yang dapat dilakukan siswa RPL selama PKL?",
         body: [
-          "CSS mengajarkan peserta mengatur warna, jenis huruf, jarak, tata letak flexbox, grid, dan media query. Tugas yang umum adalah mengubah gambar rancangan statis menjadi halaman yang tetap rapi di ponsel maupun laptop.",
-          "Latihan yang efektif adalah meniru sebuah rancangan sederhana sampai selisih tampilannya sangat kecil. Dari latihan itu peserta terbiasa membaca jarak, ukuran huruf, dan proporsi dengan teliti, kebiasaan yang sangat dihargai pada proyek klien.",
+          "Kegiatan awal biasanya berupa orientasi, pengenalan perangkat kerja, aturan keamanan, alur komunikasi, dan pemahaman proyek. Setelah itu siswa dapat membantu tugas dengan risiko rendah seperti memperbarui dokumentasi, membuat halaman statis, menyusun data uji, atau memeriksa tampilan pada beberapa ukuran layar. Semua tugas harus disepakati dengan pembimbing.",
+          "Jika kemampuan dan kebijakan perusahaan memungkinkan, siswa dapat berlatih menggunakan version control, membaca struktur proyek, memperbaiki bug sederhana, menulis pengujian dasar, atau membuat komponen antarmuka. Pembimbing perlu memberi batasan yang jelas tentang bagian kode yang boleh diubah dan cara mengirim perubahan agar pekerjaan tim tetap aman.",
+          "Hasil kegiatan sebaiknya terdokumentasi. Catat tujuan, proses, hasil, masukan pembimbing, dan hal yang dipelajari. Jangan memasukkan kode sumber rahasia, kredensial, atau data pengguna ke laporan yang dibawa keluar. Jika diperlukan bukti portofolio, mintalah izin dan gunakan versi demonstrasi atau proyek latihan.",
         ],
       },
       {
-        heading: "Tugas apa yang menanti setelah HTML dan CSS dikuasai?",
+        heading: "Bagaimana menyiapkan portofolio dan surat pengajuan PKL RPL?",
         body: [
-          "Setelah HTML dan CSS dikuasai, tugas anak magang web development naik ke JavaScript untuk interaksi, Git untuk kerja tim, dan perbaikan bug.",
-          "Tahap menengah adalah saat peserta mulai membuat halaman yang bereaksi terhadap pengguna. Di sini tugas tidak lagi sekadar menata tampilan, tetapi juga memastikan fitur berjalan benar dan kodenya bisa dikerjakan bersama orang lain.",
+          "Portofolio RPL tidak harus berisi aplikasi besar. Dua atau tiga proyek kecil yang dapat dijelaskan dengan baik sering lebih berguna daripada daftar teknologi yang tidak pernah dipakai. Contohnya situs profil, aplikasi pencatatan sederhana, desain antarmuka, atau proyek basis data latihan. Sertakan tujuan, fitur, teknologi, peran pribadi, dan tangkapan layar yang tidak mengandung data sensitif.",
+          "Surat pengajuan perlu menjelaskan identitas siswa, asal sekolah, jurusan, kelas, periode PKL, durasi, dan kontak sekolah. Lampirkan dokumen sesuai arahan perusahaan. Dalam pesan pengantar, sebutkan alasan memilih bidang perusahaan dan kompetensi yang ingin dipelajari secara singkat. Hindari klaim berlebihan tentang kemampuan yang belum dikuasai.",
+          "Gunakan kanal resmi perusahaan seperti email, formulir karier, atau kontak yang tercantum di situs. Jika perusahaan meminta wawancara singkat, siapkan penjelasan proyek dan kesediaan belajar. Simpan salinan dokumen serta jawaban perusahaan. Jangan mengirim data pribadi yang tidak relevan atau membayar biaya yang tidak jelas tanpa verifikasi dan persetujuan sekolah.",
         ],
       },
       {
-        heading: "Apa saja latihan JavaScript untuk peserta magang?",
+        heading: "Bagaimana memastikan pengalaman PKL tetap sesuai kompetensi RPL?",
         body: [
-          "Latihan JavaScript untuk peserta magang biasanya berupa menu navigasi yang bisa dibuka di ponsel, validasi formulir kontak, penggeser gambar, filter daftar, dan pengambilan data sederhana dari sebuah API. Setiap latihan kecil melatih cara berpikir logis, yaitu memecah masalah menjadi langkah-langkah yang bisa diuji.",
-          "Peserta tidak dituntut menguasai semua kerangka kerja. Pada tahap magang, kemampuan menulis JavaScript murni yang jelas dan mudah dibaca lebih berguna daripada mengenal banyak pustaka secara dangkal.",
+          "Sebelum mulai, minta gambaran rencana tugas dan pembimbing. Rencana tersebut tidak harus kaku karena kebutuhan proyek dapat berubah, tetapi harus menunjukkan hubungan antara pekerjaan dan kompetensi RPL. Misalnya, dokumentasi kebutuhan, pembuatan antarmuka, pengujian aplikasi, pemeliharaan situs, atau dukungan sistem perangkat lunak.",
+          "Selama pelaksanaan, bandingkan pekerjaan aktual dengan tujuan belajar. Tugas pendukung seperti rapat, input data uji, dan dokumentasi dapat menjadi bagian wajar dari alur pengembangan. Namun, jika seluruh waktu digunakan untuk pekerjaan yang tidak berhubungan, diskusikan dengan pembimbing secara sopan dan mintalah tugas tambahan yang relevan.",
+          "Panduan PKL Direktorat Jenderal Pendidikan Vokasi edisi revisi 2024 menekankan perencanaan, pelaksanaan, dan evaluasi PKL sebagai pembelajaran. Karena itu, koordinasi sekolah dan tempat kerja penting. Siswa dapat membawa catatan perkembangan saat konsultasi sehingga guru memiliki dasar untuk membantu menyelesaikan kendala penempatan.",
         ],
-      },
-      {
-        heading: "Mengapa Git dan GitHub menjadi tugas penting?",
-        body: [
-          "Git adalah sistem pencatat versi kode yang menjadi standar kerja tim pengembang website. Dengan Git, peserta bisa menyimpan riwayat perubahan, membuat cabang untuk fitur baru, dan menggabungkan pekerjaan tanpa menimpa hasil rekan lain.",
-          "Tugas Git di tingkat magang biasanya berupa membuat repositori, melakukan commit dengan pesan yang jelas, membuka pull request, dan menyelesaikan konflik sederhana. Kebiasaan ini membuat hasil kerja peserta tercatat rapi dan mudah ditunjukkan sebagai portofolio.",
-        ],
-      },
-      {
-        heading: "Bagaimana peserta menangani bug dan revisi?",
-        body: [
-          "Perbaikan bug dan revisi adalah bagian nyata dari pekerjaan pengembang website. Peserta diminta membaca laporan masalah, mereproduksinya, mencari penyebab lewat developer tools, lalu memperbaikinya dan menguji ulang di beberapa ukuran layar.",
-          "Tugas ini melatih ketelitian dan komunikasi, sebab peserta perlu menjelaskan apa yang diubah dan mengapa kepada mentor atau rekan satu tim.",
-        ],
-      },
-      {
-        heading: "Apakah magang WordPress termasuk tugas web development?",
-        body: [
-          "Magang WordPress termasuk tugas web development karena peserta membangun, menyesuaikan, dan merawat website nyata memakai CMS yang digunakan 59,1 persen website dengan CMS dikenal.",
-          "W3Techs mencatat WordPress dipakai oleh 59,1 persen dari seluruh website yang sistem manajemen kontennya diketahui, per 24 Juli 2026. Laporan Search Engine Journal yang mengutip W3Techs pada 23 November 2026 menyebut WordPress berada di 38,4 persen dari semua website, turun dari 43,2 persen setahun sebelumnya. Pangsanya memang menyusut, tetapi WordPress tetap menjadi sistem pembuat website yang paling banyak dijumpai.",
-          "Karena itulah banyak peserta magang web development menerima tugas WordPress. Tugasnya meliputi memasang dan mengatur WordPress, memilih tema, menyusun halaman dengan page builder, memasang plugin yang dibutuhkan, mengelola konten, dan melakukan pemeliharaan rutin. Bagi siswa yang ingin mendalami topik ini,<a href=\"/blog/magang-wordpress-untuk-pemula\">artikel magang WordPress untuk pemula</a> membahas tugasnya lebih rinci.",
-          "Magang WordPress tidak menggantikan belajar kode. Peserta yang paham HTML, CSS, dan sedikit PHP atau JavaScript biasanya lebih cepat memecahkan masalah tampilan dan fungsi yang tidak bisa diselesaikan hanya dengan pengaturan di dasbor.",
-        ],
-      },
-      {
-        heading: "Bagaimana proyek website nyata dikerjakan oleh anak magang?",
-        body: [
-          "Proyek website nyata pada umumnya berjalan dari pemahaman kebutuhan, rancangan halaman, pembuatan, pengujian, hingga serah terima, dan peserta magang terlibat sesuai kemampuannya.",
-          "PixxelPro Digital menjalankan program magang yang bertujuan memberi peserta pengalaman mengerjakan proyek digital nyata sekaligus membangun portofolio. Sebagai penyedia jasa pembuatan website, PixxelPro Digital menempatkan pembuatan website sebagai salah satu bidang kerjanya, sehingga peserta dapat belajar dari alur kerja yang sesungguhnya. Tugas yang tepat tetap ditentukan saat pelaksanaan, sesuai kesepakatan dan kebutuhan proyek yang berjalan.",
-        ],
-      },
-      {
-        heading: "Bagaimana alur proyek website dari brief sampai serah terima?",
-        body: [
-          "Alur proyek website umumnya terdiri dari lima tahap. Tahap pertama adalah memahami brief, yaitu tujuan website, target pengunjung, dan halaman yang dibutuhkan. Tahap kedua adalah menyusun rancangan atau wireframe halaman. Tahap ketiga adalah membangun halaman dengan kode atau WordPress. Tahap keempat adalah pengujian di berbagai perangkat dan browser. Tahap kelima adalah revisi dan serah terima.",
-          "Peserta magang pemula biasanya mulai dari bagian yang risikonya rendah, misalnya membangun satu halaman atau satu komponen, lalu mengambil tanggung jawab yang lebih besar seiring meningkatnya kemampuan.",
-        ],
-      },
-      {
-        heading: "Bagaimana peserta dari jurusan berbeda berkolaborasi?",
-        body: [
-          "Proyek website jarang dikerjakan satu orang. Peserta jurusan Rekayasa Perangkat Lunak lazim menangani kode dan fungsi. Peserta Multimedia dan Desain Komunikasi Visual menyiapkan aset visual serta rancangan tampilan. Peserta Bisnis Digital dapat membantu menyusun konten, struktur halaman, dan kebutuhan SEO. Peserta Teknik Komputer dan Jaringan dapat belajar tentang domain, hosting, dan keamanan dasar website.",
-          "Kolaborasi lintas jurusan ini membuat peserta memahami bahwa website yang baik lahir dari kerja sama, bukan hanya dari kode yang benar.",
-        ],
-      },
-      {
-        heading: "Kesalahan apa yang sering terjadi pada anak magang web development?",
-        body: [
-          "Kesalahan umum anak magang web development meliputi melewati dasar, menyalin kode tanpa paham, mengabaikan tampilan ponsel, tidak memakai Git, dan enggan bertanya kepada mentor.",
-          "Kesalahan pertama adalah melompat ke kerangka kerja populer sebelum paham HTML, CSS, dan JavaScript murni. Akibatnya, ketika kode bermasalah, peserta tidak tahu bagian mana yang harus diperiksa.",
-          "Kesalahan kedua adalah menyalin kode dari internet tanpa memahami cara kerjanya. Kode salinan sering membawa gaya atau fungsi yang bentrok dengan bagian lain, dan peserta kesulitan memperbaikinya ketika mentor bertanya alasan sebuah baris ditulis.",
-          "Kesalahan ketiga adalah menguji website hanya di layar laptop. Sebagian besar pengunjung membuka website lewat ponsel, sehingga tampilan di layar kecil harus selalu diperiksa. Kesalahan lain yang sering muncul adalah tidak memakai Git sehingga riwayat pekerjaan hilang, serta ragu bertanya sehingga masalah kecil membengkak menjadi keterlambatan.",
-          "Peserta yang terbiasa mencatat kendala harian, mencoba memecahkannya terlebih dahulu, lalu bertanya dengan menyertakan hasil percobaannya biasanya berkembang jauh lebih cepat.",
-        ],
-      },
-      {
-        heading: "Bagaimana mempersiapkan diri sebelum magang web development?",
-        body: [
-          "Persiapan sebelum magang web development yang efektif adalah berlatih membuat tiga halaman sederhana, menyiapkan akun GitHub, dan terbiasa membaca dokumentasi resmi.",
-          "Persiapan tidak harus rumit. Peserta cukup menyiapkan laptop dengan editor kode, membuat akun GitHub, dan menyelesaikan beberapa latihan kecil, seperti halaman profil, halaman layanan, dan halaman kontak dengan formulir. Tiga halaman itu sudah cukup untuk menunjukkan pemahaman dasar kepada mentor.",
-          "Stack Overflow Developer Survey 2025 mencatat dokumentasi teknis sebagai sumber belajar coding yang paling banyak dipakai, yaitu 68 persen responden. Kebiasaan membaca dokumentasi resmi seperti MDN Web Docs akan sangat membantu peserta mandiri dalam mencari jawaban.",
-          "Peserta juga sebaiknya mencoba memasang WordPress di komputer sendiri, menyiapkan daftar pertanyaan untuk mentor, dan menetapkan target belajar mingguan. Sikap proaktif dan rajin bertanya sering dinilai sama pentingnya dengan kemampuan teknis.",
-        ],
-      },
-      {
-        heading: "Bagaimana hasil magang diubah menjadi portofolio website?",
-        body: [
-          "Hasil magang web development diubah menjadi portofolio dengan memilih proyek terbaik, menuliskan masalah dan solusinya, lalu menampilkannya lewat repositori GitHub atau website pribadi.",
-          "Portofolio yang kuat memuat tiga hal, yaitu tautan atau tangkapan layar hasil kerja, penjelasan peran peserta, dan teknologi yang dipakai. Cerita singkat tentang masalah yang dipecahkan membuat portofolio jauh lebih meyakinkan daripada sekadar daftar proyek.",
-          "Hasil kerja untuk klien perlu ditampilkan dengan izin dan tanpa membuka data rahasia. Pembahasan lengkap tentang jenis proyek, cara mendokumentasikannya, dan etika penayangannya ada pada artikel<a href=\"/blog/proyek-website-untuk-portofolio\">proyek website untuk portofolio anak magang</a>.",
-        ],
-      },
-      {
-        heading: "Siapa yang cocok magang di PixxelPro Digital dan bagaimana cara mendaftar?",
-        body: [
-          "PixxelPro Digital di Malang menerima peserta magang siswa SMK dan mahasiswa dari Bisnis Digital, RPL, Multimedia, DKV, dan TKJ, termasuk peserta dari luar kota.",
-          "PixxelPro Digital bergerak di bidang layanan digital profesional, meliputi digital marketing, jasa pembuatan website, SEO, social media marketing, branding online, copywriting, dan jurnalistik. Perusahaan ini sekaligus menjadi wadah pengembangan keterampilan dan pengalaman kerja bagi siswa SMK dan mahasiswa.",
-          "Program magang bertujuan memberi pengalaman kerja nyata, mengembangkan keterampilan sesuai jurusan, membangun portofolio, dan meningkatkan kesiapan menghadapi dunia kerja. Sistem pelaksanaannya mengikuti kesepakatan, dan peserta dari luar Malang Raya juga terbuka untuk bergabung.",
-          "Siswa atau mahasiswa yang tertarik dapat mengenal program lebih jauh melalui<a href=\"/\">situs resmi PixxelPro Digital</a> dan menghubungi tim untuk membahas jurusan, jadwal, serta bidang yang diminati. Bagi sekolah dan kampus yang mencari mitra magang, jalur komunikasi yang sama dapat dipakai untuk berdiskusi.",
+        bodyAfter: [
+          "Untuk membandingkan antara jurusan RPL dan TKJ secara menyeluruh, baca panduan utama <a href=\"/blog/tempat-pkl-jurusan-rpl-tkj-malang\">Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih</a>.",
         ],
       },
     ],
-    conclusion: "Tugas anak magang web development berkembang dari HTML dan CSS dasar menuju proyek website nyata, dan hasilnya paling bernilai bila didokumentasikan sebagai portofolio.",
-    conclusionClosing: "Ringkasnya, mulailah dari HTML dan CSS, lanjutkan ke JavaScript dan Git, kenali WordPress, lalu ambil bagian dalam proyek website nyata. Catat setiap pekerjaan, rajin bertanya, dan simpan hasil terbaik untuk portofolio. Bagi siswa SMK dan mahasiswa yang ingin merasakan proyek digital nyata, PixxelPro Digital di Malang membuka program magang sesuai kesepakatan. Kunjungi<a href=\"/\">situs resmi PixxelPro Digital</a> untuk mengenal program dan menghubungi tim. Topik lanjutan tersedia pada artikel<a href=\"/blog/kegiatan-pkl-web-development\">kegiatan PKL web development untuk siswa SMK jurusan RPL</a>.",
+    conclusion: "Siswa RPL perlu memilih tempat PKL yang menyediakan aktivitas perangkat lunak dan pembimbing, kemudian mengajukan diri dengan dokumen yang lengkap. Portofolio sederhana, komunikasi yang jelas, dan logbook yang rapi akan membantu proses belajar serta evaluasi.",
+    conclusionClosing: "Periksa kembali kesesuaian tugas selama PKL berlangsung. Bila pekerjaan menyimpang dari tujuan pembelajaran, komunikasikan secara sopan dengan pembimbing perusahaan dan guru sekolah.",
     faqs: [
       {
-        question: "Apakah anak magang web development harus sudah jago coding?",
-        answer: "Tidak harus. Peserta magang web development cukup memahami dasar HTML dan CSS serta mau belajar. Mentor biasanya menyesuaikan tugas dengan kemampuan awal, lalu meningkatkan tingkat kesulitannya secara bertahap.",
+        question: "Apakah siswa RPL harus bisa coding sebelum PKL?",
+        answer: "Dasar pemrograman membantu, tetapi PKL juga menjadi kesempatan belajar. Siswa sebaiknya menguasai konsep dasar sesuai pembelajaran sekolah dan jujur mengenai tingkat kemampuannya.",
       },
       {
-        question: "Apa yang dikerjakan anak magang programmer setiap hari?",
-        answer: "Aktivitas harian anak magang programmer umumnya meliputi mengerjakan tugas halaman atau fitur, memperbaiki bug, memperbarui kode di Git, berdiskusi dengan mentor, dan mencatat kemajuan. Isi pastinya bergantung pada proyek yang sedang berjalan.",
+        question: "Apakah agensi pembuat website cocok untuk RPL?",
+        answer: "Dapat cocok jika siswa mendapat tugas yang berhubungan dengan pembuatan, pengujian, pemeliharaan, atau dokumentasi situs dan memiliki pembimbing.",
       },
       {
-        question: "Apakah magang WordPress cukup untuk bekerja sebagai web developer?",
-        answer: "Magang WordPress adalah bekal yang baik, tetapi lebih kuat bila dipadukan dengan pemahaman HTML, CSS, dan JavaScript. Kombinasi keduanya membuat peserta mampu menangani pekerjaan berbasis CMS maupun kode manual.",
-      },
-      {
-        question: "Proyek website apa yang cocok untuk portofolio pemula?",
-        answer: "Proyek yang cocok untuk pemula antara lain website profil pribadi, halaman pendaratan untuk usaha kecil, blog sederhana, dan fitur interaktif kecil berbasis JavaScript. Proyek dengan penjelasan yang jelas lebih bernilai daripada proyek besar yang tidak terdokumentasi.",
-      },
-      {
-        question: "Apakah PixxelPro Digital menerima peserta magang dari luar kota?",
-        answer: "Ya. PixxelPro Digital menerima peserta magang dari wilayah Malang Raya dan juga terbuka bagi peserta dari luar kota. Teknis pelaksanaannya dibahas dan disepakati bersama tim.",
-      },
-      {
-        question: "Jurusan apa saja yang bisa mengikuti magang di PixxelPro Digital?",
-        answer: "Program magang PixxelPro Digital terutama menerima peserta dari jurusan Bisnis Digital, Rekayasa Perangkat Lunak, Multimedia, Desain Komunikasi Visual, dan Teknik Komputer dan Jaringan.",
+        question: "Apakah portofolio wajib dikirim?",
+        answer: "Tidak selalu. Ikuti persyaratan perusahaan dan sekolah. Meski tidak diminta, portofolio ringkas dapat membantu menjelaskan pengalaman belajar.",
       },
     ],
     ctaBox: {
-      badge: "🚀 Daftar Magang Web Development",
-      title: "Siap Belajar Web Development Langsung dari Proyek Nyata?",
-      desc: "Gabung program magang di PixxelPro Digital Malang. Belajar HTML, CSS, JavaScript, WordPress, dan kerjakan proyek website nyata di bawah bimbingan mentor.",
-      btnLabel: "Hubungi via WhatsApp",
-      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20web%20development%20dan%20ingin%20konsultasi.",
+      badge: "🚀 Daftar PKL RPL Malang",
+      title: "Siap Mengajukan PKL Jurusan RPL di Malang?",
+      desc: "Diskusikan kesiapan portofolio dan peluang penempatan PKL web development bersama mentor di PixxelPro Digital Malang.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20RPL%20dan%20ingin%20konsultasi%20program%20PKL%20di%20Malang.",
     },
   },
 
-  // post-47: magang-pixxelpro-digital-wfh-wfo (Pillar, 30 November 2026)
+  // post-50: tempat-pkl-jurusan-rpl-tkj-malang (Pillar, 30 November 2026)
   {
-    id: "post-47",
-    slug: "magang-pixxelpro-digital-wfh-wfo",
-    title: "Magang di PixxelPro Digital Bisa WFH atau WFO? Ini Sistemnya",
-    metaTitle: "Magang di PixxelPro Digital: WFH atau WFO? Ini Sistemnya",
-    excerpt: "Cari tahu sistem magang PixxelPro Digital yang fleksibel WFH atau WFO sesuai tugas dan kesepakatan. Kenali prosesnya sebelum mendaftar.",
+    id: "post-50",
+    slug: "tempat-pkl-jurusan-rpl-tkj-malang",
+    title: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
+    metaTitle: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
+    excerpt: "Temukan panduan memilih tempat PKL jurusan RPL dan TKJ di Malang, jenis perusahaan, persiapan, dan tips pengajuan. Siapkan pilihan PKL yang tepat.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
     date: "30 November 2026",
-    isoDate: "2026-11-30T15:00:00+07:00",
-    readTime: "13 menit baca",
+    isoDate: "2026-11-30T19:00:00+07:00",
+    readTime: "15 menit baca",
     featured: true,
-    image: "/images/blog/magang-wfh-pixxelpro-peserta-magang-mengikuti-meeting-online.webp",
-    imageAlt: "Peserta magang PixxelPro Digital mengikuti meeting online dari rumah dengan laptop di meja kerja yang rapi",
+    image: "/images/blog/code-generated-file-pixxelpro-exterior-malang.webp",
+    imageAlt: "Tampak depan lokasi tempat PKL jurusan RPL dan TKJ di Kota Malang",
     secondImage: {
-      src: "/images/blog/magang-wfo-pixxelpro-bimbingan-dan-diskusi-bersama-mentor-di-kantor.webp",
-      alt: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang",
-      caption: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang.",
+      src: "/images/blog/code-generated-file-pixxelpro-building-it-lab.webp",
+      alt: "Ruang praktik teknologi informasi dan komputer untuk siswa PKL jurusan RPL dan TKJ di Malang",
+      caption: "Lingkungan kerja dan fasilitas praktik IT yang menunjang kegiatan PKL siswa RPL dan TKJ.",
     },
     readAlso: {
-      title: "Perbedaan Magang, PKL, dan Internship Beserta Tujuannya",
-      slug: "perbedaan-magang-pkl-internship",
+      title: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
+      slug: "tempat-pkl-rpl-malang",
     },
     author: {
       name: "Tim Edukasi PixxelPro Digital",
       role: "Pusat Pengembangan Magang & Edukasi",
     },
     tags: [
-      "magang PixxelPro Digital WFH atau WFO",
-      "magang WFH",
-      "magang WFO",
-      "magang hybrid Malang",
-      "sistem magang PixxelPro Digital",
+      "tempat PKL jurusan RPL dan TKJ di Malang",
+      "tempat PKL RPL di Malang",
+      "tempat PKL TKJ di Malang",
+      "PKL SMK Malang",
+      "Rekayasa Perangkat Lunak",
+      "Teknik Komputer dan Jaringan",
       "PixxelPro Digital",
     ],
-    intro: "Magang PixxelPro Digital dapat dilakukan dengan sistem WFH atau WFO sesuai kesepakatan dan jenis tugas, sementara peserta tetap dibimbing mentor serta mengikuti ketentuan program.",
+    intro: "Tempat PKL jurusan RPL dan TKJ di Malang perlu dipilih berdasarkan kesesuaian kompetensi, pembimbing, jenis pekerjaan, keselamatan, dan persetujuan sekolah. Siswa RPL idealnya belajar pengembangan perangkat lunak, sedangkan siswa TKJ berfokus pada jaringan dan infrastruktur teknologi.",
     sections: [
       {
         heading: "Ringkasan Inti",
         body: [
         ],
         list: [
-          "WFH atau WFO disesuaikan dengan tugas dan kesepakatan.",
-          "Peserta tetap mendapatkan bimbingan mentor.",
-          "Koordinasi, laporan, dan penyelesaian tugas tetap wajib.",
-          "Hari Minggu merupakan hari libur dalam informasi program.",
-          "Peserta luar Malang dapat membahas opsi WFH.",
+          "Pilih tempat berdasarkan tugas yang relevan dengan kompetensi RPL atau TKJ, bukan hanya nama perusahaan.",
+          "Konfirmasi kuota, periode, pembimbing, jam kerja, dan dokumen langsung kepada perusahaan serta sekolah.",
+          "RPL berfokus pada perangkat lunak; TKJ berfokus pada jaringan, perangkat, dan infrastruktur.",
+          "Jaga keamanan data, patuhi prosedur kerja, dan dokumentasikan kegiatan dalam logbook.",
         ],
       },
       {
-        heading: "Apakah magang di PixxelPro Digital bisa dilakukan WFH atau WFO?",
+        heading: "Apa yang dimaksud tempat PKL jurusan RPL dan TKJ di Malang?",
         body: [
-          "Magang PixxelPro Digital dapat dijalankan dengan sistem WFH atau WFO, sesuai kesepakatan peserta dan pihak program serta kebutuhan tugas. Peserta tidak harus menganggap satu sistem berlaku untuk semua pekerjaan. Pengaturan dibuat dengan mempertimbangkan aktivitas yang perlu dilakukan, koordinasi, dan arahan mentor.",
-          "Peserta dapat menjalankan pekerjaan dari rumah ketika tugas memungkinkan dikerjakan secara online. Sebaliknya, pekerjaan atau aktivitas yang membutuhkan kehadiran dan koordinasi langsung dapat dijadwalkan secara WFO. Dengan sistem yang fleksibel, peserta tetap memiliki tanggung jawab untuk mengikuti arahan, menyelesaikan tugas, dan menjaga komunikasi.",
+          "Tempat PKL jurusan RPL dan TKJ di Malang adalah perusahaan, instansi, unit teknologi informasi, atau organisasi yang menyediakan lingkungan kerja untuk siswa mempraktikkan kompetensi sesuai program keahlian. RPL berfokus pada pengembangan perangkat lunak, sedangkan TKJ berfokus pada jaringan komputer, perangkat, dan dukungan infrastruktur. Tempat yang tepat bukan sekadar lokasi untuk memenuhi kewajiban sekolah, melainkan lingkungan belajar yang memberi tugas terarah, pembimbing, serta kesempatan memahami standar kerja.",
+          "Praktik Kerja Lapangan merupakan bagian pembelajaran vokasi yang menghubungkan materi sekolah dengan proses kerja nyata. Panduan PKL Direktorat Jenderal Pendidikan Vokasi edisi revisi 2024 menempatkan PKL sebagai mata pelajaran dalam implementasi Kurikulum Merdeka. Artinya, kegiatan perlu direncanakan, dilaksanakan, dibimbing, dan dievaluasi sebagai proses pembelajaran, bukan hanya kehadiran siswa di tempat usaha.",
+          "Di Malang, pilihan tempat dapat berasal dari software house, agensi digital, penyedia layanan internet, perusahaan integrasi jaringan, toko komputer dengan layanan teknis, unit IT kampus, instansi pemerintah, hingga bagian teknologi perusahaan non-IT. Kesesuaian tugas jauh lebih penting daripada label atau ukuran perusahaan. Siswa perlu memastikan kegiatan harian benar-benar berhubungan dengan kompetensi jurusan dan disetujui pihak sekolah.",
         ],
       },
       {
-        heading: "Apa perbedaan WFH dan WFO dalam program magang?",
+        heading: "Mengapa Malang menjadi wilayah yang relevan untuk mencari tempat PKL?",
         body: [
-          "WFH adalah Work From Home, yaitu menjalankan pekerjaan dari rumah atau lokasi pribadi yang disepakati. WFO adalah Work From Office, yaitu menjalankan aktivitas kerja dengan hadir di kantor.",
-          "Dalam praktik magang digital agency, WFH dapat digunakan untuk pekerjaan yang membutuhkan laptop, akses internet, dan koordinasi digital, seperti membuat konten, mengolah materi, riset, atau menyelesaikan tugas online. WFO dapat lebih sesuai untuk aktivitas yang memerlukan diskusi langsung, pendampingan, briefing, atau kegiatan tertentu di kantor.",
-          "Kedua sistem tetap mengutamakan target dan proses belajar. Lokasi kerja bukan satu-satunya ukuran produktivitas. Peserta perlu memahami instruksi, mengelola waktu, menyampaikan progres, dan mengumpulkan hasil sesuai ketentuan.",
+          "Kota Malang memiliki ekosistem pendidikan dan usaha yang beragam sehingga siswa dapat menelusuri beberapa jenis lingkungan kerja teknologi. Data BPS Kota Malang dalam publikasi Kota Malang Dalam Angka 2025 mencatat 51 SMK pada tahun ajaran 2024/2025, terdiri dari 13 SMK negeri dan 38 SMK swasta. Angka tersebut menggambarkan besarnya ekosistem pendidikan vokasi setempat, tetapi tidak berarti seluruh sekolah atau perusahaan membuka kuota PKL setiap waktu.",
+          "Publikasi BPS yang sama mencatat 34.118 murid SMK pada 2024/2025. Data ini dapat menjadi konteks mengapa persiapan PKL dan komunikasi lebih awal penting: siswa perlu bersaing memperoleh tempat yang sesuai, sementara kapasitas pembimbing di setiap perusahaan berbeda. Angka tersebut adalah jumlah murid SMK secara keseluruhan, bukan jumlah siswa RPL atau TKJ yang sedang mencari tempat magang.",
+          "Area Lowokwaru, Klojen, Blimbing, Sukun, dan Kedungkandang dapat dipakai sebagai titik awal pemetaan karena semuanya merupakan kecamatan di Kota Malang yang memiliki satuan pendidikan SMK. Jangan menyimpulkan bahwa konsentrasi perusahaan teknologi tertentu pasti berada di satu kecamatan tanpa verifikasi. Periksa alamat kantor, akses transportasi, jam kerja, dan apakah kegiatan dapat dilakukan secara konsisten selama masa PKL.",
         ],
       },
       {
-        heading: "Bagaimana sistem magang PixxelPro Digital ditentukan?",
+        heading: "Jenis tempat PKL apa yang cocok untuk siswa RPL?",
         body: [
-          "Sistem magang PixxelPro Digital disesuaikan dengan jenis tugas, kebutuhan kegiatan, kesiapan peserta, dan kesepakatan bersama. Karena itu, jadwal WFH dan WFO dapat berbeda sesuai pekerjaan yang dijalankan.",
-          "Saat tugas memungkinkan dikerjakan jarak jauh, peserta dapat menjalankan WFH. Apabila tugas memerlukan kehadiran, diskusi langsung, atau kegiatan kantor, WFO dapat menjadi pilihan. Peserta sebaiknya membahas pengaturan ini sejak awal agar memahami jadwal dan ekspektasi.",
-          "Kesepakatan sistem kerja perlu mencakup cara menerima tugas, waktu koordinasi, media komunikasi, bentuk laporan, serta bagaimana peserta mengabarkan kendala. Hal tersebut membantu kegiatan magang berjalan lebih tertib tanpa salah memahami fleksibilitas sebagai kebebasan untuk tidak berkomunikasi.",
+          "Siswa Rekayasa Perangkat Lunak sebaiknya mencari tempat yang mengerjakan proses pembuatan, pengujian, pemeliharaan, atau pengelolaan aplikasi. Contohnya adalah software house, tim pengembang internal perusahaan, agensi web, penyedia solusi digital, dan unit IT yang memiliki aplikasi operasional. Lingkungan seperti ini memungkinkan siswa melihat alur kebutuhan pengguna, perancangan, implementasi, pengujian, dokumentasi, dan perbaikan.",
+          "Tugas yang relevan dapat berupa membantu membuat halaman web, memperbaiki tampilan antarmuka, menguji formulir, memasukkan data uji, menyusun dokumentasi, memeriksa bug sederhana, atau membantu pemeliharaan konten aplikasi. Pemberian akses kode, basis data, server, maupun data pelanggan harus mengikuti izin dan kebijakan keamanan perusahaan. Siswa tidak boleh mengakses sistem produksi atau data pribadi tanpa otorisasi dan pengawasan.",
+          "Tempat yang hanya meminta siswa mengetik dokumen atau melakukan pekerjaan administrasi sepanjang periode PKL belum tentu memberi pengalaman RPL yang memadai. Tugas administrasi sesekali masih wajar, tetapi program utama perlu memiliki hubungan jelas dengan pengembangan perangkat lunak. Sebelum menerima tawaran, mintalah gambaran proyek, perangkat yang digunakan, jenis tugas pemula, dan siapa yang akan memberi umpan balik.",
+        ],
+        bodyAfter: [
+          "Pembahasan kriteria perusahaan khusus jurusan ini dapat dibaca di panduan <a href=\"/blog/tempat-pkl-rpl-malang\">Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya</a>.",
         ],
       },
       {
-        heading: "Apa saja tugas magang digital agency yang memungkinkan WFH?",
+        heading: "Jenis tempat PKL apa yang cocok untuk siswa TKJ?",
         body: [
-          "Tugas digital agency yang berbasis perangkat dan internet umumnya dapat dikerjakan dari jarak jauh, selama instruksi, akses kerja, dan proses review tersedia.",
-          "Contoh pekerjaan yang memungkinkan WFH antara lain menyusun ide konten, membuat kalender konten, menulis caption, melakukan riset topik, menyiapkan materi desain, mengedit video, mempelajari optimasi digital, serta membuat laporan tugas. Penugasan aktual tetap bergantung pada bidang, tingkat kemampuan, dan kebutuhan mentor.",
-          "Peserta perlu memastikan file tersimpan dengan rapi, menggunakan format yang diminta, dan memberikan kabar ketika tugas selesai atau membutuhkan bantuan. Bekerja dari rumah juga membutuhkan ruang kerja yang cukup nyaman, koneksi internet yang memadai, serta pengelolaan waktu.",
+          "Siswa Teknik Komputer dan Jaringan sebaiknya memilih tempat yang menangani komputer, jaringan lokal, konektivitas, perangkat, server, atau dukungan teknis. Contohnya penyedia jasa instalasi jaringan, perusahaan internet, tim IT kantor, pusat layanan komputer, integrator perangkat jaringan, dan unit infrastruktur teknologi di lembaga pendidikan. Kecocokan ditentukan oleh aktivitas yang benar-benar dapat diamati dan dipraktikkan secara aman.",
+          "Kegiatan yang dapat dipelajari antara lain inventarisasi perangkat, pemeriksaan kabel, crimping kabel jaringan, pengujian konektivitas, konfigurasi dasar perangkat dalam lingkungan latihan, pencatatan tiket bantuan, instalasi sistem operasi sesuai instruksi, serta dokumentasi topologi. Pekerjaan yang menyentuh router aktif, firewall, server, atau jaringan produksi harus dilakukan dengan izin dan pendampingan. Kesalahan konfigurasi dapat mengganggu layanan pengguna.",
+          "Tempat PKL TKJ tidak harus perusahaan yang menjual produk jaringan. Bagian IT di sekolah, kantor, rumah sakit, hotel, atau organisasi lain dapat relevan jika memiliki personel teknis dan aktivitas infrastruktur yang nyata. Pastikan perusahaan bersedia menjelaskan prosedur keselamatan kerja, batas akses, dan standar penanganan perangkat sebelum siswa ditempatkan.",
+        ],
+        bodyAfter: [
+          "Pelajari juga informasi seputar <a href=\"/blog/tempat-pkl-jurusan-tkj-malang\">tempat PKL jurusan TKJ di Malang</a> untuk memetakan peluang praktik jaringan yang relevan.",
         ],
       },
       {
-        heading: "Kapan peserta magang perlu menjalankan WFO?",
+        heading: "Bagaimana cara menilai perusahaan sebelum mengajukan PKL?",
         body: [
-          "WFO dapat diperlukan ketika aktivitas lebih efektif dilakukan dengan kehadiran langsung, misalnya briefing, diskusi, praktik, atau koordinasi yang ditentukan program.",
-          "Kehadiran di kantor dapat membantu peserta memahami alur kerja, berinteraksi dengan tim, memperoleh arahan, dan menerima feedback secara langsung. WFO juga dapat menjadi pilihan untuk aktivitas yang memang membutuhkan fasilitas atau proses tatap muka.",
-          "Peserta sebaiknya tidak menentukan WFO atau WFH secara sepihak. Jadwal perlu disesuaikan melalui komunikasi dengan pihak program atau mentor agar kegiatan berjalan sesuai kebutuhan.",
+          "Penilaian tempat PKL sebaiknya memakai beberapa kriteria yang dapat diperiksa, bukan hanya popularitas nama perusahaan. Periksa kesesuaian tugas dengan jurusan, ketersediaan pembimbing, kejelasan jam kerja, lokasi, prosedur keselamatan, aturan penggunaan perangkat, serta kesediaan menerima dokumen resmi dari sekolah. Siswa juga perlu memahami apakah perusahaan menerima peserta PKL pada periode yang dibutuhkan.",
+          "Mintalah informasi tertulis mengenai tugas yang mungkin diberikan, jam operasional, durasi, ketentuan pakaian, kebutuhan perangkat pribadi, dan mekanisme evaluasi. Jika perusahaan belum dapat memastikan kuota, jangan menganggap pengajuan sudah diterima. Catat nama narahubung dan tanggal tindak lanjut agar komunikasi tidak berulang atau membingungkan.",
+          "Perusahaan kecil dapat menjadi tempat belajar yang baik jika pembimbing tersedia dan tugasnya sesuai. Sebaliknya, perusahaan besar belum tentu cocok apabila siswa hanya ditempatkan pada pekerjaan yang tidak berhubungan dengan kompetensi. Gunakan pertanyaan praktis: apa yang akan dikerjakan siswa pada minggu pertama, siapa yang memeriksa hasilnya, dan bagaimana perkembangan kompetensi dicatat?",
         ],
       },
       {
-        heading: "Apakah peserta magang tetap dibimbing mentor saat WFH?",
+        heading: "Bagaimana langkah mencari dan mengajukan tempat PKL di Malang?",
         body: [
-          "Peserta tetap mendapatkan bimbingan mentor dalam program magang, termasuk ketika tugas dilakukan secara WFH, dengan koordinasi sesuai mekanisme yang disepakati.",
-          "Bimbingan dapat mencakup pemberian instruksi, penjelasan tugas, review hasil, feedback, dan arahan perbaikan. Peserta dapat menyampaikan pertanyaan melalui kanal komunikasi yang digunakan program serta melaporkan progres agar mentor mengetahui perkembangan pekerjaan.",
-          "Agar bimbingan efektif, peserta sebaiknya mengirim pertanyaan secara jelas, menyertakan konteks atau contoh hasil, dan tidak menunggu sampai tenggat ketika mengalami kendala. Proaktif berkomunikasi merupakan bagian dari pembelajaran profesional.",
+          "Mulailah dengan meminta ketentuan PKL dari koordinator sekolah, termasuk periode, format surat, batas wilayah, jumlah jam, kompetensi yang wajib dicapai, serta prosedur persetujuan tempat. Ketentuan sekolah menjadi acuan utama karena setiap program dapat memiliki aturan administrasi dan penilaian yang berbeda. Jangan menghubungi perusahaan sebelum mengetahui dokumen yang perlu disiapkan.",
+          "Buat daftar calon tempat berdasarkan bidang kerja, bukan sekadar hasil pencarian dengan kata kunci. Untuk RPL, gunakan istilah seperti pengembangan web, software house, aplikasi, QA, dan IT development. Untuk TKJ, telusuri istilah network support, ISP, teknisi komputer, infrastruktur IT, dan instalasi jaringan. Setelah itu, periksa situs resmi, alamat, portofolio, layanan, serta kanal kontak yang dapat diverifikasi.",
+          "Kirim pesan atau surat pengajuan yang ringkas, sopan, dan spesifik. Perkenalkan nama, sekolah, jurusan, kelas, periode PKL, durasi, serta lampiran surat pengantar dan CV jika diminta. Jelaskan kompetensi dasar yang dikuasai dan minat belajar. Jika tidak ada balasan, lakukan tindak lanjut secara wajar setelah beberapa hari kerja. Simpan bukti komunikasi dan tunggu konfirmasi tertulis sebelum menganggap penempatan pasti.",
         ],
       },
       {
-        heading: "Bagaimana koordinasi dan pelaporan tugas ketika WFH?",
+        heading: "Dokumen dan persiapan apa yang perlu disiapkan?",
         body: [
-          "Koordinasi WFH dilakukan dengan komunikasi yang teratur, pembaruan progres, dan penyampaian hasil sesuai format serta waktu yang disepakati.",
-          "Peserta dapat membiasakan diri mengonfirmasi tugas setelah menerima instruksi, mencatat deadline, mengirim progres ketika diperlukan, serta menyampaikan hasil melalui media yang ditentukan. Apabila mengalami hambatan, informasikan sejak awal dengan menjelaskan kendala dan upaya yang sudah dilakukan.",
-          "Pelaporan yang baik tidak harus panjang. Informasi inti meliputi tugas yang dikerjakan, status pekerjaan, hasil atau file, kendala, dan kebutuhan tindak lanjut. Kebiasaan tersebut membantu mentor memantau proses sekaligus melatih tanggung jawab peserta.",
+          "Dokumen umum yang sering diminta meliputi surat pengantar sekolah, identitas siswa, CV sederhana, portofolio, formulir perusahaan, dan informasi jadwal PKL. Daftar sebenarnya mengikuti kebijakan sekolah dan tempat penerima. Pastikan nama, nomor kontak, jurusan, tanggal, serta tanda tangan pada dokumen konsisten agar proses administrasi tidak tertunda.",
+          "Portofolio RPL dapat berisi proyek latihan seperti halaman web, aplikasi sederhana, desain antarmuka, dokumentasi API latihan, atau repositori kode yang aman untuk dibagikan. Portofolio TKJ dapat memuat diagram jaringan simulasi, dokumentasi praktik crimping, catatan troubleshooting laboratorium, atau konfigurasi perangkat virtual. Hindari mengunggah kata sandi, alamat IP internal, data pelanggan, maupun konfigurasi milik pihak lain.",
+          "Persiapan nonteknis sama pentingnya. Siswa perlu melatih komunikasi, ketepatan waktu, pencatatan pekerjaan, kemampuan bertanya, dan sikap menerima koreksi. Siapkan buku catatan atau format logbook sesuai arahan sekolah. Pahami pula cara melaporkan kendala, meminta izin, dan menjaga kerahasiaan informasi perusahaan.",
         ],
       },
       {
-        heading: "Apakah peserta dari luar Malang bisa mengikuti magang?",
+        heading: "Apa contoh kegiatan PKL RPL dan TKJ yang terukur?",
         body: [
-          "Peserta dari luar Malang dapat menanyakan opsi WFH karena sistem magang dapat disesuaikan melalui kesepakatan dan jenis tugas yang memungkinkan dikerjakan jarak jauh.",
-          "Bagi calon peserta yang tinggal di luar Malang, sistem WFH dapat menjadi pertimbangan untuk mengurangi kebutuhan perjalanan atau tempat tinggal sementara. Namun, jangan mengasumsikan seluruh kegiatan otomatis berlangsung online. Ada kemungkinan aktivitas tertentu memerlukan WFO sesuai kebutuhan program.",
-          "Sampaikan lokasi domisili, ketersediaan, dan kebutuhan sistem kerja saat berkomunikasi atau mendaftar. Mintalah penjelasan mengenai aktivitas yang dapat dilakukan dari rumah, kemungkinan agenda tatap muka, serta bentuk koordinasi. Kejelasan sejak awal membantu calon peserta menilai apakah program sesuai kondisi mereka.",
+          "Kegiatan PKL yang baik memiliki tujuan, hasil kerja, dan proses pemeriksaan. Pada RPL, tugas pemula dapat berupa membuat komponen antarmuka berdasarkan rancangan, menguji validasi formulir, mencatat bug, memperbarui dokumentasi, atau melakukan revisi kecil setelah mendapat persetujuan. Pembimbing dapat menilai ketelitian, kesesuaian hasil dengan kebutuhan, dan kemampuan menjelaskan perubahan.",
+          "Pada TKJ, tugas pemula dapat berupa memeriksa kondisi kabel, memberi label perangkat, memperbarui inventaris, mendokumentasikan topologi yang telah diizinkan, menguji konektivitas pada jaringan latihan, atau membantu instalasi perangkat di bawah pengawasan. Penilaian dapat mencakup ketepatan prosedur, kerapian dokumentasi, keselamatan, dan kemampuan menganalisis gangguan secara sistematis.",
+          "Logbook sebaiknya mencatat tanggal, tujuan pekerjaan, langkah yang dilakukan, perangkat atau aplikasi yang digunakan, hasil, kendala, dan arahan pembimbing. Hindari menuliskan informasi rahasia perusahaan. Catatan yang spesifik memudahkan guru dan pembimbing memahami perkembangan siswa serta membantu siswa menyusun laporan akhir berdasarkan pengalaman nyata.",
         ],
       },
       {
-        heading: "Apakah ada hari libur selama magang PixxelPro Digital?",
+        heading: "Kesalahan apa yang sering terjadi saat memilih tempat PKL?",
         body: [
-          "Dalam pengaturan program yang dijelaskan, hari Minggu merupakan hari libur; peserta tetap perlu mengikuti jadwal dan ketentuan program pada hari kerja.",
-          "Hari libur membantu peserta menjaga waktu istirahat dan mengatur keseimbangan aktivitas. Peserta dapat menggunakan waktu tersebut untuk beristirahat, menyusun rencana belajar pribadi, atau mempersiapkan tugas berikutnya tanpa menganggap hari libur sebagai jadwal kerja rutin.",
-          "Jika terdapat perubahan jadwal atau kebutuhan khusus, peserta sebaiknya mengonfirmasi kepada pihak program. Informasi jadwal resmi dan kesepakatan individu tetap menjadi acuan.",
+          "Kesalahan pertama adalah memilih tempat hanya karena dekat rumah atau terkenal, tanpa memeriksa tugas yang akan diberikan. Lokasi dan reputasi memang dapat dipertimbangkan, tetapi keduanya tidak menggantikan relevansi kompetensi. Siswa perlu memastikan terdapat pekerjaan yang sesuai jurusan dan seseorang yang bertanggung jawab membimbing.",
+          "Kesalahan kedua adalah menganggap semua perusahaan teknologi menerima siswa PKL. Perusahaan dapat memiliki keterbatasan ruang, proyek, kebijakan keamanan, atau kapasitas mentor. Informasi penerimaan harus dikonfirmasi langsung melalui kanal resmi. Artikel ini tidak menyatakan bahwa perusahaan tertentu sedang membuka lowongan PKL karena ketersediaan kuota berubah menurut periode.",
+          "Kesalahan ketiga adalah mengirim pengajuan massal tanpa personalisasi, tidak melampirkan dokumen yang diminta, atau tidak menindaklanjuti komunikasi. Kesalahan lain adalah menerima pekerjaan yang tidak aman atau meminta akses sistem tanpa izin. Jika tugas yang ditawarkan tidak sesuai, diskusikan dengan guru pembimbing sebelum menyetujui penempatan.",
         ],
       },
       {
-        heading: "Apa yang perlu disiapkan sebelum memilih sistem magang?",
+        heading: "Bagaimana membandingkan tempat PKL RPL dan TKJ?",
         body: [
-          "Calon peserta perlu menyiapkan informasi domisili, perangkat kerja, koneksi internet, waktu yang tersedia, dan preferensi sistem kerja sebelum membahas WFH atau WFO.",
-          "Pertimbangkan apakah perangkat yang digunakan mendukung tugas, apakah koneksi cukup stabil, dan apakah peserta dapat bekerja dengan fokus dari rumah. Untuk WFO, pertimbangkan jarak, transportasi, dan kesiapan mengikuti aktivitas di kantor.",
-          "Selain kebutuhan teknis, siapkan sikap belajar, kemampuan mengatur waktu, keterbukaan menerima feedback, serta kebiasaan mengabarkan progres. Fleksibilitas sistem kerja akan berjalan lebih baik ketika peserta memahami tanggung jawabnya.",
+          "Perbandingan harus dimulai dari kompetensi inti. Tempat RPL idealnya menyediakan paparan terhadap aplikasi dan siklus pengembangan perangkat lunak, sedangkan tempat TKJ idealnya menyediakan paparan terhadap perangkat, konektivitas, dan infrastruktur jaringan. Ada perusahaan yang memiliki kedua bidang, tetapi siswa tetap perlu memperoleh tugas sesuai jurusan masing-masing.",
+          "Perusahaan pengembang aplikasi mungkin cocok untuk RPL tetapi belum tentu menyediakan praktik jaringan untuk TKJ. Penyedia layanan jaringan dapat memberi pengalaman relevan bagi TKJ, tetapi belum tentu memiliki proyek pemrograman bagi RPL. Unit IT perusahaan yang lebih besar berpotensi memiliki dua fungsi, namun struktur tim dan tugas peserta harus dikonfirmasi.",
+          "Gunakan matriks sederhana berisi kesesuaian kompetensi, mentor, jenis tugas, keselamatan, jam kerja, akses transportasi, dan dokumen. Beri penilaian berdasarkan bukti yang diperoleh dari perusahaan, bukan asumsi. Pilih tempat dengan tugas belajar yang jelas dan realistis, meskipun skalanya lebih kecil.",
         ],
       },
       {
-        heading: "Bagaimana cara menyepakati WFH atau WFO sebelum mendaftar?",
+        heading: "Apa yang perlu diperhatikan selama menjalani PKL?",
         body: [
-          "Cara terbaik menyepakati sistem kerja adalah menyampaikan kebutuhan secara jelas dan menanyakan ketentuan program sebelum peserta memulai kegiatan magang.",
-          "Calon peserta dapat menjelaskan lokasi tinggal, alasan membutuhkan WFH atau WFO, bidang tugas yang diminati, dan ketersediaan waktu. Tanyakan pula apakah ada kegiatan yang wajib hadir, bagaimana jadwal ditetapkan, serta bagaimana mentor memberi arahan dan menilai hasil.",
-          "Hindari hanya menanyakan apakah program 'bisa WFH'. Tanyakan bentuk fleksibilitasnya agar jawaban lebih spesifik: apakah WFH untuk tugas tertentu, apakah ada jadwal WFO, dan bagaimana jika tugas berubah. Kesepakatan yang jelas membantu kedua pihak mengelola ekspektasi.",
-        ],
-      },
-      {
-        heading: "Mengapa sistem fleksibel bisa menjadi pertimbangan memilih magang?",
-        body: [
-          "Sistem WFH dan WFO yang disesuaikan dapat membantu calon peserta mempertimbangkan program berdasarkan kebutuhan belajar, akses lokasi, dan cara kerja yang sesuai.",
-          "WFH dapat memberi kesempatan berlatih mandiri dan mengelola pekerjaan digital. WFO dapat memberi pengalaman komunikasi langsung, diskusi tim, dan memahami aktivitas kantor. Jika program memungkinkan penyesuaian, peserta dapat memperoleh pengalaman dari dua pola kerja sesuai penugasan.",
-          "Fleksibilitas bukan berarti semua pekerjaan bebas dilakukan kapan saja. Peserta tetap perlu mengikuti tenggat, jadwal koordinasi, aturan, dan arahan mentor. Nilai program juga ditentukan oleh tugas yang dipelajari dan feedback yang diterima, bukan hanya lokasi.",
-        ],
-      },
-      {
-        heading: "Kesalahan yang perlu dihindari saat menjalani magang WFH atau WFO",
-        body: [
-          "Kesalahan umum peserta adalah menganggap WFH berarti tidak perlu memberi kabar, menunda tugas, atau memilih lokasi kerja tanpa persetujuan.",
-          "Saat WFH, peserta perlu menghindari komunikasi yang terlambat, file yang tidak tertata, dan kebiasaan menunggu mentor mengingatkan. Saat WFO, peserta perlu hadir sesuai kesepakatan, mengikuti briefing, dan memanfaatkan kesempatan bertanya atau berdiskusi.",
-          "Kesalahan lain adalah tidak memahami deadline, tidak menyampaikan kendala, dan mengabaikan feedback. Jika ada instruksi yang belum jelas, tanyakan lebih awal. Jika pekerjaan belum selesai, berikan update yang jujur dan jelaskan langkah penyelesaian.",
-        ],
-      },
-      {
-        heading: "Bagaimana melanjutkan ke pendaftaran magang PixxelPro Digital?",
-        body: [
-          "Calon peserta yang tertarik dapat melanjutkan dengan mencari informasi pendaftaran PixxelPro Digital dan mengonfirmasi sistem kerja yang sesuai kebutuhannya.",
-          "Saat menghubungi pihak program, sampaikan minat bidang magang, domisili, ketersediaan, dan preferensi WFH atau WFO. Gunakan komunikasi yang sopan dan ringkas, serta tanyakan proses pendaftaran, persyaratan, jadwal, dan mekanisme bimbingan.",
-          "Pastikan informasi yang diterima berasal dari kanal resmi program. Jangan mengirim dokumen pribadi melalui kanal yang belum terverifikasi. Setelah memperoleh penjelasan, calon peserta dapat menilai kesesuaian program dan memutuskan untuk melanjutkan pendaftaran.",
+          "Selama PKL, siswa perlu memperlakukan kegiatan sebagai pengalaman kerja sekaligus pembelajaran. Datang sesuai jadwal, mengikuti prosedur, meminta penjelasan ketika instruksi belum jelas, serta melaporkan hasil pekerjaan. Jika terjadi kesalahan, sampaikan segera agar pembimbing dapat membantu memperbaiki dampaknya dan menjelaskan pencegahan.",
+          "Keamanan digital wajib dijaga. Jangan menyalin data perusahaan ke perangkat pribadi, membagikan tangkapan layar sistem internal, memasang perangkat lunak tanpa izin, atau menggunakan akun orang lain. Pada pekerjaan jaringan, jangan mengubah konfigurasi aktif tanpa instruksi. Pada pekerjaan aplikasi, jangan mengakses data produksi atau mengunggah kode perusahaan ke repositori publik.",
+          "Mintalah umpan balik secara berkala dan catat kompetensi yang sudah dikuasai serta yang masih perlu dilatih. Jika pekerjaan terlalu monoton atau menyimpang dari rencana, bicarakan secara profesional dengan pembimbing perusahaan dan guru sekolah. Tujuannya bukan menolak semua tugas pendukung, melainkan menjaga agar pengalaman PKL tetap memiliki nilai pembelajaran.",
         ],
       },
     ],
-    conclusion: "Magang PixxelPro Digital memiliki opsi WFH maupun WFO yang disesuaikan dengan tugas dan kesepakatan, sehingga calon peserta dapat membahas sistem kerja sebelum memulai.",
-    conclusionClosing: "Peserta tetap perlu mengikuti arahan mentor, menyelesaikan tugas, berkoordinasi, dan melaporkan progres. Minggu merupakan hari libur dalam informasi program yang diberikan. Calon peserta dari luar Malang sebaiknya menjelaskan domisili serta kebutuhan sistem kerja saat menghubungi pihak program.",
+    conclusion: "Tempat PKL jurusan RPL dan TKJ di Malang sebaiknya dipilih melalui pemeriksaan kebutuhan belajar, bukan berdasarkan asumsi bahwa semua perusahaan teknologi menerima peserta. Mulailah dari ketentuan sekolah, petakan calon tempat berdasarkan aktivitas, lalu konfirmasi ketersediaan dan pembimbing melalui kanal resmi.",
+    conclusionClosing: "Untuk RPL, utamakan pengalaman pengembangan dan pengujian perangkat lunak. Untuk TKJ, utamakan jaringan, perangkat, konektivitas, dan dukungan infrastruktur. Pastikan setiap tugas memiliki batas akses yang aman, hasil yang dapat dicatat, dan persetujuan sekolah.",
     faqs: [
       {
-        question: "Apakah magang PixxelPro Digital bisa full WFH?",
-        answer: "Sistem WFH dapat digunakan untuk tugas yang memungkinkan dikerjakan jarak jauh, tetapi pelaksanaan penuh WFH perlu disepakati terlebih dahulu dan tidak otomatis berlaku untuk semua aktivitas.",
+        question: "Apakah siswa RPL dan TKJ harus PKL di perusahaan teknologi?",
+        answer: "Tidak selalu. Instansi atau perusahaan dari bidang lain dapat menjadi tempat PKL apabila memiliki unit kerja dan aktivitas yang relevan, pembimbing yang memadai, serta mendapat persetujuan sekolah.",
       },
       {
-        question: "Apakah peserta boleh memilih WFH atau WFO sendiri?",
-        answer: "Peserta dapat menyampaikan preferensi, tetapi sistem kerja ditentukan melalui kesepakatan dengan pihak program dan mempertimbangkan jenis tugas serta kebutuhan kegiatan.",
+        question: "Apakah tempat PKL harus berada di Kota Malang?",
+        answer: "Ketentuan wilayah mengikuti kebijakan sekolah dan kesepakatan dengan tempat penerima. Jika lokasi berada di Kabupaten Malang atau wilayah sekitar, pastikan jarak, transportasi, jam kerja, dan administrasinya disetujui lebih dahulu.",
       },
       {
-        question: "Apakah WFH berarti tidak ada mentor?",
-        answer: "Tidak. Peserta tetap dibimbing mentor dan perlu berkoordinasi, menerima arahan, serta menyelesaikan tugas sesuai ketentuan program.",
+        question: "Apakah siswa boleh mengajukan tempat PKL sendiri?",
+        answer: "Banyak sekolah mengizinkan siswa mengusulkan tempat, tetapi prosesnya tetap mengikuti prosedur sekolah. Siswa perlu memperoleh persetujuan sebelum mulai bekerja dan tidak boleh menganggap persetujuan perusahaan otomatis menggantikan persetujuan sekolah.",
       },
       {
-        question: "Apakah hari Minggu merupakan hari libur?",
-        answer: "Dalam informasi program yang diberikan, hari Minggu merupakan hari libur. Peserta tetap perlu mengonfirmasi jadwal resmi dan ketentuan yang berlaku.",
+        question: "Apakah ada jaminan perusahaan menerima siswa?",
+        answer: "Tidak ada jaminan. Kuota, jadwal, kebutuhan proyek, dan kebijakan penerimaan dapat berubah. Hubungi perusahaan secara langsung dan siapkan beberapa alternatif.",
       },
       {
-        question: "Apakah peserta luar Malang bisa mendaftar?",
-        answer: "Peserta dari luar Malang dapat menanyakan opsi WFH dan kesesuaian tugas jarak jauh saat proses komunikasi atau pendaftaran. Pengaturannya perlu disepakati terlebih dahulu.",
+        question: "Apakah RPL bisa PKL di tempat servis komputer?",
+        answer: "Bisa dipertimbangkan jika ada pekerjaan perangkat lunak, instalasi atau pengujian aplikasi, dukungan sistem, atau aktivitas relevan lain yang disetujui sekolah. Jika seluruh tugas hanya perbaikan perangkat keras, kesesuaiannya untuk kompetensi RPL perlu ditinjau.",
       },
     ],
     ctaBox: {
-      badge: "🚀 Sistem Magang Fleksibel",
-      title: "Ingin Magang dengan Sistem Fleksibel WFH atau WFO?",
-      desc: "Dapatkan pengalaman magang digital agency yang terstruktur dengan bimbingan mentor profesional di PixxelPro Digital Malang.",
-      btnLabel: "Konsultasi via WhatsApp",
-      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20sistem%20magang%20WFH/WFO.",
+      badge: "🚀 Daftar PKL RPL & TKJ Malang",
+      title: "Sedang Mencari Tempat PKL RPL atau TKJ di Malang?",
+      desc: "Konsultasikan ketersediaan kuota, jadwal, dan proyek pembimbingan PKL di PixxelPro Digital Malang bersama tim edukasi kami.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20jurusan%20RPL/TKJ%20dan%20ingin%20tanya%20kuota%20PKL%20di%20Malang.",
+    },
+  },
+
+  // post-45: syarat-pkl-siswa-smk (Cluster, 30 November 2026)
+  {
+    id: "post-45",
+    slug: "syarat-pkl-siswa-smk",
+    title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
+    metaTitle: "Syarat PKL Siswa SMK di Digital Agency 2026",
+    excerpt: "Ketahui syarat PKL siswa SMK di digital agency: surat pengantar, jurusan yang cocok, portofolio, dan cara daftar di PixxelPro Digital Malang. Pelajari di sini.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T11:00:00+07:00",
+    readTime: "13 menit baca",
+    featured: false,
+    image: "/images/blog/syarat-pkl-siswa-smk-01.webp",
+    imageAlt: "Siswa SMK berkonsultasi mengenai persyaratan PKL di digital agency",
+    secondImage: {
+      src: "/images/blog/syarat-pkl-siswa-smk-02.webp",
+      alt: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency",
+      caption: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency.",
+    },
+    readAlso: {
+      title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
+      slug: "syarat-magang-digital-agency",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "syarat PKL siswa SMK",
+      "PKL digital agency",
+      "syarat PKL SMK",
+      "surat pengantar PKL SMK",
+      "jurusan SMK PKL agency",
+      "PixxelPro Digital",
+    ],
+    intro: "Syarat PKL siswa SMK di digital agency umumnya mencakup surat pengantar sekolah, CV, rapor, kemampuan dasar sesuai jurusan, dan persetujuan orang tua serta pihak sekolah.",
+    sections: [
+      {
+        heading: "Apa itu PKL siswa SMK di digital agency?",
+        body: [
+          "PKL siswa SMK di digital agency adalah Praktik Kerja Lapangan, yaitu kegiatan belajar di dunia kerja nyata pada perusahaan jasa kreatif dan pemasaran digital.",
+          "Praktik Kerja Lapangan merupakan bagian dari pendidikan vokasi di SMK. Siswa menerapkan kompetensi jurusan di perusahaan, mengerjakan tugas yang dibimbing praktisi, lalu melaporkan hasilnya kepada sekolah.",
+          "Digital agency menjadi tempat PKL yang cocok bagi siswa dengan minat pada desain, video, pemrograman, atau pemasaran digital. Siswa dapat melihat alur kerja proyek klien dari tahap brief hingga hasil akhir. Durasi dan jadwal PKL ditentukan oleh sekolah dan kesepakatan dengan perusahaan.",
+        ],
+      },
+      {
+        heading: "Mengapa PKL penting bagi siswa SMK?",
+        body: [
+          "PKL penting karena lulusan SMK mencatat tingkat pengangguran terbuka tertinggi, yaitu 7,68 persen pada Mei 2026 menurut BPS, di atas rata-rata nasional 4,65 persen.",
+          "Data Survei Angkatan Kerja Nasional (Sakernas) Mei 2026 dari BPS juga mencatat tingkat pengangguran lulusan SMA sebesar 6,17 persen. Selisih ini menunjukkan bahwa kompetensi jurusan perlu dibuktikan melalui pengalaman, bukan hanya ijazah.",
+          "PKL memberi siswa kesempatan membangun portofolio, mengenal budaya kerja, dan memahami standar kualitas industri.",
+          "Pengalaman tersebut membantu siswa menjelaskan kemampuan nyata saat melamar kerja atau melanjutkan kuliah.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat PKL siswa SMK di digital agency?",
+        body: [
+          "Syarat PKL siswa SMK di digital agency terdiri dari syarat administratif dari sekolah, syarat kemampuan sesuai jurusan, dan syarat sikap serta komitmen selama kegiatan berlangsung.",
+          "Setiap agency dan sekolah dapat menetapkan ketentuan berbeda. Daftar berikut menggambarkan pola yang umum.",
+        ],
+      },
+      {
+        heading: "Apa saja syarat administratif PKL?",
+        body: [
+          "Syarat administratif PKL adalah dokumen yang menunjukkan bahwa siswa resmi diizinkan sekolah untuk mengikuti PKL di perusahaan tujuan.",
+        ],
+        list: [
+          "Surat pengantar PKL dari sekolah yang ditujukan kepada agency.",
+          "Curriculum vitae (CV) yang berisi data diri, jurusan, dan keterampilan.",
+          "Salinan rapor atau daftar nilai terbaru bila diminta.",
+          "Pindaian kartu pelajar atau kartu identitas.",
+          "Surat izin atau persetujuan orang tua atau wali.",
+          "Portofolio atau tautan karya untuk jurusan kreatif dan teknologi.",
+        ],
+      },
+      {
+        heading: "Kemampuan apa yang perlu dimiliki siswa SMK?",
+        body: [
+          "Agency umumnya tidak mengharapkan kemampuan tingkat ahli dari siswa PKL, tetapi mengharapkan dasar yang sesuai jurusan.",
+          "Siswa desain perlu mengenal aplikasi seperti Canva atau Figma. Siswa pemrograman perlu memahami dasar HTML dan CSS. Siswa pemasaran atau bisnis digital perlu memahami dasar media sosial dan penulisan konten.",
+          "Kemauan belajar tetap menjadi nilai penting karena banyak keterampilan baru dipelajari langsung dalam proyek.",
+        ],
+      },
+      {
+        heading: "Sikap seperti apa yang diharapkan selama PKL?",
+        body: [
+          "Siswa PKL diharapkan hadir tepat waktu, berpakaian rapi, berkomunikasi sopan, dan mengerjakan tugas sesuai tenggat. Siswa juga perlu menjaga kerahasiaan data klien dan menaati aturan kerja agency.",
+          "Sikap profesional sering menjadi alasan agency memberi kepercayaan tugas yang lebih besar kepada siswa.",
+        ],
+      },
+      {
+        heading: "Jurusan SMK apa yang cocok untuk PKL di digital agency?",
+        body: [
+          "Jurusan SMK yang cocok untuk PKL di digital agency meliputi Desain Komunikasi Visual, Rekayasa Perangkat Lunak, Animasi, Broadcasting, dan Bisnis Digital atau Pemasaran.",
+        ],
+        list: [
+          "Desain Komunikasi Visual dan Animasi: mengerjakan materi desain, ilustrasi, dan konten visual.",
+          "Rekayasa Perangkat Lunak: membantu pengembangan dan pemeliharaan website.",
+          "Broadcasting dan Multimedia: menyunting video dan merancang konten audio visual.",
+          "Bisnis Digital dan Pemasaran: menyusun jadwal konten, riset audiens, dan laporan performa dasar.",
+        ],
+        bodyAfter: [
+          "Jurusan lain tetap dapat mendaftar bila memiliki keterampilan yang relevan, misalnya administrasi perkantoran untuk membantu dokumentasi dan administrasi proyek. Keputusan akhir ada pada agency dan kebutuhan divisi.",
+        ],
+      },
+      {
+        heading: "Bagaimana alur mendaftar PKL di digital agency?",
+        body: [
+          "Alur mendaftar PKL di digital agency dimulai dari memilih agency, mengurus surat pengantar sekolah, mengirim berkas, mengikuti seleksi, dan menandatangani kesepakatan PKL.",
+        ],
+        list: [
+          "Pilih agency yang bidang layanannya sesuai jurusan dan periksa pengumuman resminya.",
+          "Minta surat pengantar PKL kepada sekolah, biasanya melalui guru pembimbing atau bagian hubungan industri.",
+          "Siapkan CV, portofolio, rapor, dan data identitas dalam format PDF.",
+          "Kirim berkas melalui email atau formulir resmi agency sebelum batas waktu.",
+          "Ikuti wawancara atau tes singkat bila agency meminta.",
+          "Setelah diterima, urus surat balasan dan kesepakatan PKL antara sekolah dan agency.",
+        ],
+      },
+      {
+        heading: "Apa yang dikerjakan siswa SMK selama PKL di digital agency?",
+        body: [
+          "Siswa SMK selama PKL di digital agency umumnya mengerjakan tugas pendukung proyek, seperti desain materi, penyuntingan video, penulisan konten, pengujian website, dan pencatatan laporan harian.",
+          "Pada minggu awal, siswa biasanya mengenal alur kerja, alat yang dipakai, dan standar kualitas agency. Setelah itu siswa mendapat tugas kecil yang dibimbing oleh mentor. Seiring waktu, tanggung jawab dapat bertambah sesuai kemampuan.",
+          "Selama PKL siswa juga mengisi jurnal kegiatan yang nantinya dilaporkan kepada guru pembimbing. Catatan harian yang rapi memudahkan penyusunan laporan akhir dan penilaian dari sekolah maupun agency.",
+        ],
+      },
+      {
+        heading: "Apa kesalahan umum siswa SMK saat mencari tempat PKL?",
+        body: [
+          "Kesalahan umum siswa SMK saat mencari tempat PKL meliputi mendaftar terlalu mepet, memakai surat pengantar yang keliru, dan mengirim portofolio yang tidak sesuai jurusan.",
+        ],
+        list: [
+          "Mendaftar mendekati tanggal mulai sehingga kuota sudah penuh.",
+          "Mengirim berkas tanpa tanda tangan dan stempel sekolah pada surat pengantar.",
+          "Menulis email lamaran tanpa menyebut jurusan, durasi, dan tanggal mulai.",
+          "Tidak mengonfirmasi ketentuan resmi agency, termasuk PixxelPro Digital, sebelum mengirim berkas.",
+          "Mengabaikan balasan email dari agency sehingga jadwal wawancara terlewat.",
+        ],
+      },
+    ],
+    conclusion: "Siswa SMK yang ingin PKL di digital agency perlu menyiapkan surat pengantar sekolah, CV, portofolio, dan izin orang tua, lalu mendaftar lebih awal.",
+    conclusionList: [
+      "Mulailah dari surat pengantar sekolah karena prosesnya membutuhkan waktu.",
+      "Sesuaikan CV dan portofolio dengan jurusan dan posisi yang dituju.",
+      "Konfirmasi syarat, durasi, dan jadwal kepada agency melalui kanal resmi.",
+    ],
+    faqs: [
+      {
+        question: "Apakah PKL di digital agency wajib memakai surat pengantar sekolah?",
+        answer: "Umumnya ya. Surat pengantar sekolah membuktikan bahwa siswa resmi dikirim untuk PKL dan menjadi dasar kesepakatan antara sekolah dan agency.",
+      },
+      {
+        question: "Apakah siswa SMK jurusan non-kreatif boleh PKL di digital agency?",
+        answer: "Boleh, selama agency membuka posisi yang sesuai dengan keterampilan siswa. Jurusan seperti administrasi perkantoran atau akuntansi dapat membantu dokumentasi dan administrasi, tergantung kebutuhan agency.",
+      },
+      {
+        question: "Apakah siswa PKL di digital agency mendapat uang saku?",
+        answer: "Tidak selalu. Pemberian uang saku atau tunjangan ditentukan oleh kebijakan masing-masing agency, sehingga siswa perlu menanyakannya sebelum PKL dimulai.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar PKL Siswa SMK",
+      title: "Cari Tempat PKL SMK yang Tepat di Malang?",
+      desc: "PixxelPro Digital menerima siswa SMK jurusan RPL, TKJ, DKV, Multimedia, dan Bisnis Digital untuk program PKL dengan bimbingan terstruktur.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20dan%20tertarik%20dengan%20program%20PKL.",
     },
   },
 
@@ -691,174 +757,403 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // post-45: syarat-pkl-siswa-smk (Cluster, 30 November 2026)
+  // post-47: magang-pixxelpro-digital-wfh-wfo (Pillar, 30 November 2026)
   {
-    id: "post-45",
-    slug: "syarat-pkl-siswa-smk",
-    title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
-    metaTitle: "Syarat PKL Siswa SMK di Digital Agency 2026",
-    excerpt: "Ketahui syarat PKL siswa SMK di digital agency: surat pengantar, jurusan yang cocok, portofolio, dan cara daftar di PixxelPro Digital Malang. Pelajari di sini.",
+    id: "post-47",
+    slug: "magang-pixxelpro-digital-wfh-wfo",
+    title: "Magang di PixxelPro Digital Bisa WFH atau WFO? Ini Sistemnya",
+    metaTitle: "Magang di PixxelPro Digital: WFH atau WFO? Ini Sistemnya",
+    excerpt: "Cari tahu sistem magang PixxelPro Digital yang fleksibel WFH atau WFO sesuai tugas dan kesepakatan. Kenali prosesnya sebelum mendaftar.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
     date: "30 November 2026",
-    isoDate: "2026-11-30T11:00:00+07:00",
+    isoDate: "2026-11-30T15:00:00+07:00",
     readTime: "13 menit baca",
-    featured: false,
-    image: "/images/blog/syarat-pkl-siswa-smk-01.webp",
-    imageAlt: "Siswa SMK berkonsultasi mengenai persyaratan PKL di digital agency",
+    featured: true,
+    image: "/images/blog/magang-wfh-pixxelpro-peserta-magang-mengikuti-meeting-online.webp",
+    imageAlt: "Peserta magang PixxelPro Digital mengikuti meeting online dari rumah dengan laptop di meja kerja yang rapi",
     secondImage: {
-      src: "/images/blog/syarat-pkl-siswa-smk-02.webp",
-      alt: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency",
-      caption: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency.",
+      src: "/images/blog/magang-wfo-pixxelpro-bimbingan-dan-diskusi-bersama-mentor-di-kantor.webp",
+      alt: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang",
+      caption: "Bimbingan dan diskusi bersama mentor di kantor PixxelPro Digital Malang.",
     },
     readAlso: {
-      title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
-      slug: "syarat-magang-digital-agency",
+      title: "Perbedaan Magang, PKL, dan Internship Beserta Tujuannya",
+      slug: "perbedaan-magang-pkl-internship",
     },
     author: {
       name: "Tim Edukasi PixxelPro Digital",
       role: "Pusat Pengembangan Magang & Edukasi",
     },
     tags: [
-      "syarat PKL siswa SMK",
-      "PKL digital agency",
-      "syarat PKL SMK",
-      "surat pengantar PKL SMK",
-      "jurusan SMK PKL agency",
+      "magang PixxelPro Digital WFH atau WFO",
+      "magang WFH",
+      "magang WFO",
+      "magang hybrid Malang",
+      "sistem magang PixxelPro Digital",
       "PixxelPro Digital",
     ],
-    intro: "Syarat PKL siswa SMK di digital agency umumnya mencakup surat pengantar sekolah, CV, rapor, kemampuan dasar sesuai jurusan, dan persetujuan orang tua serta pihak sekolah.",
+    intro: "Magang PixxelPro Digital dapat dilakukan dengan sistem WFH atau WFO sesuai kesepakatan dan jenis tugas, sementara peserta tetap dibimbing mentor serta mengikuti ketentuan program.",
     sections: [
       {
-        heading: "Apa itu PKL siswa SMK di digital agency?",
+        heading: "Ringkasan Inti",
         body: [
-          "PKL siswa SMK di digital agency adalah Praktik Kerja Lapangan, yaitu kegiatan belajar di dunia kerja nyata pada perusahaan jasa kreatif dan pemasaran digital.",
-          "Praktik Kerja Lapangan merupakan bagian dari pendidikan vokasi di SMK. Siswa menerapkan kompetensi jurusan di perusahaan, mengerjakan tugas yang dibimbing praktisi, lalu melaporkan hasilnya kepada sekolah.",
-          "Digital agency menjadi tempat PKL yang cocok bagi siswa dengan minat pada desain, video, pemrograman, atau pemasaran digital. Siswa dapat melihat alur kerja proyek klien dari tahap brief hingga hasil akhir. Durasi dan jadwal PKL ditentukan oleh sekolah dan kesepakatan dengan perusahaan.",
-        ],
-      },
-      {
-        heading: "Mengapa PKL penting bagi siswa SMK?",
-        body: [
-          "PKL penting karena lulusan SMK mencatat tingkat pengangguran terbuka tertinggi, yaitu 7,68 persen pada Mei 2026 menurut BPS, di atas rata-rata nasional 4,65 persen.",
-          "Data Survei Angkatan Kerja Nasional (Sakernas) Mei 2026 dari BPS juga mencatat tingkat pengangguran lulusan SMA sebesar 6,17 persen. Selisih ini menunjukkan bahwa kompetensi jurusan perlu dibuktikan melalui pengalaman, bukan hanya ijazah.",
-          "PKL memberi siswa kesempatan membangun portofolio, mengenal budaya kerja, dan memahami standar kualitas industri.",
-          "Pengalaman tersebut membantu siswa menjelaskan kemampuan nyata saat melamar kerja atau melanjutkan kuliah.",
-        ],
-      },
-      {
-        heading: "Apa saja syarat PKL siswa SMK di digital agency?",
-        body: [
-          "Syarat PKL siswa SMK di digital agency terdiri dari syarat administratif dari sekolah, syarat kemampuan sesuai jurusan, dan syarat sikap serta komitmen selama kegiatan berlangsung.",
-          "Setiap agency dan sekolah dapat menetapkan ketentuan berbeda. Daftar berikut menggambarkan pola yang umum.",
-        ],
-      },
-      {
-        heading: "Apa saja syarat administratif PKL?",
-        body: [
-          "Syarat administratif PKL adalah dokumen yang menunjukkan bahwa siswa resmi diizinkan sekolah untuk mengikuti PKL di perusahaan tujuan.",
         ],
         list: [
-          "Surat pengantar PKL dari sekolah yang ditujukan kepada agency.",
-          "Curriculum vitae (CV) yang berisi data diri, jurusan, dan keterampilan.",
-          "Salinan rapor atau daftar nilai terbaru bila diminta.",
-          "Pindaian kartu pelajar atau kartu identitas.",
-          "Surat izin atau persetujuan orang tua atau wali.",
-          "Portofolio atau tautan karya untuk jurusan kreatif dan teknologi.",
+          "WFH atau WFO disesuaikan dengan tugas dan kesepakatan.",
+          "Peserta tetap mendapatkan bimbingan mentor.",
+          "Koordinasi, laporan, dan penyelesaian tugas tetap wajib.",
+          "Hari Minggu merupakan hari libur dalam informasi program.",
+          "Peserta luar Malang dapat membahas opsi WFH.",
         ],
       },
       {
-        heading: "Kemampuan apa yang perlu dimiliki siswa SMK?",
+        heading: "Apakah magang di PixxelPro Digital bisa dilakukan WFH atau WFO?",
         body: [
-          "Agency umumnya tidak mengharapkan kemampuan tingkat ahli dari siswa PKL, tetapi mengharapkan dasar yang sesuai jurusan.",
-          "Siswa desain perlu mengenal aplikasi seperti Canva atau Figma. Siswa pemrograman perlu memahami dasar HTML dan CSS. Siswa pemasaran atau bisnis digital perlu memahami dasar media sosial dan penulisan konten.",
-          "Kemauan belajar tetap menjadi nilai penting karena banyak keterampilan baru dipelajari langsung dalam proyek.",
+          "Magang PixxelPro Digital dapat dijalankan dengan sistem WFH atau WFO, sesuai kesepakatan peserta dan pihak program serta kebutuhan tugas. Peserta tidak harus menganggap satu sistem berlaku untuk semua pekerjaan. Pengaturan dibuat dengan mempertimbangkan aktivitas yang perlu dilakukan, koordinasi, dan arahan mentor.",
+          "Peserta dapat menjalankan pekerjaan dari rumah ketika tugas memungkinkan dikerjakan secara online. Sebaliknya, pekerjaan atau aktivitas yang membutuhkan kehadiran dan koordinasi langsung dapat dijadwalkan secara WFO. Dengan sistem yang fleksibel, peserta tetap memiliki tanggung jawab untuk mengikuti arahan, menyelesaikan tugas, dan menjaga komunikasi.",
         ],
       },
       {
-        heading: "Sikap seperti apa yang diharapkan selama PKL?",
+        heading: "Apa perbedaan WFH dan WFO dalam program magang?",
         body: [
-          "Siswa PKL diharapkan hadir tepat waktu, berpakaian rapi, berkomunikasi sopan, dan mengerjakan tugas sesuai tenggat. Siswa juga perlu menjaga kerahasiaan data klien dan menaati aturan kerja agency.",
-          "Sikap profesional sering menjadi alasan agency memberi kepercayaan tugas yang lebih besar kepada siswa.",
+          "WFH adalah Work From Home, yaitu menjalankan pekerjaan dari rumah atau lokasi pribadi yang disepakati. WFO adalah Work From Office, yaitu menjalankan aktivitas kerja dengan hadir di kantor.",
+          "Dalam praktik magang digital agency, WFH dapat digunakan untuk pekerjaan yang membutuhkan laptop, akses internet, dan koordinasi digital, seperti membuat konten, mengolah materi, riset, atau menyelesaikan tugas online. WFO dapat lebih sesuai untuk aktivitas yang memerlukan diskusi langsung, pendampingan, briefing, atau kegiatan tertentu di kantor.",
+          "Kedua sistem tetap mengutamakan target dan proses belajar. Lokasi kerja bukan satu-satunya ukuran produktivitas. Peserta perlu memahami instruksi, mengelola waktu, menyampaikan progres, dan mengumpulkan hasil sesuai ketentuan.",
         ],
       },
       {
-        heading: "Jurusan SMK apa yang cocok untuk PKL di digital agency?",
+        heading: "Bagaimana sistem magang PixxelPro Digital ditentukan?",
         body: [
-          "Jurusan SMK yang cocok untuk PKL di digital agency meliputi Desain Komunikasi Visual, Rekayasa Perangkat Lunak, Animasi, Broadcasting, dan Bisnis Digital atau Pemasaran.",
-        ],
-        list: [
-          "Desain Komunikasi Visual dan Animasi: mengerjakan materi desain, ilustrasi, dan konten visual.",
-          "Rekayasa Perangkat Lunak: membantu pengembangan dan pemeliharaan website.",
-          "Broadcasting dan Multimedia: menyunting video dan merancang konten audio visual.",
-          "Bisnis Digital dan Pemasaran: menyusun jadwal konten, riset audiens, dan laporan performa dasar.",
-        ],
-        bodyAfter: [
-          "Jurusan lain tetap dapat mendaftar bila memiliki keterampilan yang relevan, misalnya administrasi perkantoran untuk membantu dokumentasi dan administrasi proyek. Keputusan akhir ada pada agency dan kebutuhan divisi.",
+          "Sistem magang PixxelPro Digital disesuaikan dengan jenis tugas, kebutuhan kegiatan, kesiapan peserta, dan kesepakatan bersama. Karena itu, jadwal WFH dan WFO dapat berbeda sesuai pekerjaan yang dijalankan.",
+          "Saat tugas memungkinkan dikerjakan jarak jauh, peserta dapat menjalankan WFH. Apabila tugas memerlukan kehadiran, diskusi langsung, atau kegiatan kantor, WFO dapat menjadi pilihan. Peserta sebaiknya membahas pengaturan ini sejak awal agar memahami jadwal dan ekspektasi.",
+          "Kesepakatan sistem kerja perlu mencakup cara menerima tugas, waktu koordinasi, media komunikasi, bentuk laporan, serta bagaimana peserta mengabarkan kendala. Hal tersebut membantu kegiatan magang berjalan lebih tertib tanpa salah memahami fleksibilitas sebagai kebebasan untuk tidak berkomunikasi.",
         ],
       },
       {
-        heading: "Bagaimana alur mendaftar PKL di digital agency?",
+        heading: "Apa saja tugas magang digital agency yang memungkinkan WFH?",
         body: [
-          "Alur mendaftar PKL di digital agency dimulai dari memilih agency, mengurus surat pengantar sekolah, mengirim berkas, mengikuti seleksi, dan menandatangani kesepakatan PKL.",
-        ],
-        list: [
-          "Pilih agency yang bidang layanannya sesuai jurusan dan periksa pengumuman resminya.",
-          "Minta surat pengantar PKL kepada sekolah, biasanya melalui guru pembimbing atau bagian hubungan industri.",
-          "Siapkan CV, portofolio, rapor, dan data identitas dalam format PDF.",
-          "Kirim berkas melalui email atau formulir resmi agency sebelum batas waktu.",
-          "Ikuti wawancara atau tes singkat bila agency meminta.",
-          "Setelah diterima, urus surat balasan dan kesepakatan PKL antara sekolah dan agency.",
+          "Tugas digital agency yang berbasis perangkat dan internet umumnya dapat dikerjakan dari jarak jauh, selama instruksi, akses kerja, dan proses review tersedia.",
+          "Contoh pekerjaan yang memungkinkan WFH antara lain menyusun ide konten, membuat kalender konten, menulis caption, melakukan riset topik, menyiapkan materi desain, mengedit video, mempelajari optimasi digital, serta membuat laporan tugas. Penugasan aktual tetap bergantung pada bidang, tingkat kemampuan, dan kebutuhan mentor.",
+          "Peserta perlu memastikan file tersimpan dengan rapi, menggunakan format yang diminta, dan memberikan kabar ketika tugas selesai atau membutuhkan bantuan. Bekerja dari rumah juga membutuhkan ruang kerja yang cukup nyaman, koneksi internet yang memadai, serta pengelolaan waktu.",
         ],
       },
       {
-        heading: "Apa yang dikerjakan siswa SMK selama PKL di digital agency?",
+        heading: "Kapan peserta magang perlu menjalankan WFO?",
         body: [
-          "Siswa SMK selama PKL di digital agency umumnya mengerjakan tugas pendukung proyek, seperti desain materi, penyuntingan video, penulisan konten, pengujian website, dan pencatatan laporan harian.",
-          "Pada minggu awal, siswa biasanya mengenal alur kerja, alat yang dipakai, dan standar kualitas agency. Setelah itu siswa mendapat tugas kecil yang dibimbing oleh mentor. Seiring waktu, tanggung jawab dapat bertambah sesuai kemampuan.",
-          "Selama PKL siswa juga mengisi jurnal kegiatan yang nantinya dilaporkan kepada guru pembimbing. Catatan harian yang rapi memudahkan penyusunan laporan akhir dan penilaian dari sekolah maupun agency.",
+          "WFO dapat diperlukan ketika aktivitas lebih efektif dilakukan dengan kehadiran langsung, misalnya briefing, diskusi, praktik, atau koordinasi yang ditentukan program.",
+          "Kehadiran di kantor dapat membantu peserta memahami alur kerja, berinteraksi dengan tim, memperoleh arahan, dan menerima feedback secara langsung. WFO juga dapat menjadi pilihan untuk aktivitas yang memang membutuhkan fasilitas atau proses tatap muka.",
+          "Peserta sebaiknya tidak menentukan WFO atau WFH secara sepihak. Jadwal perlu disesuaikan melalui komunikasi dengan pihak program atau mentor agar kegiatan berjalan sesuai kebutuhan.",
         ],
       },
       {
-        heading: "Apa kesalahan umum siswa SMK saat mencari tempat PKL?",
+        heading: "Apakah peserta magang tetap dibimbing mentor saat WFH?",
         body: [
-          "Kesalahan umum siswa SMK saat mencari tempat PKL meliputi mendaftar terlalu mepet, memakai surat pengantar yang keliru, dan mengirim portofolio yang tidak sesuai jurusan.",
+          "Peserta tetap mendapatkan bimbingan mentor dalam program magang, termasuk ketika tugas dilakukan secara WFH, dengan koordinasi sesuai mekanisme yang disepakati.",
+          "Bimbingan dapat mencakup pemberian instruksi, penjelasan tugas, review hasil, feedback, dan arahan perbaikan. Peserta dapat menyampaikan pertanyaan melalui kanal komunikasi yang digunakan program serta melaporkan progres agar mentor mengetahui perkembangan pekerjaan.",
+          "Agar bimbingan efektif, peserta sebaiknya mengirim pertanyaan secara jelas, menyertakan konteks atau contoh hasil, dan tidak menunggu sampai tenggat ketika mengalami kendala. Proaktif berkomunikasi merupakan bagian dari pembelajaran profesional.",
         ],
-        list: [
-          "Mendaftar mendekati tanggal mulai sehingga kuota sudah penuh.",
-          "Mengirim berkas tanpa tanda tangan dan stempel sekolah pada surat pengantar.",
-          "Menulis email lamaran tanpa menyebut jurusan, durasi, dan tanggal mulai.",
-          "Tidak mengonfirmasi ketentuan resmi agency, termasuk PixxelPro Digital, sebelum mengirim berkas.",
-          "Mengabaikan balasan email dari agency sehingga jadwal wawancara terlewat.",
+      },
+      {
+        heading: "Bagaimana koordinasi dan pelaporan tugas ketika WFH?",
+        body: [
+          "Koordinasi WFH dilakukan dengan komunikasi yang teratur, pembaruan progres, dan penyampaian hasil sesuai format serta waktu yang disepakati.",
+          "Peserta dapat membiasakan diri mengonfirmasi tugas setelah menerima instruksi, mencatat deadline, mengirim progres ketika diperlukan, serta menyampaikan hasil melalui media yang ditentukan. Apabila mengalami hambatan, informasikan sejak awal dengan menjelaskan kendala dan upaya yang sudah dilakukan.",
+          "Pelaporan yang baik tidak harus panjang. Informasi inti meliputi tugas yang dikerjakan, status pekerjaan, hasil atau file, kendala, dan kebutuhan tindak lanjut. Kebiasaan tersebut membantu mentor memantau proses sekaligus melatih tanggung jawab peserta.",
+        ],
+      },
+      {
+        heading: "Apakah peserta dari luar Malang bisa mengikuti magang?",
+        body: [
+          "Peserta dari luar Malang dapat menanyakan opsi WFH karena sistem magang dapat disesuaikan melalui kesepakatan dan jenis tugas yang memungkinkan dikerjakan jarak jauh.",
+          "Bagi calon peserta yang tinggal di luar Malang, sistem WFH dapat menjadi pertimbangan untuk mengurangi kebutuhan perjalanan atau tempat tinggal sementara. Namun, jangan mengasumsikan seluruh kegiatan otomatis berlangsung online. Ada kemungkinan aktivitas tertentu memerlukan WFO sesuai kebutuhan program.",
+          "Sampaikan lokasi domisili, ketersediaan, dan kebutuhan sistem kerja saat berkomunikasi atau mendaftar. Mintalah penjelasan mengenai aktivitas yang dapat dilakukan dari rumah, kemungkinan agenda tatap muka, serta bentuk koordinasi. Kejelasan sejak awal membantu calon peserta menilai apakah program sesuai kondisi mereka.",
+        ],
+      },
+      {
+        heading: "Apakah ada hari libur selama magang PixxelPro Digital?",
+        body: [
+          "Dalam pengaturan program yang dijelaskan, hari Minggu merupakan hari libur; peserta tetap perlu mengikuti jadwal dan ketentuan program pada hari kerja.",
+          "Hari libur membantu peserta menjaga waktu istirahat dan mengatur keseimbangan aktivitas. Peserta dapat menggunakan waktu tersebut untuk beristirahat, menyusun rencana belajar pribadi, atau mempersiapkan tugas berikutnya tanpa menganggap hari libur sebagai jadwal kerja rutin.",
+          "Jika terdapat perubahan jadwal atau kebutuhan khusus, peserta sebaiknya mengonfirmasi kepada pihak program. Informasi jadwal resmi dan kesepakatan individu tetap menjadi acuan.",
+        ],
+      },
+      {
+        heading: "Apa yang perlu disiapkan sebelum memilih sistem magang?",
+        body: [
+          "Calon peserta perlu menyiapkan informasi domisili, perangkat kerja, koneksi internet, waktu yang tersedia, dan preferensi sistem kerja sebelum membahas WFH atau WFO.",
+          "Pertimbangkan apakah perangkat yang digunakan mendukung tugas, apakah koneksi cukup stabil, dan apakah peserta dapat bekerja dengan fokus dari rumah. Untuk WFO, pertimbangkan jarak, transportasi, dan kesiapan mengikuti aktivitas di kantor.",
+          "Selain kebutuhan teknis, siapkan sikap belajar, kemampuan mengatur waktu, keterbukaan menerima feedback, serta kebiasaan mengabarkan progres. Fleksibilitas sistem kerja akan berjalan lebih baik ketika peserta memahami tanggung jawabnya.",
+        ],
+      },
+      {
+        heading: "Bagaimana cara menyepakati WFH atau WFO sebelum mendaftar?",
+        body: [
+          "Cara terbaik menyepakati sistem kerja adalah menyampaikan kebutuhan secara jelas dan menanyakan ketentuan program sebelum peserta memulai kegiatan magang.",
+          "Calon peserta dapat menjelaskan lokasi tinggal, alasan membutuhkan WFH atau WFO, bidang tugas yang diminati, dan ketersediaan waktu. Tanyakan pula apakah ada kegiatan yang wajib hadir, bagaimana jadwal ditetapkan, serta bagaimana mentor memberi arahan dan menilai hasil.",
+          "Hindari hanya menanyakan apakah program 'bisa WFH'. Tanyakan bentuk fleksibilitasnya agar jawaban lebih spesifik: apakah WFH untuk tugas tertentu, apakah ada jadwal WFO, dan bagaimana jika tugas berubah. Kesepakatan yang jelas membantu kedua pihak mengelola ekspektasi.",
+        ],
+      },
+      {
+        heading: "Mengapa sistem fleksibel bisa menjadi pertimbangan memilih magang?",
+        body: [
+          "Sistem WFH dan WFO yang disesuaikan dapat membantu calon peserta mempertimbangkan program berdasarkan kebutuhan belajar, akses lokasi, dan cara kerja yang sesuai.",
+          "WFH dapat memberi kesempatan berlatih mandiri dan mengelola pekerjaan digital. WFO dapat memberi pengalaman komunikasi langsung, diskusi tim, dan memahami aktivitas kantor. Jika program memungkinkan penyesuaian, peserta dapat memperoleh pengalaman dari dua pola kerja sesuai penugasan.",
+          "Fleksibilitas bukan berarti semua pekerjaan bebas dilakukan kapan saja. Peserta tetap perlu mengikuti tenggat, jadwal koordinasi, aturan, dan arahan mentor. Nilai program juga ditentukan oleh tugas yang dipelajari dan feedback yang diterima, bukan hanya lokasi.",
+        ],
+      },
+      {
+        heading: "Kesalahan yang perlu dihindari saat menjalani magang WFH atau WFO",
+        body: [
+          "Kesalahan umum peserta adalah menganggap WFH berarti tidak perlu memberi kabar, menunda tugas, atau memilih lokasi kerja tanpa persetujuan.",
+          "Saat WFH, peserta perlu menghindari komunikasi yang terlambat, file yang tidak tertata, dan kebiasaan menunggu mentor mengingatkan. Saat WFO, peserta perlu hadir sesuai kesepakatan, mengikuti briefing, dan memanfaatkan kesempatan bertanya atau berdiskusi.",
+          "Kesalahan lain adalah tidak memahami deadline, tidak menyampaikan kendala, dan mengabaikan feedback. Jika ada instruksi yang belum jelas, tanyakan lebih awal. Jika pekerjaan belum selesai, berikan update yang jujur dan jelaskan langkah penyelesaian.",
+        ],
+      },
+      {
+        heading: "Bagaimana melanjutkan ke pendaftaran magang PixxelPro Digital?",
+        body: [
+          "Calon peserta yang tertarik dapat melanjutkan dengan mencari informasi pendaftaran PixxelPro Digital dan mengonfirmasi sistem kerja yang sesuai kebutuhannya.",
+          "Saat menghubungi pihak program, sampaikan minat bidang magang, domisili, ketersediaan, dan preferensi WFH atau WFO. Gunakan komunikasi yang sopan dan ringkas, serta tanyakan proses pendaftaran, persyaratan, jadwal, dan mekanisme bimbingan.",
+          "Pastikan informasi yang diterima berasal dari kanal resmi program. Jangan mengirim dokumen pribadi melalui kanal yang belum terverifikasi. Setelah memperoleh penjelasan, calon peserta dapat menilai kesesuaian program dan memutuskan untuk melanjutkan pendaftaran.",
         ],
       },
     ],
-    conclusion: "Siswa SMK yang ingin PKL di digital agency perlu menyiapkan surat pengantar sekolah, CV, portofolio, dan izin orang tua, lalu mendaftar lebih awal.",
-    conclusionList: [
-      "Mulailah dari surat pengantar sekolah karena prosesnya membutuhkan waktu.",
-      "Sesuaikan CV dan portofolio dengan jurusan dan posisi yang dituju.",
-      "Konfirmasi syarat, durasi, dan jadwal kepada agency melalui kanal resmi.",
-    ],
+    conclusion: "Magang PixxelPro Digital memiliki opsi WFH maupun WFO yang disesuaikan dengan tugas dan kesepakatan, sehingga calon peserta dapat membahas sistem kerja sebelum memulai.",
+    conclusionClosing: "Peserta tetap perlu mengikuti arahan mentor, menyelesaikan tugas, berkoordinasi, dan melaporkan progres. Minggu merupakan hari libur dalam informasi program yang diberikan. Calon peserta dari luar Malang sebaiknya menjelaskan domisili serta kebutuhan sistem kerja saat menghubungi pihak program.",
     faqs: [
       {
-        question: "Apakah PKL di digital agency wajib memakai surat pengantar sekolah?",
-        answer: "Umumnya ya. Surat pengantar sekolah membuktikan bahwa siswa resmi dikirim untuk PKL dan menjadi dasar kesepakatan antara sekolah dan agency.",
+        question: "Apakah magang PixxelPro Digital bisa full WFH?",
+        answer: "Sistem WFH dapat digunakan untuk tugas yang memungkinkan dikerjakan jarak jauh, tetapi pelaksanaan penuh WFH perlu disepakati terlebih dahulu dan tidak otomatis berlaku untuk semua aktivitas.",
       },
       {
-        question: "Apakah siswa SMK jurusan non-kreatif boleh PKL di digital agency?",
-        answer: "Boleh, selama agency membuka posisi yang sesuai dengan keterampilan siswa. Jurusan seperti administrasi perkantoran atau akuntansi dapat membantu dokumentasi dan administrasi, tergantung kebutuhan agency.",
+        question: "Apakah peserta boleh memilih WFH atau WFO sendiri?",
+        answer: "Peserta dapat menyampaikan preferensi, tetapi sistem kerja ditentukan melalui kesepakatan dengan pihak program dan mempertimbangkan jenis tugas serta kebutuhan kegiatan.",
       },
       {
-        question: "Apakah siswa PKL di digital agency mendapat uang saku?",
-        answer: "Tidak selalu. Pemberian uang saku atau tunjangan ditentukan oleh kebijakan masing-masing agency, sehingga siswa perlu menanyakannya sebelum PKL dimulai.",
+        question: "Apakah WFH berarti tidak ada mentor?",
+        answer: "Tidak. Peserta tetap dibimbing mentor dan perlu berkoordinasi, menerima arahan, serta menyelesaikan tugas sesuai ketentuan program.",
+      },
+      {
+        question: "Apakah hari Minggu merupakan hari libur?",
+        answer: "Dalam informasi program yang diberikan, hari Minggu merupakan hari libur. Peserta tetap perlu mengonfirmasi jadwal resmi dan ketentuan yang berlaku.",
+      },
+      {
+        question: "Apakah peserta luar Malang bisa mendaftar?",
+        answer: "Peserta dari luar Malang dapat menanyakan opsi WFH dan kesesuaian tugas jarak jauh saat proses komunikasi atau pendaftaran. Pengaturannya perlu disepakati terlebih dahulu.",
       },
     ],
     ctaBox: {
-      badge: "🚀 Daftar PKL Siswa SMK",
-      title: "Cari Tempat PKL SMK yang Tepat di Malang?",
-      desc: "PixxelPro Digital menerima siswa SMK jurusan RPL, TKJ, DKV, Multimedia, dan Bisnis Digital untuk program PKL dengan bimbingan terstruktur.",
+      badge: "🚀 Sistem Magang Fleksibel",
+      title: "Ingin Magang dengan Sistem Fleksibel WFH atau WFO?",
+      desc: "Dapatkan pengalaman magang digital agency yang terstruktur dengan bimbingan mentor profesional di PixxelPro Digital Malang.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20ingin%20konsultasi%20sistem%20magang%20WFH/WFO.",
+    },
+  },
+
+  // post-48: tugas-anak-magang-web-development (Pillar, 30 November 2026)
+  {
+    id: "post-48",
+    slug: "tugas-anak-magang-web-development",
+    title: "Tugas Anak Magang Web Development dari HTML Dasar sampai Proyek Website",
+    metaTitle: "Tugas Anak Magang Web Development dari HTML sampai Proyek",
+    excerpt: "Kenali tugas anak magang web development, mulai HTML, CSS, JavaScript, WordPress, hingga proyek website nyata di PixxelPro Digital Malang. Daftar sekarang.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "30 November 2026",
+    isoDate: "2026-11-30T17:00:00+07:00",
+    readTime: "14 menit baca",
+    featured: true,
+    image: "/images/blog/tugas-anak-magang-web-development-html-css.webp",
+    imageAlt: "Siswa SMK magang web development menulis kode HTML dan CSS di laptop didampingi mentor di PixxelPro Digital Malang",
+    secondImage: {
+      src: "/images/blog/proyek-website-nyata-magang-web-development.webp",
+      alt: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata",
+      caption: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata.",
+    },
+    readAlso: {
+      title: "Kegiatan Anak RPL saat PKL di Digital Agency: Tugas, Proyek, dan Keterampilan",
+      slug: "kegiatan-anak-rpl-saat-pkl",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "tugas anak magang web development",
+      "magang web development",
+      "tugas magang programmer",
+      "magang WordPress",
+      "portofolio website magang",
+      "PixxelPro Digital Malang",
+    ],
+    intro: "Tugas anak magang web development umumnya dimulai dari HTML dan CSS dasar, naik ke JavaScript, Git, dan WordPress, lalu ditutup dengan proyek website nyata.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Tugas anak magang web development bergerak bertahap dari HTML dan CSS dasar, JavaScript, Git, WordPress, hingga proyek website nyata.",
+          "HTML/CSS dipakai 61,9 persen responden Stack Overflow Developer Survey 2025, sehingga menjadi fondasi sebelum tugas lanjutan.",
+          "Magang WordPress relevan karena WordPress dipakai 59,1 persen website dengan CMS yang diketahui menurut W3Techs per Juli 2026.",
+          "Hasil tugas sebaiknya didokumentasikan sebagai portofolio yang bisa ditunjukkan saat melamar kerja.",
+          "PixxelPro Digital di Malang membuka program magang untuk siswa SMK dan mahasiswa, termasuk jurusan RPL, dengan pelaksanaan sesuai kesepakatan.",
+        ],
+      },
+      {
+        heading: "Apa yang dikerjakan anak magang programmer di minggu pertama?",
+        body: [
+          "Anak magang programmer di minggu pertama umumnya mengerjakan HTML dan CSS dasar, seperti menyusun halaman statis, menata tampilan, dan memahami cara browser membaca kode.",
+          "Pada tahap awal, mentor biasanya ingin memastikan peserta paham fondasi sebelum menyentuh proyek yang sebenarnya.",
+          "Fondasi itu adalah HTML untuk struktur halaman dan CSS untuk tampilan. Menurut<a href=\"https://survey.stackoverflow.co/2025/technology\" target=\"_blank\" rel=\"noopener noreferrer\">Stack Overflow Developer Survey 2025</a>, HTML/CSS dipakai oleh 61,9 persen responden dan JavaScript oleh 66 persen. Angka ini menunjukkan bahwa ketiga bahasa tersebut memang menjadi bahasa dasar yang paling sering ditemui di dunia web.",
+          "Minggu pertama magang web development juga biasanya diisi pengenalan lingkungan kerja. Peserta memasang editor kode, belajar membuka folder proyek, memahami cara memeriksa halaman lewat developer tools di browser, dan mengenal aturan penamaan file yang rapi.",
+        ],
+      },
+      {
+        heading: "Bagaimana HTML dasar dilatih lewat tugas sederhana?",
+        body: [
+          "Tugas HTML dasar biasanya berupa pembuatan halaman profil, halaman artikel, atau halaman daftar layanan. Peserta belajar memakai judul, paragraf, daftar, tautan, gambar, dan formulir dengan tag yang tepat. Peserta juga diperkenalkan pada HTML semantik, misalnya header, nav, main, section, dan footer, supaya halaman mudah dipahami pengguna maupun mesin pencari.",
+          "Mentor umumnya memeriksa dua hal, yaitu apakah halaman tampil benar dan apakah struktur kodenya rapi. Dokumentasi<a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML\" target=\"_blank\" rel=\"noopener noreferrer\">MDN Web Docs tentang HTML</a> menjadi rujukan yang lazim dipakai untuk memeriksa fungsi setiap tag.",
+        ],
+      },
+      {
+        heading: "Bagaimana CSS dan tampilan responsif dipelajari?",
+        body: [
+          "CSS mengajarkan peserta mengatur warna, jenis huruf, jarak, tata letak flexbox, grid, dan media query. Tugas yang umum adalah mengubah gambar rancangan statis menjadi halaman yang tetap rapi di ponsel maupun laptop.",
+          "Latihan yang efektif adalah meniru sebuah rancangan sederhana sampai selisih tampilannya sangat kecil. Dari latihan itu peserta terbiasa membaca jarak, ukuran huruf, dan proporsi dengan teliti, kebiasaan yang sangat dihargai pada proyek klien.",
+        ],
+      },
+      {
+        heading: "Tugas apa yang menanti setelah HTML dan CSS dikuasai?",
+        body: [
+          "Setelah HTML dan CSS dikuasai, tugas anak magang web development naik ke JavaScript untuk interaksi, Git untuk kerja tim, dan perbaikan bug.",
+          "Tahap menengah adalah saat peserta mulai membuat halaman yang bereaksi terhadap pengguna. Di sini tugas tidak lagi sekadar menata tampilan, tetapi juga memastikan fitur berjalan benar dan kodenya bisa dikerjakan bersama orang lain.",
+        ],
+      },
+      {
+        heading: "Apa saja latihan JavaScript untuk peserta magang?",
+        body: [
+          "Latihan JavaScript untuk peserta magang biasanya berupa menu navigasi yang bisa dibuka di ponsel, validasi formulir kontak, penggeser gambar, filter daftar, dan pengambilan data sederhana dari sebuah API. Setiap latihan kecil melatih cara berpikir logis, yaitu memecah masalah menjadi langkah-langkah yang bisa diuji.",
+          "Peserta tidak dituntut menguasai semua kerangka kerja. Pada tahap magang, kemampuan menulis JavaScript murni yang jelas dan mudah dibaca lebih berguna daripada mengenal banyak pustaka secara dangkal.",
+        ],
+      },
+      {
+        heading: "Mengapa Git dan GitHub menjadi tugas penting?",
+        body: [
+          "Git adalah sistem pencatat versi kode yang menjadi standar kerja tim pengembang website. Dengan Git, peserta bisa menyimpan riwayat perubahan, membuat cabang untuk fitur baru, dan menggabungkan pekerjaan tanpa menimpa hasil rekan lain.",
+          "Tugas Git di tingkat magang biasanya berupa membuat repositori, melakukan commit dengan pesan yang jelas, membuka pull request, dan menyelesaikan konflik sederhana. Kebiasaan ini membuat hasil kerja peserta tercatat rapi dan mudah ditunjukkan sebagai portofolio.",
+        ],
+      },
+      {
+        heading: "Bagaimana peserta menangani bug dan revisi?",
+        body: [
+          "Perbaikan bug dan revisi adalah bagian nyata dari pekerjaan pengembang website. Peserta diminta membaca laporan masalah, mereproduksinya, mencari penyebab lewat developer tools, lalu memperbaikinya dan menguji ulang di beberapa ukuran layar.",
+          "Tugas ini melatih ketelitian dan komunikasi, sebab peserta perlu menjelaskan apa yang diubah dan mengapa kepada mentor atau rekan satu tim.",
+        ],
+      },
+      {
+        heading: "Apakah magang WordPress termasuk tugas web development?",
+        body: [
+          "Magang WordPress termasuk tugas web development karena peserta membangun, menyesuaikan, dan merawat website nyata memakai CMS yang digunakan 59,1 persen website dengan CMS dikenal.",
+          "W3Techs mencatat WordPress dipakai oleh 59,1 persen dari seluruh website yang sistem manajemen kontennya diketahui, per 24 Juli 2026. Laporan Search Engine Journal yang mengutip W3Techs pada 23 November 2026 menyebut WordPress berada di 38,4 persen dari semua website, turun dari 43,2 persen setahun sebelumnya. Pangsanya memang menyusut, tetapi WordPress tetap menjadi sistem pembuat website yang paling banyak dijumpai.",
+          "Karena itulah banyak peserta magang web development menerima tugas WordPress. Tugasnya meliputi memasang dan mengatur WordPress, memilih tema, menyusun halaman dengan page builder, memasang plugin yang dibutuhkan, mengelola konten, dan melakukan pemeliharaan rutin. Bagi siswa yang ingin mendalami topik ini,<a href=\"/blog/magang-wordpress-untuk-pemula\">artikel magang WordPress untuk pemula</a> membahas tugasnya lebih rinci.",
+          "Magang WordPress tidak menggantikan belajar kode. Peserta yang paham HTML, CSS, dan sedikit PHP atau JavaScript biasanya lebih cepat memecahkan masalah tampilan dan fungsi yang tidak bisa diselesaikan hanya dengan pengaturan di dasbor.",
+        ],
+      },
+      {
+        heading: "Bagaimana proyek website nyata dikerjakan oleh anak magang?",
+        body: [
+          "Proyek website nyata pada umumnya berjalan dari pemahaman kebutuhan, rancangan halaman, pembuatan, pengujian, hingga serah terima, dan peserta magang terlibat sesuai kemampuannya.",
+          "PixxelPro Digital menjalankan program magang yang bertujuan memberi peserta pengalaman mengerjakan proyek digital nyata sekaligus membangun portofolio. Sebagai penyedia jasa pembuatan website, PixxelPro Digital menempatkan pembuatan website sebagai salah satu bidang kerjanya, sehingga peserta dapat belajar dari alur kerja yang sesungguhnya. Tugas yang tepat tetap ditentukan saat pelaksanaan, sesuai kesepakatan dan kebutuhan proyek yang berjalan.",
+        ],
+      },
+      {
+        heading: "Bagaimana alur proyek website dari brief sampai serah terima?",
+        body: [
+          "Alur proyek website umumnya terdiri dari lima tahap. Tahap pertama adalah memahami brief, yaitu tujuan website, target pengunjung, dan halaman yang dibutuhkan. Tahap kedua adalah menyusun rancangan atau wireframe halaman. Tahap ketiga adalah membangun halaman dengan kode atau WordPress. Tahap keempat adalah pengujian di berbagai perangkat dan browser. Tahap kelima adalah revisi dan serah terima.",
+          "Peserta magang pemula biasanya mulai dari bagian yang risikonya rendah, misalnya membangun satu halaman atau satu komponen, lalu mengambil tanggung jawab yang lebih besar seiring meningkatnya kemampuan.",
+        ],
+      },
+      {
+        heading: "Bagaimana peserta dari jurusan berbeda berkolaborasi?",
+        body: [
+          "Proyek website jarang dikerjakan satu orang. Peserta jurusan Rekayasa Perangkat Lunak lazim menangani kode dan fungsi. Peserta Multimedia dan Desain Komunikasi Visual menyiapkan aset visual serta rancangan tampilan. Peserta Bisnis Digital dapat membantu menyusun konten, struktur halaman, dan kebutuhan SEO. Peserta Teknik Komputer dan Jaringan dapat belajar tentang domain, hosting, dan keamanan dasar website.",
+          "Kolaborasi lintas jurusan ini membuat peserta memahami bahwa website yang baik lahir dari kerja sama, bukan hanya dari kode yang benar.",
+        ],
+      },
+      {
+        heading: "Kesalahan apa yang sering terjadi pada anak magang web development?",
+        body: [
+          "Kesalahan umum anak magang web development meliputi melewati dasar, menyalin kode tanpa paham, mengabaikan tampilan ponsel, tidak memakai Git, dan enggan bertanya kepada mentor.",
+          "Kesalahan pertama adalah melompat ke kerangka kerja populer sebelum paham HTML, CSS, dan JavaScript murni. Akibatnya, ketika kode bermasalah, peserta tidak tahu bagian mana yang harus diperiksa.",
+          "Kesalahan kedua adalah menyalin kode dari internet tanpa memahami cara kerjanya. Kode salinan sering membawa gaya atau fungsi yang bentrok dengan bagian lain, dan peserta kesulitan memperbaikinya ketika mentor bertanya alasan sebuah baris ditulis.",
+          "Kesalahan ketiga adalah menguji website hanya di layar laptop. Sebagian besar pengunjung membuka website lewat ponsel, sehingga tampilan di layar kecil harus selalu diperiksa. Kesalahan lain yang sering muncul adalah tidak memakai Git sehingga riwayat pekerjaan hilang, serta ragu bertanya sehingga masalah kecil membengkak menjadi keterlambatan.",
+          "Peserta yang terbiasa mencatat kendala harian, mencoba memecahkannya terlebih dahulu, lalu bertanya dengan menyertakan hasil percobaannya biasanya berkembang jauh lebih cepat.",
+        ],
+      },
+      {
+        heading: "Bagaimana mempersiapkan diri sebelum magang web development?",
+        body: [
+          "Persiapan sebelum magang web development yang efektif adalah berlatih membuat tiga halaman sederhana, menyiapkan akun GitHub, dan terbiasa membaca dokumentasi resmi.",
+          "Persiapan tidak harus rumit. Peserta cukup menyiapkan laptop dengan editor kode, membuat akun GitHub, dan menyelesaikan beberapa latihan kecil, seperti halaman profil, halaman layanan, dan halaman kontak dengan formulir. Tiga halaman itu sudah cukup untuk menunjukkan pemahaman dasar kepada mentor.",
+          "Stack Overflow Developer Survey 2025 mencatat dokumentasi teknis sebagai sumber belajar coding yang paling banyak dipakai, yaitu 68 persen responden. Kebiasaan membaca dokumentasi resmi seperti MDN Web Docs akan sangat membantu peserta mandiri dalam mencari jawaban.",
+          "Peserta juga sebaiknya mencoba memasang WordPress di komputer sendiri, menyiapkan daftar pertanyaan untuk mentor, dan menetapkan target belajar mingguan. Sikap proaktif dan rajin bertanya sering dinilai sama pentingnya dengan kemampuan teknis.",
+        ],
+      },
+      {
+        heading: "Bagaimana hasil magang diubah menjadi portofolio website?",
+        body: [
+          "Hasil magang web development diubah menjadi portofolio dengan memilih proyek terbaik, menuliskan masalah dan solusinya, lalu menampilkannya lewat repositori GitHub atau website pribadi.",
+          "Portofolio yang kuat memuat tiga hal, yaitu tautan atau tangkapan layar hasil kerja, penjelasan peran peserta, dan teknologi yang dipakai. Cerita singkat tentang masalah yang dipecahkan membuat portofolio jauh lebih meyakinkan daripada sekadar daftar proyek.",
+          "Hasil kerja untuk klien perlu ditampilkan dengan izin dan tanpa membuka data rahasia. Pembahasan lengkap tentang jenis proyek, cara mendokumentasikannya, dan etika penayangannya ada pada artikel<a href=\"/blog/proyek-website-untuk-portofolio\">proyek website untuk portofolio anak magang</a>.",
+        ],
+      },
+      {
+        heading: "Siapa yang cocok magang di PixxelPro Digital dan bagaimana cara mendaftar?",
+        body: [
+          "PixxelPro Digital di Malang menerima peserta magang siswa SMK dan mahasiswa dari Bisnis Digital, RPL, Multimedia, DKV, dan TKJ, termasuk peserta dari luar kota.",
+          "PixxelPro Digital bergerak di bidang layanan digital profesional, meliputi digital marketing, jasa pembuatan website, SEO, social media marketing, branding online, copywriting, dan jurnalistik. Perusahaan ini sekaligus menjadi wadah pengembangan keterampilan dan pengalaman kerja bagi siswa SMK dan mahasiswa.",
+          "Program magang bertujuan memberi pengalaman kerja nyata, mengembangkan keterampilan sesuai jurusan, membangun portofolio, dan meningkatkan kesiapan menghadapi dunia kerja. Sistem pelaksanaannya mengikuti kesepakatan, dan peserta dari luar Malang Raya juga terbuka untuk bergabung.",
+          "Siswa atau mahasiswa yang tertarik dapat mengenal program lebih jauh melalui<a href=\"/\">situs resmi PixxelPro Digital</a> dan menghubungi tim untuk membahas jurusan, jadwal, serta bidang yang diminati. Bagi sekolah dan kampus yang mencari mitra magang, jalur komunikasi yang sama dapat dipakai untuk berdiskusi.",
+        ],
+      },
+    ],
+    conclusion: "Tugas anak magang web development berkembang dari HTML dan CSS dasar menuju proyek website nyata, dan hasilnya paling bernilai bila didokumentasikan sebagai portofolio.",
+    conclusionClosing: "Ringkasnya, mulailah dari HTML dan CSS, lanjutkan ke JavaScript dan Git, kenali WordPress, lalu ambil bagian dalam proyek website nyata. Catat setiap pekerjaan, rajin bertanya, dan simpan hasil terbaik untuk portofolio. Bagi siswa SMK dan mahasiswa yang ingin merasakan proyek digital nyata, PixxelPro Digital di Malang membuka program magang sesuai kesepakatan. Kunjungi<a href=\"/\">situs resmi PixxelPro Digital</a> untuk mengenal program dan menghubungi tim. Topik lanjutan tersedia pada artikel<a href=\"/blog/kegiatan-pkl-web-development\">kegiatan PKL web development untuk siswa SMK jurusan RPL</a>.",
+    faqs: [
+      {
+        question: "Apakah anak magang web development harus sudah jago coding?",
+        answer: "Tidak harus. Peserta magang web development cukup memahami dasar HTML dan CSS serta mau belajar. Mentor biasanya menyesuaikan tugas dengan kemampuan awal, lalu meningkatkan tingkat kesulitannya secara bertahap.",
+      },
+      {
+        question: "Apa yang dikerjakan anak magang programmer setiap hari?",
+        answer: "Aktivitas harian anak magang programmer umumnya meliputi mengerjakan tugas halaman atau fitur, memperbaiki bug, memperbarui kode di Git, berdiskusi dengan mentor, dan mencatat kemajuan. Isi pastinya bergantung pada proyek yang sedang berjalan.",
+      },
+      {
+        question: "Apakah magang WordPress cukup untuk bekerja sebagai web developer?",
+        answer: "Magang WordPress adalah bekal yang baik, tetapi lebih kuat bila dipadukan dengan pemahaman HTML, CSS, dan JavaScript. Kombinasi keduanya membuat peserta mampu menangani pekerjaan berbasis CMS maupun kode manual.",
+      },
+      {
+        question: "Proyek website apa yang cocok untuk portofolio pemula?",
+        answer: "Proyek yang cocok untuk pemula antara lain website profil pribadi, halaman pendaratan untuk usaha kecil, blog sederhana, dan fitur interaktif kecil berbasis JavaScript. Proyek dengan penjelasan yang jelas lebih bernilai daripada proyek besar yang tidak terdokumentasi.",
+      },
+      {
+        question: "Apakah PixxelPro Digital menerima peserta magang dari luar kota?",
+        answer: "Ya. PixxelPro Digital menerima peserta magang dari wilayah Malang Raya dan juga terbuka bagi peserta dari luar kota. Teknis pelaksanaannya dibahas dan disepakati bersama tim.",
+      },
+      {
+        question: "Jurusan apa saja yang bisa mengikuti magang di PixxelPro Digital?",
+        answer: "Program magang PixxelPro Digital terutama menerima peserta dari jurusan Bisnis Digital, Rekayasa Perangkat Lunak, Multimedia, Desain Komunikasi Visual, dan Teknik Komputer dan Jaringan.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar Magang Web Development",
+      title: "Siap Belajar Web Development Langsung dari Proyek Nyata?",
+      desc: "Gabung program magang di PixxelPro Digital Malang. Belajar HTML, CSS, JavaScript, WordPress, dan kerjakan proyek website nyata di bawah bimbingan mentor.",
       btnLabel: "Hubungi via WhatsApp",
-      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20dan%20tertarik%20dengan%20program%20PKL.",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20tertarik%20dengan%20program%20magang%20web%20development%20dan%20ingin%20konsultasi.",
     },
   },
 
