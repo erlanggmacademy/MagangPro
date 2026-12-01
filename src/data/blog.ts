@@ -67,12 +67,128 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
 
+  // post-51: pkl-tkj-perusahaan-digital-website (Cluster 3, 1 Desember 2026)
+  {
+    id: "post-51",
+    slug: "pkl-tkj-perusahaan-digital-website",
+    title: "PKL TKJ di Perusahaan Digital dan Website, Apakah Cocok?",
+    metaTitle: "PKL TKJ di Perusahaan Digital dan Website, Apakah Cocok?",
+    excerpt: "Pahami peluang PKL TKJ di perusahaan digital dan website, contoh tugas infrastruktur, batas akses, serta cara mengajukan penempatan di Malang.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "1 Desember 2026",
+    isoDate: "2026-12-01T08:00:00+07:00",
+    readTime: "12 menit baca",
+    featured: false,
+    image: "/images/blog/PixxelPro-Malang-SMK-Program.webp",
+    imageAlt: "Suasana program PKL siswa SMK jurusan TKJ di lingkungan perusahaan digital PixxelPro Malang",
+    secondImage: {
+      src: "/images/blog/Digital-Talent-Development-Malang.webp",
+      alt: "Pengembangan talenta digital dan pembelajaran infrastruktur TI siswa PKL di Malang",
+      caption: "Kegiatan pembinaan kompetensi digital dan dukungan infrastruktur TI bagi peserta PKL di Malang.",
+    },
+    readAlso: {
+      title: "Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang",
+      slug: "tempat-pkl-jurusan-rpl-tkj-malang",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "PKL TKJ di perusahaan digital",
+      "PKL TKJ website",
+      "tempat PKL TKJ Malang",
+      "Teknik Komputer dan Jaringan",
+      "infrastruktur IT PKL",
+      "PixxelPro Digital",
+    ],
+    intro: "PKL TKJ di perusahaan digital dapat sesuai jika siswa memperoleh tugas jaringan, perangkat, server, atau dukungan infrastruktur. Nama perusahaan yang bergerak di bidang website saja belum cukup untuk memastikan kecocokan penempatan.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [],
+        list: [
+          "Perusahaan digital cocok untuk TKJ jika memiliki aktivitas infrastruktur dan dukungan IT.",
+          "Bedakan pekerjaan jaringan TKJ dari pengembangan aplikasi RPL.",
+          "Gunakan simulasi atau observasi jika akses ke server produksi dibatasi.",
+        ],
+      },
+      {
+        heading: "Apakah siswa TKJ bisa PKL di perusahaan digital atau pengembang website?",
+        body: [
+          "Siswa TKJ dapat menjalani PKL di perusahaan digital atau pengembang website apabila perusahaan tersebut memiliki pekerjaan infrastruktur, jaringan, perangkat, server, atau dukungan teknis yang sesuai dengan kompetensi TKJ. Nama perusahaan yang bergerak di bidang digital tidak otomatis membuat seluruh posisi cocok untuk siswa TKJ. Kesesuaian perlu dilihat dari aktivitas dan pembimbing yang tersedia.",
+          "Perusahaan pengembang website biasanya berfokus pada perangkat lunak, desain, konten, dan pengelolaan aplikasi. Namun, sebagian perusahaan juga mengelola jaringan kantor, perangkat kerja, konektivitas, server pengembangan, backup, atau dukungan teknis internal. Area inilah yang dapat menjadi ruang belajar TKJ jika perusahaan mengizinkan dan memiliki mentor.",
+          "Sebelum mengajukan PKL, siswa perlu menjelaskan bahwa tujuan utamanya adalah mempelajari kompetensi jaringan dan dukungan infrastruktur, bukan mengambil alih pekerjaan programmer. Mintalah contoh aktivitas yang mungkin diberikan kepada peserta TKJ. Jika perusahaan hanya memiliki pekerjaan pemrograman tanpa aktivitas teknis jaringan, tempat tersebut mungkin lebih sesuai untuk jurusan RPL.",
+        ],
+      },
+      {
+        heading: "Aktivitas TKJ apa yang mungkin tersedia di perusahaan digital?",
+        body: [
+          "Di perusahaan digital, aktivitas TKJ dapat berupa inventarisasi laptop dan komputer, pemeriksaan konektivitas kantor, penataan kabel, dokumentasi perangkat, instalasi perangkat lunak sesuai standar, dan pencatatan tiket bantuan. Tugas ini membantu siswa memahami bagaimana infrastruktur mendukung produktivitas tim pengembang dan operasional perusahaan.",
+          "Jika perusahaan memiliki server atau layanan cloud, siswa mungkin dapat mempelajari konsep dasar pemantauan, backup, pengelolaan akun, atau dokumentasi infrastruktur melalui lingkungan demonstrasi. Akses langsung ke server produksi biasanya dibatasi karena risiko gangguan dan kebocoran data. Materi dapat dijelaskan melalui observasi atau simulasi tanpa memberi hak akses yang tidak diperlukan.",
+          "Siswa juga dapat mengamati koordinasi antara tim jaringan, pengembang, dan pengguna internal. Contohnya, gangguan akses aplikasi mungkin berkaitan dengan koneksi lokal, DNS, perangkat pengguna, atau layanan eksternal. Pembelajaran lintas tim membantu siswa memahami proses diagnosis tanpa harus mengubah sistem. Setiap tindakan teknis tetap memerlukan persetujuan pembimbing.",
+        ],
+      },
+      {
+        heading: "Bagaimana membedakan tugas TKJ dan RPL di perusahaan website?",
+        body: [
+          "Tugas RPL berhubungan dengan perancangan, pembuatan, pengujian, dan pemeliharaan perangkat lunak. Contohnya membuat komponen halaman, memperbaiki bug aplikasi, menguji formulir, atau menulis dokumentasi teknis. Tugas TKJ berhubungan dengan jaringan dan infrastruktur, seperti memeriksa konektivitas, mengelola inventaris perangkat, dan membantu dukungan teknis.",
+          "Beberapa aktivitas dapat bersinggungan. Misalnya, pengelolaan server web memerlukan pemahaman sistem operasi, jaringan, keamanan, dan aplikasi. Pembagian tugas harus disesuaikan dengan kompetensi siswa dan arahan sekolah. Siswa TKJ dapat mempelajari konsep layanan web dari sisi infrastruktur tanpa harus bertanggung jawab menulis kode aplikasi.",
+          "Perbedaan ini penting agar penempatan tidak sekadar mengikuti nama perusahaan. Saat wawancara, siswa dapat bertanya siapa tim pembimbingnya, tugas harian apa yang mungkin diberikan, dan kompetensi apa yang akan dipelajari. Jawaban yang spesifik menjadi dasar menilai apakah tempat tersebut benar-benar cocok.",
+        ],
+      },
+      {
+        heading: "Bagaimana mengajukan PKL TKJ ke perusahaan digital di Malang?",
+        body: [
+          "Mulai dengan memeriksa profil perusahaan dan layanan yang ditawarkan. Cari bukti bahwa perusahaan memiliki tim IT internal, pengelolaan perangkat, jaringan kantor, server, atau dukungan teknis. Jangan mengandalkan deskripsi singkat di media sosial saja. Gunakan situs resmi dan kanal kontak yang dapat diverifikasi.",
+          "Pada surat atau email pengajuan, sebutkan jurusan TKJ secara jelas, periode PKL, durasi, asal sekolah, dan kompetensi yang ingin dipelajari. Jelaskan minat pada dukungan infrastruktur, pemeliharaan perangkat, atau jaringan kantor. Lampirkan surat pengantar dan CV sesuai persyaratan. Jangan mengirim dokumen identitas sensitif melalui kanal yang tidak jelas.",
+          "Saat perusahaan merespons, pastikan ruang lingkup tugas, pembimbing, jam kerja, aturan keamanan, dan persetujuan sekolah dibicarakan. Jika perusahaan menawarkan tugas yang sebagian besar berupa pembuatan website, jelaskan kembali fokus kompetensi TKJ dan tanyakan apakah tersedia tugas infrastruktur. Terima penempatan setelah seluruh pihak memahami tujuan pembelajaran.",
+        ],
+      },
+      {
+        heading: "Apa batasan akses yang harus dipahami siswa TKJ?",
+        body: [
+          "Perusahaan digital dapat mengelola data pelanggan, kode sumber, akun cloud, domain, server, dan sistem internal. Informasi tersebut tidak boleh diakses tanpa izin. Siswa hanya boleh menggunakan akun dan perangkat yang diberikan untuk tugas yang telah ditetapkan, serta harus mengikuti kebijakan kata sandi dan autentikasi perusahaan.",
+          "Jangan menguji keamanan situs, memindai port, mencoba masuk ke panel admin, atau mengubah DNS dan konfigurasi server tanpa persetujuan eksplisit. Bahkan aktivitas yang terlihat sederhana dapat menyebabkan layanan terganggu. Jika ingin belajar, minta lingkungan latihan atau demonstrasi yang memang disediakan untuk peserta PKL.",
+          "Dokumentasi untuk laporan sekolah perlu disusun secara aman. Gunakan diagram sederhana yang telah disetujui, samarkan alamat internal, dan jangan mencantumkan kredensial. Mintalah pembimbing memeriksa lampiran teknis sebelum laporan dikumpulkan atau dipublikasikan sebagai portofolio.",
+        ],
+        bodyAfter: [
+          "Untuk panduan utama perbandingan dan cara memilih tempat PKL, baca <a href=\"/blog/tempat-pkl-jurusan-rpl-tkj-malang\">Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang</a>.",
+        ],
+      },
+    ],
+    conclusion: "Perusahaan digital atau pengembang website dapat menjadi tempat PKL TKJ jika tersedia tugas infrastruktur yang relevan. Pastikan perusahaan memahami tujuan kompetensi TKJ dan mampu menyediakan pembimbing.",
+    conclusionClosing: "Jika pekerjaan yang tersedia hanya pemrograman, pertimbangkan kembali kecocokannya atau diskusikan alternatif dengan sekolah. Keselamatan sistem dan kerahasiaan data harus selalu dijaga.",
+    faqs: [
+      {
+        question: "Apakah siswa TKJ boleh PKL di software house?",
+        answer: "Boleh dipertimbangkan jika software house memiliki pekerjaan jaringan, perangkat, server, atau dukungan IT yang relevan serta bersedia membimbing siswa.",
+      },
+      {
+        question: "Apakah siswa TKJ harus belajar membuat website?",
+        answer: "Tidak menjadi kompetensi utama TKJ. Pengetahuan dasar web dapat membantu memahami layanan jaringan, tetapi tugas utama sebaiknya tetap sesuai kompetensi TKJ dan ketentuan sekolah.",
+      },
+      {
+        question: "Apakah siswa boleh mengelola server perusahaan?",
+        answer: "Hanya jika perusahaan memberi izin dan pengawasan yang jelas. Untuk peserta PKL, observasi, dokumentasi, dan simulasi sering lebih tepat daripada akses administratif ke sistem produksi.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar PKL TKJ Malang",
+      title: "Ingin Konsultasi Penempatan PKL Jurusan TKJ di Malang?",
+      desc: "Tanyakan ketersediaan posisi dukungan infrastruktur IT, jaringan kantor, dan pembimbingan PKL di PixxelPro Digital Malang.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20jurusan%20TKJ%20dan%20ingin%20konsultasi%20program%20PKL%20di%20Malang.",
+    },
+  },
+
   // post-49: tempat-pkl-rpl-malang (Cluster 1, 30 November 2026)
   {
     id: "post-49",
     slug: "tempat-pkl-rpl-malang",
-    title: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
-    metaTitle: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
+    title: "Tempat PKL RPL di Malang, Kriteria Perusahaan dan Persiapannya",
+    metaTitle: "Tempat PKL RPL di Malang, Kriteria Perusahaan dan Persiapannya",
     excerpt: "Pelajari cara memilih tempat PKL RPL di Malang, mengenali perusahaan pengembang, menyiapkan portofolio, dan mengajukan PKL dengan lebih terarah.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
@@ -80,7 +196,7 @@ export const blogPosts: BlogPost[] = [
     isoDate: "2026-11-30T18:00:00+07:00",
     readTime: "12 menit baca",
     featured: false,
-    image: "/images/blog/code-generated-file-pixxelpro-workspace-mentoring.webp",
+    image: "/images/blog/PixxelPro-Exterior-View-and-Team-Welcome.webp",
     imageAlt: "Suasana mentoring dan bimbingan siswa PKL jurusan RPL di ruang kerja digital agency Malang",
     secondImage: {
       src: "/images/blog/belajar-pixxelpro.webp",
@@ -88,7 +204,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Kegiatan pendampingan teknis dan diskusi proyek bagi peserta PKL jurusan Rekayasa Perangkat Lunak.",
     },
     readAlso: {
-      title: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
+      title: "Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang",
       slug: "tempat-pkl-jurusan-rpl-tkj-malang",
     },
     author: {
@@ -155,7 +271,7 @@ export const blogPosts: BlogPost[] = [
           "Panduan PKL Direktorat Jenderal Pendidikan Vokasi edisi revisi 2024 menekankan perencanaan, pelaksanaan, dan evaluasi PKL sebagai pembelajaran. Karena itu, koordinasi sekolah dan tempat kerja penting. Siswa dapat membawa catatan perkembangan saat konsultasi sehingga guru memiliki dasar untuk membantu menyelesaikan kendala penempatan.",
         ],
         bodyAfter: [
-          "Untuk membandingkan antara jurusan RPL dan TKJ secara menyeluruh, baca panduan utama <a href=\"/blog/tempat-pkl-jurusan-rpl-tkj-malang\">Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih</a>.",
+          "Untuk membandingkan antara jurusan RPL dan TKJ secara menyeluruh, baca panduan utama <a href=\"/blog/tempat-pkl-jurusan-rpl-tkj-malang\">Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang</a>.",
         ],
       },
     ],
@@ -188,8 +304,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: "post-50",
     slug: "tempat-pkl-jurusan-rpl-tkj-malang",
-    title: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
-    metaTitle: "Tempat PKL Jurusan RPL dan TKJ di Malang: Panduan Memilih",
+    title: "Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang",
+    metaTitle: "Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang",
     excerpt: "Temukan panduan memilih tempat PKL jurusan RPL dan TKJ di Malang, jenis perusahaan, persiapan, dan tips pengajuan. Siapkan pilihan PKL yang tepat.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
@@ -205,7 +321,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Lingkungan kerja dan fasilitas praktik IT yang menunjang kegiatan PKL siswa RPL dan TKJ.",
     },
     readAlso: {
-      title: "Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya",
+      title: "Tempat PKL RPL di Malang, Kriteria Perusahaan dan Persiapannya",
       slug: "tempat-pkl-rpl-malang",
     },
     author: {
@@ -258,7 +374,7 @@ export const blogPosts: BlogPost[] = [
           "Tempat yang hanya meminta siswa mengetik dokumen atau melakukan pekerjaan administrasi sepanjang periode PKL belum tentu memberi pengalaman RPL yang memadai. Tugas administrasi sesekali masih wajar, tetapi program utama perlu memiliki hubungan jelas dengan pengembangan perangkat lunak. Sebelum menerima tawaran, mintalah gambaran proyek, perangkat yang digunakan, jenis tugas pemula, dan siapa yang akan memberi umpan balik.",
         ],
         bodyAfter: [
-          "Pembahasan kriteria perusahaan khusus jurusan ini dapat dibaca di panduan <a href=\"/blog/tempat-pkl-rpl-malang\">Tempat PKL RPL di Malang: Kriteria Perusahaan dan Persiapannya</a>.",
+          "Pembahasan kriteria perusahaan khusus jurusan ini dapat dibaca di panduan <a href=\"/blog/tempat-pkl-rpl-malang\">Tempat PKL RPL di Malang, Kriteria Perusahaan dan Persiapannya</a>.",
         ],
       },
       {
@@ -366,7 +482,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "post-45",
     slug: "syarat-pkl-siswa-smk",
-    title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
+    title: "Syarat PKL Siswa SMK di Digital Agency, Panduan Lengkap 2026",
     metaTitle: "Syarat PKL Siswa SMK di Digital Agency 2026",
     excerpt: "Ketahui syarat PKL siswa SMK di digital agency: surat pengantar, jurusan yang cocok, portofolio, dan cara daftar di PixxelPro Digital Malang. Pelajari di sini.",
     category: "Panduan Magang",
@@ -383,7 +499,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Siswa SMK melakukan aktivitas praktik kerja lapangan di kantor digital agency.",
     },
     readAlso: {
-      title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
+      title: "Syarat Magang Digital Agency, Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
       slug: "syarat-magang-digital-agency",
     },
     author: {
@@ -537,8 +653,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: "post-46",
     slug: "syarat-magang-digital-agency",
-    title: "Syarat Magang Digital Agency: Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
-    metaTitle: "Syarat Magang Digital Agency 2026: Panduan Lengkap",
+    title: "Syarat Magang Digital Agency, Panduan Lengkap untuk Siswa dan Mahasiswa 2026",
+    metaTitle: "Syarat Magang Digital Agency 2026, Panduan Lengkap",
     excerpt: "Pelajari syarat magang digital agency 2026 untuk siswa SMK dan mahasiswa: berkas, skill, tahap seleksi, dan tips lolos. Baca panduan lengkapnya sekarang.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
@@ -554,7 +670,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Berkas lamaran magang tertata rapi di meja kantor digital agency.",
     },
     readAlso: {
-      title: "Syarat PKL Siswa SMK di Digital Agency: Panduan Lengkap 2026",
+      title: "Syarat PKL Siswa SMK di Digital Agency, Panduan Lengkap 2026",
       slug: "syarat-pkl-siswa-smk",
     },
     author: {
@@ -762,7 +878,7 @@ export const blogPosts: BlogPost[] = [
     id: "post-47",
     slug: "magang-pixxelpro-digital-wfh-wfo",
     title: "Magang di PixxelPro Digital Bisa WFH atau WFO? Ini Sistemnya",
-    metaTitle: "Magang di PixxelPro Digital: WFH atau WFO? Ini Sistemnya",
+    metaTitle: "Magang di PixxelPro Digital, WFH atau WFO? Ini Sistemnya",
     excerpt: "Cari tahu sistem magang PixxelPro Digital yang fleksibel WFH atau WFO sesuai tugas dan kesepakatan. Kenali prosesnya sebelum mendaftar.",
     category: "Panduan Magang",
     categorySlug: "panduan-magang",
@@ -973,7 +1089,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Tim peserta magang dan mentor meninjau rancangan halaman website klien pada layar monitor dalam proyek website nyata.",
     },
     readAlso: {
-      title: "Kegiatan Anak RPL saat PKL di Digital Agency: Tugas, Proyek, dan Keterampilan",
+      title: "Kegiatan Anak RPL saat PKL di Digital Agency, Tugas, Proyek, dan Keterampilan",
       slug: "kegiatan-anak-rpl-saat-pkl",
     },
     author: {
@@ -1162,7 +1278,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-39',
     slug: 'magang-social-media-mahasiswa',
     title: 'Magang Social Media Mahasiswa untuk Belajar Strategi Konten dan Komunitas Digital',
-    metaTitle: 'Magang Social Media Mahasiswa: Strategi Konten & Komunitas',
+    metaTitle: 'Magang Social Media Mahasiswa, Strategi Konten & Komunitas',
     excerpt: 'Magang social media mahasiswa mengajarkan perencanaan konten, pengelolaan komunitas, dan evaluasi performa. Pelajari peran, tantangan, dan tips sukses.',
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
@@ -1541,8 +1657,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'post-37',
     slug: 'kegiatan-anak-rpl-saat-pkl',
-    title: 'Kegiatan Anak RPL Saat PKL: Tugas Harian, Mingguan, dan Logbook',
-    metaTitle: 'Kegiatan Anak RPL Saat PKL: Tugas Harian dan Logbook',
+    title: 'Kegiatan Anak RPL Saat PKL, Tugas Harian, Mingguan, dan Logbook',
+    metaTitle: 'Kegiatan Anak RPL Saat PKL, Tugas Harian dan Logbook',
     excerpt: 'Ingin tahu kegiatan anak RPL saat PKL? Pelajari tugas harian, fase kerja, cara mengisi logbook, dan tips agar PKL penuh pengalaman. Simak selengkapnya.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -1558,7 +1674,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Mentor membimbing siswa RPL di papan tugas kerja harian.',
     },
     readAlso: {
-      title: 'Tempat PKL RPL Malang: PKL Berbasis Proyek Website',
+      title: 'Tempat PKL RPL Malang, PKL Berbasis Proyek Website',
       slug: 'program-magang-pkl-rpl',
     },
     author: {
@@ -3250,7 +3366,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Diskusi alur kerja kalender konten dan proyek digital peserta magang di agensi.',
     },
     readAlso: {
-      title: 'SEO untuk Toko Online: Produk Mudah Ditemukan',
+      title: 'SEO untuk Toko Online, Produk Mudah Ditemukan',
       slug: 'seo-untuk-toko-online-umkm',
     },
     author: {
@@ -3357,8 +3473,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'post-16',
     slug: 'seo-untuk-toko-online-umkm',
-    title: 'SEO untuk Toko Online: Produk Mudah Ditemukan',
-    metaTitle: 'SEO untuk Toko Online: Produk Mudah Ditemukan',
+    title: 'SEO untuk Toko Online, Produk Mudah Ditemukan',
+    metaTitle: 'SEO untuk Toko Online, Produk Mudah Ditemukan',
     excerpt: 'SEO untuk toko online membantu halaman produk ditemukan melalui pencarian relevan. Pelajari struktur kategori, deskripsi produk, dan optimasi teknis.',
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
@@ -3374,7 +3490,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Penataan struktur kategori dan optimasi halaman produk toko online UMKM.',
     },
     readAlso: {
-      title: 'Optimasi Website UMKM: Dasar SEO yang Perlu Dibenahi',
+      title: 'Optimasi Website UMKM, Dasar SEO yang Perlu Dibenahi',
       slug: 'optimasi-website-umkm-dasar-seo',
     },
     author: {
@@ -3611,7 +3727,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-32',
     slug: 'pkl-smk',
     title: 'Program PKL SMK di PixxelPro Digital',
-    metaTitle: 'Tempat PKL SMK di Malang: Program Praktik & Cara Daftar',
+    metaTitle: 'Tempat PKL SMK di Malang, Program Praktik & Cara Daftar',
     excerpt: 'Cari tempat PKL SMK? Praktik langsung di bidang digital dengan pembimbingan. Melayani siswa Malang Raya & luar kota. Daftar sekarang!',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -3899,8 +4015,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'post-15',
     slug: 'optimasi-website-umkm-dasar-seo',
-    title: 'Optimasi Website UMKM: Dasar SEO yang Perlu Dibenahi',
-    metaTitle: 'Optimasi Website UMKM: Dasar SEO yang Perlu Dibenahi',
+    title: 'Optimasi Website UMKM, Dasar SEO yang Perlu Dibenahi',
+    metaTitle: 'Optimasi Website UMKM, Dasar SEO yang Perlu Dibenahi',
     excerpt: 'Optimasi website UMKM dimulai dari struktur halaman, konten bermanfaat, kecepatan, dan pengalaman pengguna. Periksa fondasi website bisnis Anda.',
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
@@ -4313,7 +4429,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-30',
     slug: 'program-magang',
     title: 'Program Magang PixxelPro Digital',
-    metaTitle: 'Tempat Magang Malang: Daftar PKL, Prakerin & Internship',
+    metaTitle: 'Tempat Magang Malang, Daftar PKL, Prakerin & Internship',
     excerpt: 'Cari tempat magang Malang? Pilih PKL, Prakerin, Magang Industri, atau Internship sesuai kompetensi. Melayani Malang Raya & luar kota.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -4436,7 +4552,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-29',
     slug: 'magang-mahasiswa',
     title: 'Program Magang Mahasiswa di PixxelPro Digital',
-    metaTitle: 'Magang Mahasiswa Web Developer: Program & Cara Mendaftar',
+    metaTitle: 'Magang Mahasiswa Web Developer, Program & Cara Mendaftar',
     excerpt: 'Magang mahasiswa web developer dengan proyek website dan pembimbingan. Melayani kampus Malang Raya & luar kota. Lihat syarat & cara daftar.',
     category: 'Internship Mahasiswa',
     categorySlug: 'internship-mahasiswa',
@@ -4579,7 +4695,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-28',
     slug: 'magang-digital-marketing',
     title: 'Program Magang Digital Marketing di PixxelPro Digital',
-    metaTitle: 'Magang Digital Marketing: Praktik Langsung & Cara Daftar',
+    metaTitle: 'Magang Digital Marketing, Praktik Langsung & Cara Daftar',
     excerpt: 'Magang digital marketing untuk mahasiswa & siswa SMK: praktik konten, media sosial, dan analisis dengan pembimbingan. Daftar sekarang!',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -5028,7 +5144,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Mahasiswa menguji tampilan website di ponsel.',
     },
     readAlso: {
-      title: 'Tempat PKL RPL Malang: PKL Berbasis Proyek Website',
+      title: 'Tempat PKL RPL Malang, PKL Berbasis Proyek Website',
       slug: 'program-magang-pkl-rpl',
     },
     author: {
@@ -5628,8 +5744,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'post-9',
     slug: 'program-magang-pkl-rpl',
-    title: 'Tempat PKL RPL Malang: PKL Berbasis Proyek Website',
-    metaTitle: 'Tempat PKL RPL Malang: PKL Berbasis Proyek Website',
+    title: 'Tempat PKL RPL Malang, PKL Berbasis Proyek Website',
+    metaTitle: 'Tempat PKL RPL Malang, PKL Berbasis Proyek Website',
     excerpt: 'Cari tempat PKL RPL di Malang? Program PKL RPL PixxelPro Digital berbasis proyek website untuk siswa SMK. Lihat kegiatan, persyaratan, dan cara mendaftar.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -5829,7 +5945,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Optimasi website dan strategi pemasaran digital agency terpadu untuk mendongkrak penjualan bisnis UMKM.',
     },
     readAlso: {
-      title: 'Digital Agency atau Freelancer: Pilihan untuk UMKM',
+      title: 'Digital Agency atau Freelancer, Pilihan untuk UMKM',
       slug: 'digital-agency-atau-freelancer-umkm',
     },
     author: {
@@ -5938,7 +6054,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-7',
     slug: 'digital-agency-atau-freelancer-umkm',
     title: 'Perbedaan Digital Agency dan Freelancer untuk UMKM',
-    metaTitle: 'Digital Agency atau Freelancer: Pilihan untuk UMKM',
+    metaTitle: 'Digital Agency atau Freelancer, Pilihan untuk UMKM',
     excerpt: 'Bandingkan digital agency dan freelancer untuk UMKM dari biaya, keahlian, komunikasi, dan kapasitas. Pilih model kerja sesuai kebutuhan bisnis.',
     category: 'Digital Agency',
     categorySlug: 'digital-agency',
@@ -6064,7 +6180,7 @@ export const blogPosts: BlogPost[] = [
     id: 'post-44',
     slug: 'perbedaan-magang-pkl-internship',
     title: 'Perbedaan Magang, PKL, dan Internship Beserta Tujuannya',
-    metaTitle: 'Perbedaan Magang, PKL, dan Internship: Tujuan dan Manfaat',
+    metaTitle: 'Perbedaan Magang, PKL, dan Internship, Tujuan dan Manfaat',
     excerpt: 'Kenali perbedaan magang, PKL, dan internship, tujuan, manfaat, serta cara memilih program pengalaman kerja yang sesuai. Pelajari dan siapkan diri.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -7055,8 +7171,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 'post-41',
     slug: 'tempat-pkl-jurusan-rpl-malang',
-    title: 'Tempat PKL Jurusan RPL Malang: Panduan Memilih dan Mendaftar',
-    metaTitle: 'Tempat PKL Jurusan RPL Malang: Panduan Lengkap 2026',
+    title: 'Tempat PKL Jurusan RPL Malang, Panduan Memilih dan Mendaftar',
+    metaTitle: 'Tempat PKL Jurusan RPL Malang, Panduan Lengkap 2026',
     excerpt: 'Cari tempat PKL jurusan RPL Malang? Kenali jenis tempat, cara memilih, syarat, dan tips diterima agar PKL lancar. Baca panduan lengkapnya sekarang juga.',
     category: 'Panduan Magang',
     categorySlug: 'panduan-magang',
@@ -7072,7 +7188,7 @@ export const blogPosts: BlogPost[] = [
       caption: 'Siswa RPL berdiskusi dengan mentor mengenai proyek pengembangan web selama PKL.',
     },
     readAlso: {
-      title: 'Kegiatan Anak RPL Saat PKL: Tugas Harian, Mingguan, dan Logbook',
+      title: 'Kegiatan Anak RPL Saat PKL, Tugas Harian, Mingguan, dan Logbook',
       slug: 'kegiatan-anak-rpl-saat-pkl',
     },
     author: {
