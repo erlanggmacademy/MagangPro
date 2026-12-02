@@ -67,6 +67,30 @@ const articleSchema = {
           text: faq.answer
         }
       }))
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `https://pixxelpro.web.id/blog/${post.slug}#breadcrumb`,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Beranda',
+          item: 'https://pixxelpro.web.id/'
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Blog',
+          item: 'https://pixxelpro.web.id/blog'
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: post.title,
+          item: `https://pixxelpro.web.id/blog/${post.slug}`
+        }
+      ]
     }
   ]
 };
