@@ -765,6 +765,123 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
+  // post-56: tempat-pkl-tkj-malang (Cluster 2, 1 Desember 2026)
+  {
+    id: "post-56",
+    slug: "tempat-pkl-tkj-malang",
+    title: "Tempat PKL TKJ di Malang, Pilihan Perusahaan dan Kegiatan Praktik",
+    metaTitle: "Tempat PKL TKJ di Malang, Pilihan Perusahaan dan Kegiatan Praktik",
+    excerpt: "Cari tahu tempat PKL TKJ di Malang, jenis perusahaan jaringan, contoh kegiatan praktik, persiapan dokumen, dan prinsip keselamatan selama PKL.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "1 Desember 2026",
+    isoDate: "2026-12-01T07:00:00+07:00",
+    readTime: "12 menit baca",
+    featured: false,
+    image: "/images/blog/PixxelPro-Digital-Malang-Mentoring.webp",
+    imageAlt: "Suasana bimbingan dan mentoring peserta PKL jurusan TKJ di lingkungan digital agency Malang",
+    secondImage: {
+      src: "/images/blog/PixxelPro-Networking-Center-Mentorship.webp",
+      alt: "Pendampingan teknis dan pembelajaran praktik jaringan komputer siswa SMK jurusan TKJ di Malang",
+      caption: "Kegiatan praktik jaringan komputer dan pendampingan keselamatan kerja bersama mentor bagi siswa TKJ.",
+    },
+    readAlso: {
+      title: "Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang",
+      slug: "tempat-pkl-jurusan-rpl-tkj-malang",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "tempat PKL TKJ di Malang",
+      "PKL TKJ Malang",
+      "kegiatan PKL TKJ",
+      "perusahaan jaringan Malang",
+      "Teknik Komputer dan Jaringan",
+      "PixxelPro Digital",
+    ],
+    intro: "Tempat PKL TKJ di Malang yang sesuai menyediakan aktivitas jaringan komputer, perangkat, konektivitas, atau dukungan teknis. Siswa perlu memastikan tugas praktik aman, relevan dengan kompetensi, dan didampingi teknisi yang bertanggung jawab.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Cari perusahaan dengan aktivitas jaringan, perangkat, konektivitas, atau dukungan IT.",
+          "Tanyakan tugas praktik dan prosedur keselamatan sebelum menerima penempatan.",
+          "Jangan mengubah jaringan aktif atau mengakses informasi internal tanpa izin.",
+        ],
+      },
+      {
+        heading: "Apa saja tempat PKL yang sesuai untuk jurusan TKJ di Malang?",
+        body: [
+          "Tempat PKL TKJ yang sesuai adalah organisasi yang memiliki aktivitas nyata terkait jaringan komputer, perangkat keras, konektivitas, server, atau dukungan teknis. Pilihannya dapat mencakup penyedia layanan internet, kontraktor instalasi jaringan, integrator sistem, pusat servis komputer, serta bagian IT di kantor, kampus, sekolah, hotel, dan lembaga lain.",
+          "Nama bidang usaha saja belum cukup untuk memastikan kecocokan. Toko komputer, misalnya, mungkin hanya menjual perangkat atau mungkin juga menyediakan instalasi dan perbaikan. Perusahaan internet dapat memiliki tim instalasi, tetapi akses ke perangkat jaringan aktif mungkin dibatasi. Siswa perlu menanyakan tugas peserta PKL dan tingkat pendampingan sebelum menentukan pilihan.",
+          "Tempat yang baik memberi kesempatan mengamati prosedur kerja dan melakukan tugas pemula dengan aman. Contohnya inventarisasi perangkat, pelabelan kabel, pengujian koneksi pada jaringan latihan, dokumentasi, serta pencatatan tiket bantuan. Penempatan harus disetujui sekolah dan tidak boleh menempatkan siswa pada pekerjaan berisiko tanpa pengawasan.",
+        ],
+      },
+      {
+        heading: "Kegiatan PKL apa yang biasa dipelajari siswa TKJ?",
+        body: [
+          "Kegiatan TKJ dapat dimulai dari pengenalan perangkat dan keselamatan kerja. Siswa mempelajari fungsi komputer, switch, router, access point, kabel, konektor, rack, serta alat ukur atau penguji jaringan yang tersedia. Tahap awal juga dapat meliputi pencatatan inventaris dan pengenalan prosedur pelaporan gangguan.",
+          "Pada tahap praktik, siswa dapat membantu membuat kabel jaringan, menguji kabel, memeriksa koneksi, memasang perangkat sesuai instruksi, atau melakukan konfigurasi dasar di lingkungan simulasi. Kegiatan tersebut perlu dilakukan dengan alat yang tepat dan arahan pembimbing. Jangan mengubah konfigurasi jaringan aktif atau melakukan reset perangkat tanpa izin.",
+          "Siswa juga dapat belajar layanan dukungan teknis, seperti menerima laporan gangguan, mengidentifikasi gejala, mencatat langkah pemeriksaan, dan meneruskan masalah yang berada di luar kewenangan. Dokumentasi yang baik membantu teknisi lain memahami kondisi perangkat dan riwayat penanganan. Catatan harus menghindari kata sandi dan informasi keamanan.",
+        ],
+      },
+      {
+        heading: "Bagaimana memilih perusahaan jaringan dan layanan IT?",
+        body: [
+          "Periksa apakah perusahaan benar-benar menangani pekerjaan jaringan atau dukungan IT. Situs resmi, daftar layanan, dokumentasi proyek yang dipublikasikan, serta penjelasan narahubung dapat menjadi petunjuk awal. Informasi daring tidak menggantikan konfirmasi langsung mengenai penerimaan PKL, kuota, dan tugas siswa.",
+          "Tanyakan jenis perangkat yang biasa ditangani, apakah ada teknisi pembimbing, apakah tersedia praktik di laboratorium atau simulasi, dan bagaimana keselamatan kerja diterapkan. Jika perusahaan menangani instalasi di lapangan, pastikan siswa tidak diminta bekerja di ketinggian, dekat instalasi listrik berbahaya, atau area terbatas tanpa prosedur dan pengawasan yang sesuai.",
+          "Pertimbangkan juga jarak, jadwal, transportasi, serta kebutuhan perangkat pribadi. Tempat yang jauh mungkin tetap layak jika pengalaman belajarnya jelas dan perjalanan dapat dilakukan dengan aman. Sebaliknya, tempat dekat rumah belum tentu sesuai jika tidak ada aktivitas jaringan atau pembimbing teknis.",
+        ],
+      },
+      {
+        heading: "Apa yang harus disiapkan sebelum PKL TKJ?",
+        body: [
+          "Persiapan teknis dapat mencakup pemahaman dasar alamat IP, subnetting sesuai materi sekolah, fungsi perangkat jaringan, jenis kabel, konektor, dan langkah troubleshooting dasar. Siswa tidak perlu mengaku ahli. Lebih baik menjelaskan kemampuan yang sudah dipraktikkan di laboratorium serta kesiapan mengikuti prosedur perusahaan.",
+          "Siapkan CV singkat, surat pengantar sekolah, jadwal PKL, dan portofolio praktik jika diminta. Portofolio dapat berisi diagram jaringan simulasi, foto praktik kabel yang dibuat sendiri, atau laporan troubleshooting laboratorium. Pastikan semua contoh merupakan pekerjaan pribadi atau kelompok yang boleh ditampilkan, bukan dokumentasi internal tempat kerja sebelumnya.",
+          "Bekali diri dengan kebiasaan kerja aman: merapikan kabel, menjaga area kerja, menggunakan alat sesuai fungsi, meminta izin sebelum menyentuh perangkat, dan mencatat perubahan. Tanyakan apakah perusahaan menyediakan alat pelindung atau perangkat kerja. Jangan membawa pulang perangkat, kabel, atau data tanpa izin.",
+        ],
+      },
+      {
+        heading: "Bagaimana menjaga keselamatan dan keamanan saat PKL TKJ?",
+        body: [
+          "Keselamatan fisik harus menjadi prioritas saat menangani perangkat dan instalasi. Siswa perlu mengikuti instruksi teknisi, mematikan perangkat hanya jika diminta, menjaga jarak dari sumber listrik berbahaya, dan tidak melakukan pekerjaan di ketinggian tanpa pelatihan serta pengawasan yang tepat. Jika kondisi kerja terasa tidak aman, hentikan pekerjaan dan laporkan kepada pembimbing.",
+          "Keamanan informasi juga penting. Jangan membagikan kata sandi Wi-Fi, kredensial router, konfigurasi firewall, alamat jaringan internal, atau informasi pelanggan. Foto ruang server dan perangkat harus mendapat izin. Catatan untuk laporan sekolah perlu disamarkan agar tidak membuka detail yang dapat dimanfaatkan pihak luar.",
+          "Jangan melakukan pemindaian, pengujian penetrasi, atau percobaan akses jaringan tanpa otorisasi tertulis dan ruang lingkup yang jelas. Kegiatan belajar jaringan harus dilakukan di laboratorium, simulator, atau lingkungan yang disediakan perusahaan. Tujuan PKL adalah belajar dengan bertanggung jawab, bukan membuktikan kemampuan dengan mengganggu sistem.",
+        ],
+        bodyAfter: [
+          "Untuk panduan utama perbandingan dan cara memilih tempat PKL, baca <a href=\"/blog/tempat-pkl-jurusan-rpl-tkj-malang\">Panduan Memilih Tempat PKL Jurusan RPL dan TKJ di Malang</a>.",
+        ],
+      },
+    ],
+    conclusion: "Tempat PKL TKJ yang baik memberi paparan pada perangkat dan jaringan dengan prosedur kerja aman. Siswa perlu bertanya tentang kegiatan praktik, mentor, keselamatan, dan aturan akses sebelum menyetujui penempatan.",
+    conclusionClosing: "Jadikan dokumentasi, disiplin, dan keamanan informasi sebagai bagian dari keterampilan teknis. Jangan melakukan perubahan pada jaringan produksi tanpa instruksi.",
+    faqs: [
+      {
+        question: "Apakah tempat servis komputer cocok untuk TKJ?",
+        answer: "Bisa, apabila siswa memperoleh pengalaman relevan seperti diagnosis perangkat, instalasi sistem, pemeliharaan, atau dukungan jaringan dengan pembimbing yang memadai.",
+      },
+      {
+        question: "Apakah siswa TKJ boleh mengonfigurasi router perusahaan?",
+        answer: "Hanya jika ada izin, tugas yang jelas, dan pengawasan teknisi. Konfigurasi jaringan produksi tidak boleh diubah atas inisiatif sendiri.",
+      },
+      {
+        question: "Apakah PKL TKJ harus di ISP?",
+        answer: "Tidak. Bagian IT organisasi, integrator jaringan, penyedia layanan teknis, dan tempat lain dapat sesuai selama aktivitasnya relevan dan disetujui sekolah.",
+      },
+    ],
+    ctaBox: {
+      badge: "🚀 Daftar PKL TKJ Malang",
+      title: "Ingin Konsultasi Tempat PKL Jurusan TKJ di Malang?",
+      desc: "Tanyakan ketersediaan posisi dukungan infrastruktur IT, praktik jaringan, dan bimbingan mentor di PixxelPro Digital Malang.",
+      btnLabel: "Hubungi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro,%20saya%20siswa%20SMK%20jurusan%20TKJ%20dan%20ingin%20konsultasi%20tempat%20PKL%20di%20Malang.",
+    },
+  },
+
   // post-49: tempat-pkl-rpl-malang (Cluster 1, 30 November 2026)
   {
     id: "post-49",
