@@ -67,6 +67,511 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
 
+  // post-68: cara-membuat-laporan-pkl-siswa-smk-mahasiswa (Pillar, 4 Desember 2026)
+  {
+    id: "post-68",
+    slug: "cara-membuat-laporan-pkl-siswa-smk-mahasiswa",
+    title: "Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa",
+    metaTitle: "Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa",
+    excerpt: "Pelajari cara membuat laporan PKL yang benar, dari struktur, isi, hingga contoh per jurusan. Dapatkan bimbingan laporan PKL dari PixxelPro Digital di Malang.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "4 Desember 2026",
+    isoDate: "2026-12-04T14:00:00+07:00",
+    readTime: "11 menit baca",
+    featured: true,
+    image: "/images/blog/Cara-Membuat-Laporan-PKL-yang-Benar-untuk-Siswa-SMK-dan-Mahasiswa-1.webp",
+    imageAlt: "Peserta menyusun laporan PKL di PixxelPro Digital",
+    secondImage: {
+      src: "/images/blog/Cara-Membuat-Laporan-PKL-yang-Benar-untuk-Siswa-SMK-dan-Mahasiswa-2.webp",
+      alt: "Persiapan dokumen laporan magang di PixxelPro Digital",
+      caption: "Persiapan dokumen dan penyusunan laporan PKL dari logbook harian bersama mentor di PixxelPro Digital.",
+    },
+    readAlso: {
+      title: "Struktur Laporan PKL yang Benar untuk Siswa SMK, Bab dan Isinya",
+      slug: "struktur-laporan-pkl-siswa-smk",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "cara membuat laporan PKL",
+      "laporan PKL siswa SMK",
+      "logbook PKL",
+      "bimbingan laporan PKL Malang",
+      "PixxelPro Digital",
+    ],
+    intro: "Laporan PKL disusun dari logbook harian yang diolah menjadi bagian pendahuluan, kegiatan, hasil, dan penutup, lalu diperiksa dengan bimbingan mentor agar sesuai format sekolah atau kampus.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Laporan PKL menyusun pengalaman praktik secara runut, dari latar belakang sampai refleksi.",
+          "Logbook harian menjadi bahan utama, sehingga catatan sebaiknya rapi sejak hari pertama.",
+          "Format laporan mengikuti ketentuan sekolah atau kampus, lalu disesuaikan dengan kegiatan di tempat PKL.",
+          "Bimbingan mentor membantu memastikan isi laporan sesuai dengan kegiatan yang benar-benar dilakukan.",
+          "Konsultasi bimbingan laporan dapat dilakukan melalui admin PixxelPro Digital.",
+        ],
+      },
+      {
+        heading: "Apa Itu Laporan PKL?",
+        body: [
+          "Laporan PKL adalah dokumen tertulis yang merangkum kegiatan praktik kerja lapangan, mulai dari tujuan, tempat, kegiatan harian, hasil yang dicapai, dan pelajaran yang diambil. Laporan ini biasanya menjadi salah satu syarat penilaian PKL di sekolah atau kampus.",
+          "Laporan PKL berbeda dengan logbook. Logbook berisi catatan harian yang singkat, sedangkan laporan berisi uraian yang lebih utuh dan tersusun.",
+          "Keduanya saling melengkapi. Logbook membantu siswa mengingat detail kegiatan, sementara laporan menunjukkan kemampuan menjelaskan pengalaman secara sistematis.",
+          "Bagi siswa SMK, laporan PKL juga menjadi bukti bahwa siswa dapat mengaitkan materi jurusan dengan pekerjaan nyata di lapangan.",
+          "Bagi mahasiswa, laporan menjadi bahan refleksi yang dapat dipakai untuk memperkuat portofolio.",
+        ],
+      },
+      {
+        heading: "Apa Saja Bagian Utama Laporan PKL?",
+        body: [
+          "Bagian utama laporan PKL umumnya meliputi pendahuluan, gambaran tempat PKL, kegiatan yang dilakukan, hasil dan pembahasan, serta penutup. Setiap bagian memiliki fungsi yang berbeda.",
+          "Pendahuluan menjelaskan latar belakang dan tujuan PKL. Gambaran tempat PKL memuat nama lembaga, bidang usaha, dan struktur singkat tim.",
+          "Bagian kegiatan menguraikan tugas harian dan mingguan. Hasil dan pembahasan menjelaskan apa yang berhasil dikerjakan serta kendala yang ditemui. Penutup berisi kesimpulan dan saran.",
+          "Format yang tepat dapat berbeda antarsekolah dan kampus. Karena itu, periksa panduan resmi dari guru pembimbing atau dosen pembimbing sebelum mulai menulis. Struktur lebih rinci dibahas di <a href=\"/blog/persiapan-sebelum-pkl-magang-internship\">Panduan Persiapan PKL</a>.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menyusun Laporan dari Logbook?",
+        body: [
+          "Susun laporan dengan mengelompokkan catatan logbook menurut tema, lalu mengubahnya menjadi paragraf yang menjelaskan proses dan hasil.",
+          "Mulai dengan membaca seluruh logbook dan menandai kegiatan yang paling penting. Kelompokkan catatan berdasarkan jenis tugas, misalnya pembuatan konten, pengerjaan website, atau koordinasi tim.",
+          "Setelah itu, tulis setiap kelompok sebagai satu bagian dengan urutan waktu yang jelas.",
+          "Jangan menyalin logbook mentah ke dalam laporan. Ubah setiap catatan menjadi kalimat yang menjelaskan tujuan, langkah, dan hasil. Jika ada catatan kendala, jelaskan bagaimana kendala itu diatasi.",
+        ],
+      },
+      {
+        heading: "Apakah Ada Bimbingan Penyusunan Laporan PKL?",
+        body: [
+          "Ya, PixxelPro Digital menyediakan bimbingan laporan PKL sebagai bagian dari program. Mentor membantu peserta menyusun laporan sesuai kegiatan yang dilakukan selama PKL.",
+          "Bimbingan biasanya dilakukan setelah peserta memiliki logbook yang cukup lengkap.",
+          "Mentor akan memeriksa apakah uraian kegiatan sudah sesuai, lalu memberi masukan agar bahasa laporan lebih jelas.",
+          "Bimbingan ini membantu siswa menghindari laporan yang terlalu umum atau tidak sesuai dengan kegiatan nyata.",
+          "Rincian bimbingan, termasuk jadwal dan format, perlu dikonfirmasi kepada tim melalui admin.",
+        ],
+      },
+      {
+        heading: "Apa Saja Persiapan Sebelum Menulis Laporan?",
+        body: [
+          "Siapkan logbook lengkap, foto atau tangkapan layar kegiatan yang boleh didokumentasikan, format laporan dari sekolah atau kampus, dan jadwal penyelesaian.",
+          "Logbook lengkap adalah dasar laporan yang kuat. Dokumentasi kegiatan membantu menjelaskan hasil kerja, tetapi pastikan setiap dokumentasi diizinkan untuk dicantumkan.",
+          "Format dari sekolah atau kampus menentukan urutan bab dan batas halaman. Jadwal penyelesaian membantu menghindari penulisan yang terburu-buru di akhir periode.",
+          "Untuk siswa RPL, tambahkan tangkapan layar halaman yang dikerjakan. Untuk siswa BDP, sertakan contoh konten atau kalender yang pernah dibuat.",
+        ],
+        bodyAfter: [
+          "Pelajari juga <a href=\"/blog/struktur-laporan-pkl-siswa-smk\">Struktur Laporan PKL yang Benar untuk Siswa SMK</a>, <a href=\"/blog/contoh-laporan-pkl-per-jurusan\">Contoh Laporan PKL per Jurusan</a>, dan <a href=\"/blog/kesalahan-umum-menulis-laporan-pkl\">Kesalahan Umum Saat Menulis Laporan PKL</a>.",
+        ],
+      },
+    ],
+    conclusion: "Laporan PKL yang baik disusun dari logbook yang rapi, diolah menjadi uraian yang runtut, dan dibimbing agar sesuai dengan kegiatan nyata. Mulai menyusun sejak pertengahan PKL agar hasilnya lebih matang.",
+    conclusionClosing: [
+      "<strong>Butuh Bantuan Menyusun Laporan PKL?</strong> Tim PixxelPro Digital membantu Anda menyusun laporan PKL dari logbook harian sampai siap dikumpulkan. Hubungi admin melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+      "<strong>Konsultasi Bimbingan Laporan PKL:</strong> Siswa SMK dan mahasiswa yang ingin mendapat bimbingan laporan PKL dapat menghubungi admin PixxelPro Digital melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bertanya%20tentang%20bimbingan%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB. Lihat juga <a href=\"/program-magang/magang-smk-pkl\">Magang SMK dan PKL</a>.",
+    ],
+    faqs: [
+      {
+        question: "Apa saja bagian laporan PKL?",
+        answer: "Pendahuluan, gambaran tempat PKL, kegiatan, hasil dan pembahasan, serta penutup. Format detail mengikuti ketentuan sekolah atau kampus.",
+      },
+      {
+        question: "Apakah laporan PKL harus dibuat dari logbook?",
+        answer: "Sebaiknya begitu. Logbook membantu menjaga detail kegiatan tetap akurat, lalu diolah menjadi uraian yang runtut.",
+      },
+      {
+        question: "Apakah PixxelPro Digital membantu penyusunan laporan?",
+        answer: "Ya, tersedia bimbingan laporan PKL bagi peserta. Konfirmasi jadwal dan format kepada admin.",
+      },
+      {
+        question: "Kapan waktu terbaik mulai menyusun laporan?",
+        answer: "Mulai menyusun sejak pertengahan PKL agar tidak menumpuk di akhir periode.",
+      },
+    ],
+    ctaBox: {
+      badge: "📝 Bimbingan Laporan PKL",
+      title: "Butuh Bantuan Menyusun Laporan PKL?",
+      desc: "Tim PixxelPro Digital membantu Anda menyusun laporan PKL dari logbook harian sampai siap dikumpulkan. Admin online pukul 08.00–17.00 WIB.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20laporan%20PKL.",
+    },
+  },
+
+  // post-67: struktur-laporan-pkl-siswa-smk (Cluster, 4 Desember 2026)
+  {
+    id: "post-67",
+    slug: "struktur-laporan-pkl-siswa-smk",
+    title: "Struktur Laporan PKL yang Benar untuk Siswa SMK, Bab dan Isinya",
+    metaTitle: "Struktur Laporan PKL yang Benar untuk Siswa SMK",
+    excerpt: "Pelajari struktur laporan PKL yang benar untuk siswa SMK, mulai dari pendahuluan hingga penutup. Dapatkan bimbingan penyusunan laporan dari PixxelPro Digital.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "4 Desember 2026",
+    isoDate: "2026-12-04T12:00:00+07:00",
+    readTime: "10 menit baca",
+    featured: false,
+    image: "/images/blog/Struktur-Laporan-PKL-yang-Benar-untuk-Siswa-SMK-Bab-dan-Isinya-1.webp",
+    imageAlt: "Contoh struktur bab laporan PKL di PixxelPro Digital",
+    secondImage: {
+      src: "/images/blog/Struktur-Laporan-PKL-yang-Benar-untuk-Siswa-SMK-Bab-dan-Isinya-2.webp",
+      alt: "Siswa SMK mengetik laporan PKL di PixxelPro Digital",
+      caption: "Siswa SMK menyusun struktur bab laporan PKL mulai dari pendahuluan hingga penutup bersama mentor.",
+    },
+    readAlso: {
+      title: "Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa",
+      slug: "cara-membuat-laporan-pkl-siswa-smk-mahasiswa",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "struktur laporan PKL",
+      "bab laporan PKL SMK",
+      "pendahuluan laporan PKL",
+      "bimbingan laporan PKL",
+      "PixxelPro Digital",
+    ],
+    intro: "Struktur laporan PKL yang benar terdiri dari pendahuluan, gambaran tempat PKL, uraian kegiatan, hasil dan pembahasan, serta penutup, dengan urutan yang mengikuti jalannya PKL.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Pendahuluan menjelaskan alasan dan tujuan PKL.",
+          "Gambaran tempat PKL memuat profil singkat lembaga tempat praktik.",
+          "Uraian kegiatan berisi tugas yang dikerjakan secara berurutan.",
+          "Hasil dan pembahasan menjelaskan capaian serta kendala.",
+          "Penutup berisi kesimpulan dan saran.",
+        ],
+      },
+      {
+        heading: "Apa Isi Bab Pendahuluan?",
+        body: [
+          "Bab pendahuluan menjelaskan mengapa siswa mengikuti PKL, apa tujuan yang ingin dicapai, dan bagaimana laporan disusun. Bagian ini sebaiknya singkat dan langsung ke inti.",
+          "Tulis latar belakang dengan kalimat yang menghubungkan jurusan dengan pengalaman PKL.",
+          "Misalnya, siswa RPL dapat menjelaskan keinginannya memahami pengembangan website dalam dunia kerja. Tujuan sebaiknya spesifik, misalnya menguasai dasar pembuatan halaman web atau memahami alur kerja tim konten.",
+          "Pendahuluan juga dapat memuat ruang lingkup laporan, yaitu periode PKL dan jenis kegiatan yang dibahas.",
+        ],
+      },
+      {
+        heading: "Apa Isi Gambaran Tempat PKL?",
+        body: [
+          "Gambaran tempat PKL memperkenalkan lembaga tempat praktik, termasuk bidang usaha, alamat singkat, dan struktur kerja yang relevan dengan siswa.",
+          "Bagian ini tidak perlu panjang. Cukup jelaskan apa yang dilakukan lembaga, siapa yang membimbing siswa, dan bagaimana suasana kerja secara umum.",
+          "Jika tempat PKL adalah digital agency, jelaskan layanan yang dikerjakan, seperti pembuatan website, pengelolaan media sosial, atau desain promosi.",
+          "Pastikan informasi yang ditulis sesuai dengan keterangan resmi dari tempat PKL. Hindari menyebut data internal yang belum diizinkan untuk dibagikan.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menulis Bab Uraian Kegiatan?",
+        body: [
+          "Uraian kegiatan menjelaskan tugas yang dikerjakan secara berurutan, dari minggu pertama hingga minggu terakhir. Setiap tugas ditulis dengan tujuan, langkah, dan hasil.",
+          "Kelompokkan tugas berdasarkan jenisnya. Siswa RPL dapat membagi kegiatan menjadi perancangan halaman, pengembangan fitur, dan pengujian.",
+          "Siswa BDP dapat membagi kegiatan menjadi riset sederhana, pembuatan konten, dan evaluasi unggahan. Setiap kelompok dibuka dengan satu kalimat ringkasan, lalu dijelaskan dengan paragraf pendek.",
+          "Panduan kegiatan per jurusan tersedia di <a href=\"/blog/kegiatan-anak-rpl-saat-pkl\">Kegiatan Anak RPL Saat PKL</a> dan <a href=\"/blog/tempat-pkl-bisnis-digital-malang\">Tempat PKL Jurusan Bisnis Digital di Malang</a>.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menulis Hasil dan Pembahasan?",
+        body: [
+          "Bagian hasil menjelaskan apa yang berhasil dikerjakan, sedangkan pembahasan menjelaskan mengapa hasil itu terjadi dan apa yang dipelajari.",
+          "Hasil sebaiknya disampaikan dengan bukti yang jelas, seperti halaman yang selesai dibuat, konten yang diunggah, atau laporan revisi.",
+          "Jika ada angka, sebutkan periode dan sumbernya. Pembahasan dapat berisi kendala yang ditemui, cara mengatasinya, dan hal yang akan diperbaiki jika PKL dilanjutkan.",
+          "Hindari menulis hasil yang tidak dapat dibuktikan. Laporan yang jujur lebih dihargai daripada laporan yang terlalu menjanjikan.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menulis Penutup?",
+        body: [
+          "Penutup berisi kesimpulan singkat tentang pengalaman PKL dan saran untuk tempat PKL atau sekolah.",
+          "Kesimpulan menjawab tujuan yang ditulis di pendahuluan. Saran sebaiknya konstruktif, misalnya tentang durasi tugas, kebutuhan alat, atau materi pendukung di sekolah. Penutup yang singkat dan terarah membuat laporan terasa selesai.",
+        ],
+        bodyAfter: [
+          "Lihat panduan lengkap penyusunan laporan di <a href=\"/blog/cara-membuat-laporan-pkl-siswa-smk-mahasiswa\">Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa</a>.",
+        ],
+      },
+    ],
+    conclusion: "Susun laporan PKL dengan urutan pendahuluan, gambaran tempat, kegiatan, hasil, dan penutup. Tulis setiap bab berdasarkan catatan logbook yang jujur dan lengkap.",
+    conclusionClosing: [
+      "<strong>Ingin Tahu Struktur yang Sesuai untuk Sekolah Anda?</strong> Kirimkan format dari guru pembimbing, lalu konsultasikan susunan bab bersama tim PixxelPro Digital. Hubungi admin melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20siswa%20SMK%20ingin%20konsultasi%20struktur%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+      "<strong>Konsultasi Bimbingan Struktur Laporan:</strong> Siswa SMK yang ingin dibimbing menyusun struktur laporan dapat menghubungi admin PixxelPro Digital melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20siswa%20SMK%20ingin%20bimbingan%20struktur%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+    ],
+    faqs: [
+      {
+        question: "Apa saja bab dalam laporan PKL?",
+        answer: "Pendahuluan, gambaran tempat PKL, uraian kegiatan, hasil dan pembahasan, serta penutup. Nama bab dapat menyesuaikan format sekolah.",
+      },
+      {
+        question: "Apakah struktur ini berlaku untuk semua jurusan?",
+        answer: "Strukturnya sama, tetapi isi uraian kegiatan disesuaikan dengan jurusan seperti RPL, TKJ, DKV, atau BDP.",
+      },
+      {
+        question: "Apakah bab kegiatan harus sangat detail?",
+        answer: "Cukup jelaskan tugas utama dan proses penting. Detail harian dapat dimasukkan sebagai lampiran jika diminta.",
+      },
+      {
+        question: "Bagaimana jika format sekolah berbeda?",
+        answer: "Ikuti format sekolah sebagai acuan utama, lalu gunakan struktur ini sebagai panduan isi.",
+      },
+    ],
+    ctaBox: {
+      badge: "📑 Konsultasi Struktur Laporan",
+      title: "Ingin Tahu Struktur yang Sesuai untuk Sekolah Anda?",
+      desc: "Kirimkan format dari guru pembimbing, lalu konsultasikan susunan bab bersama tim PixxelPro Digital pada pukul 08.00–17.00 WIB.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20siswa%20SMK%20ingin%20konsultasi%20struktur%20laporan%20PKL.",
+    },
+  },
+
+  // post-66: contoh-laporan-pkl-per-jurusan (Cluster, 4 Desember 2026)
+  {
+    id: "post-66",
+    slug: "contoh-laporan-pkl-per-jurusan",
+    title: "Contoh Laporan PKL per Jurusan RPL, TKJ, DKV, dan BDP",
+    metaTitle: "Contoh Laporan PKL per Jurusan RPL, TKJ, DKV, dan BDP",
+    excerpt: "Lihat contoh laporan PKL per jurusan RPL, TKJ, DKV, dan BDP di Malang. Pelajari cara menulis kegiatan sesuai bidang, lalu konsultasi bimbingan ke PixxelPro Digital.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "4 Desember 2026",
+    isoDate: "2026-12-04T10:00:00+07:00",
+    readTime: "10 menit baca",
+    featured: false,
+    image: "/images/blog/Contoh-Laporan-PKL-per-Jurusan-RPL-TKJ-DKV-dan-BDP-1.webp",
+    imageAlt: "Siswa RPL menyusun laporan PKL di PixxelPro Digital",
+    secondImage: {
+      src: "/images/blog/Contoh-Laporan-PKL-per-Jurusan-RPL-TKJ-DKV-dan-BDP-2.webp",
+      alt: "Siswa DKV menyusun laporan PKL di PixxelPro Digital",
+      caption: "Siswa jurusan RPL, TKJ, DKV, dan BDP mendokumentasikan kegiatan praktik untuk laporan PKL di PixxelPro Digital.",
+    },
+    readAlso: {
+      title: "Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa",
+      slug: "cara-membuat-laporan-pkl-siswa-smk-mahasiswa",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "contoh laporan PKL per jurusan",
+      "laporan PKL RPL TKJ DKV BDP",
+      "uraian kegiatan PKL",
+      "logbook PKL SMK",
+      "PixxelPro Digital",
+    ],
+    intro: "Contoh laporan PKL per jurusan menunjukkan bagaimana uraian kegiatan disesuaikan dengan bidang, sehingga siswa dapat melihat pola penulisan tanpa menyalin isi laporan orang lain.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Uraian kegiatan RPL berfokus pada halaman, fitur, dan pengujian.",
+          "Uraian kegiatan TKJ berfokus pada jaringan, perangkat, dan konfigurasi sederhana.",
+          "Uraian kegiatan DKV berfokus pada desain visual, revisi, dan konsistensi identitas.",
+          "Uraian kegiatan BDP berfokus pada konten, kampanye, dan evaluasi sederhana.",
+          "Contoh hanya menjadi pola. Isi laporan harus berasal dari kegiatan Anda sendiri.",
+        ],
+      },
+      {
+        heading: "Seperti Apa Contoh Uraian Kegiatan untuk RPL?",
+        body: [
+          "Uraian kegiatan RPL biasanya menjelaskan proses pembuatan halaman atau fitur, dari perancangan hingga pengujian. Setiap tahap ditulis dengan tujuan dan hasilnya.",
+          "Contoh pola penulisan: pada minggu pertama, siswa menyusun struktur halaman sesuai kebutuhan tim.",
+          "Pada minggu kedua, siswa membuat tampilan dasar menggunakan HTML dan CSS. Pada minggu berikutnya, siswa menguji tampilan di layar ponsel dan memperbaiki bagian yang tidak rapi.",
+          "Pola ini menunjukkan urutan kerja yang jelas tanpa perlu menyalin kalimat siapa pun.",
+          "Siswa RPL juga dapat menyebut alat yang digunakan dan kendala yang ditemui, seperti tampilan yang tidak sesuai di layar kecil.",
+        ],
+      },
+      {
+        heading: "Seperti Apa Contoh untuk TKJ dan DKV?",
+        body: [
+          "Uraian kegiatan TKJ menekankan perangkat dan jaringan, sedangkan DKV menekankan proses desain dan revisi visual.",
+          "Untuk TKJ, pola penulisan dapat berupa tahap pemeriksaan perangkat, pengaturan jaringan sederhana, dan pengujian koneksi.",
+          "Untuk DKV, pola penulisan dapat berupa tahap brief, pembuatan sketsa, pengerjaan desain, dan revisi berdasarkan masukan. Setiap tahap ditutup dengan hasil yang dapat dijelaskan.",
+          "Panduan kegiatan DKV tersedia di <a href=\"/blog/aktivitas-kompetensi-pkl-dkv-malang\">Kompetensi dan Aktivitas Desain PKL DKV di Malang</a>, dan panduan tempat PKL TKJ di <a href=\"/blog/tempat-pkl-jurusan-tkj-malang\">Tempat PKL Jurusan TKJ Malang</a>.",
+        ],
+      },
+      {
+        heading: "Seperti Apa Contoh untuk BDP?",
+        body: [
+          "Uraian kegiatan BDP menekankan perencanaan konten, pembuatan karya promosi, dan evaluasi hasil sederhana.",
+          "Pola penulisannya dapat dimulai dari pengenalan produk, penyusunan pesan utama, pembuatan kalender konten, lalu evaluasi.",
+          "Siswa BDP menulis bagaimana setiap konten dibuat dan apa yang dipelajari dari revisinya. Bagian evaluasi dapat berisi perbandingan sederhana antara rencana dan hasil yang terlihat.",
+          "Siswa BDP yang ingin mendapat gambaran lebih luas dapat membaca <a href=\"/blog/tempat-pkl-bisnis-digital-malang\">Tempat PKL Jurusan Bisnis Digital di Malang</a>.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menulis Uraian Sendiri Tanpa Menyalin?",
+        body: [
+          "Gunakan contoh sebagai pola, lalu ganti isinya dengan kegiatan yang benar-benar Anda kerjakan.",
+          "Mulailah dari logbook pribadi. Tulis tugas, langkah, dan hasil dengan kata-kata sendiri.",
+          "Jika ada bagian yang mirip dengan contoh, pastikan isinya tetap sesuai dengan pengalaman Anda. Plagiarisme dapat membuat laporan ditolak dan merugikan siswa, sehingga penulisan asli sangat dianjurkan.",
+        ],
+        bodyAfter: [
+          "Lihat panduan utama di <a href=\"/blog/cara-membuat-laporan-pkl-siswa-smk-mahasiswa\">Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa</a>.",
+        ],
+      },
+    ],
+    conclusion: "Contoh laporan per jurusan membantu melihat pola penulisan, tetapi isi laporan harus berasal dari kegiatan Anda sendiri. Sesuaikan uraian dengan bidang jurusan dan tulis dengan kata-kata sendiri.",
+    conclusionClosing: [
+      "<strong>Mau Uraian Kegiatan yang Sesuai Jurusan Anda?</strong> Ceritakan jurusan dan kegiatan PKL Anda, lalu dapatkan arahan untuk menulis uraian sendiri. Hubungi admin melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20uraian%20kegiatan%20laporan%20PKL%20sesuai%20jurusan.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+      "<strong>Konsultasi Bimbingan Laporan PKL per Jurusan:</strong> Siswa RPL, TKJ, DKV, dan BDP yang ingin bimbingan penyusunan uraian kegiatan dapat menghubungi <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20siswa%20SMK%20ingin%20bimbingan%20laporan%20PKL%20per%20jurusan.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi PixxelPro Digital</a> pada jam admin online pukul 08.00 sampai 17.00 WIB. Lihat <a href=\"/program-magang/magang-smk-pkl\">Magang SMK dan PKL</a> untuk jurusan yang tersedia.",
+    ],
+    faqs: [
+      {
+        question: "Apakah contoh laporan boleh disalin?",
+        answer: "Tidak. Contoh hanya dipakai sebagai pola susunan. Isi laporan harus berasal dari kegiatan Anda sendiri.",
+      },
+      {
+        question: "Apa perbedaan uraian kegiatan RPL dan DKV?",
+        answer: "RPL menekankan pembuatan dan pengujian sistem atau halaman, sedangkan DKV menekankan proses desain dan revisi visual.",
+      },
+      {
+        question: "Apakah siswa BDP perlu menulis angka hasil?",
+        answer: "Tidak wajib. Jika ada data, sebutkan sumber dan periodenya. Jika belum ada, jelaskan evaluasi secara kualitatif.",
+      },
+      {
+        question: "Di mana bisa bertanya tentang bimbingan contoh laporan?",
+        answer: "Hubungi admin PixxelPro Digital melalui WhatsApp resmi pada jam admin online.",
+      },
+    ],
+    ctaBox: {
+      badge: "📚 Laporan PKL per Jurusan",
+      title: "Mau Uraian Kegiatan yang Sesuai Jurusan Anda?",
+      desc: "Ceritakan jurusan (RPL, TKJ, DKV, atau BDP) dan kegiatan PKL Anda untuk mendapat arahan penulisan laporan di jam admin 08.00–17.00 WIB.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20uraian%20kegiatan%20laporan%20PKL%20sesuai%20jurusan.",
+    },
+  },
+
+  // post-65: kesalahan-umum-menulis-laporan-pkl (Cluster, 4 Desember 2026)
+  {
+    id: "post-65",
+    slug: "kesalahan-umum-menulis-laporan-pkl",
+    title: "Kesalahan Umum Saat Menulis Laporan PKL dan Cara Memperbaikinya",
+    metaTitle: "Kesalahan Umum Saat Menulis Laporan PKL",
+    excerpt: "Hindari kesalahan umum saat menulis laporan PKL, dari uraian yang terlalu umum hingga logbook yang tidak lengkap. Pelajari cara memperbaikinya bersama PixxelPro Digital.",
+    category: "Panduan Magang",
+    categorySlug: "panduan-magang",
+    date: "4 Desember 2026",
+    isoDate: "2026-12-04T08:00:00+07:00",
+    readTime: "10 menit baca",
+    featured: false,
+    image: "/images/blog/Kesalahan-Umum-Saat-Menulis-Laporan-PKL-dan-Cara-Memperbaikinya-1.webp",
+    imageAlt: "Siswa SMK memperbaiki laporan PKL di PixxelPro Digital",
+    secondImage: {
+      src: "/images/blog/Kesalahan-Umum-Saat-Menulis-Laporan-PKL-dan-Cara-Memperbaikinya-2.webp",
+      alt: "Mentor mengoreksi laporan PKL di PixxelPro Digital",
+      caption: "Mentor memeriksa draf laporan PKL siswa untuk menghindari revisi berulang di PixxelPro Digital.",
+    },
+    readAlso: {
+      title: "Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa",
+      slug: "cara-membuat-laporan-pkl-siswa-smk-mahasiswa",
+    },
+    author: {
+      name: "Tim Edukasi PixxelPro Digital",
+      role: "Pusat Pengembangan Magang & Edukasi",
+    },
+    tags: [
+      "kesalahan menulis laporan PKL",
+      "revisi laporan PKL",
+      "bimbingan laporan PKL",
+      "logbook PKL",
+      "PixxelPro Digital",
+    ],
+    intro: "Kesalahan umum saat menulis laporan PKL meliputi uraian yang terlalu umum, logbook yang tidak lengkap, dan format yang tidak sesuai, dan semuanya dapat diperbaiki sebelum laporan dikumpulkan.",
+    sections: [
+      {
+        heading: "Ringkasan Inti",
+        body: [
+        ],
+        list: [
+          "Uraian yang terlalu umum membuat pembaca tidak memahami kegiatan yang sebenarnya.",
+          "Logbook yang tidak lengkap menyulitkan penyusunan laporan.",
+          "Format yang tidak sesuai dapat membuat laporan dikembalikan untuk revisi.",
+          "Plagiarisme merugikan siswa dan harus dihindari.",
+          "Bimbingan sejak awal membantu mencegah revisi berulang.",
+        ],
+      },
+      {
+        heading: "Mengapa Uraian Kegiatan Sering Terlalu Umum?",
+        body: [
+          "Uraian yang terlalu umum biasanya hanya menyebut \"membantu tim\" atau \"mengerjakan tugas\" tanpa menjelaskan apa tugasnya dan bagaimana prosesnya.",
+          "Perbaikinya adalah menyebut tugas spesifik. Ganti kalimat \"membantu tim\" menjadi penjelasan tentang bagian apa yang dibantu, alat yang dipakai, dan hasil yang dihasilkan. Dengan begitu, pembaca dapat membayangkan kegiatan yang dilakukan.",
+        ],
+      },
+      {
+        heading: "Apa Akibat Logbook yang Tidak Lengkap?",
+        body: [
+          "Logbook yang tidak lengkap membuat penulisan laporan bergantung pada ingatan, sehingga detail sering terlewat atau keliru.",
+          "Biasakan mencatat setiap hari, meskipun singkat. Catat tugas, langkah, dan kendala. Jika ada hari yang terlewat, tambahkan catatan saat ingatan masih segar, bukan menunggu akhir periode.",
+          "Panduan kebiasaan logbook dapat dibaca di <a href=\"/blog/kegiatan-anak-rpl-saat-pkl\">Kegiatan Anak RPL Saat PKL</a>.",
+        ],
+      },
+      {
+        heading: "Bagaimana Menghindari Format yang Tidak Sesuai?",
+        body: [
+          "Format yang tidak sesuai biasanya terjadi karena siswa tidak memeriksa panduan dari sekolah atau kampus sejak awal.",
+          "Sebelum menulis, minta format resmi dari guru pembimbing atau dosen pembimbing.",
+          "Periksa urutan bab, ukuran huruf, jarak baris, dan batas halaman. Jika ada template, gunakan template tersebut sejak awal agar tidak perlu memindahkan isi berulang kali.",
+        ],
+      },
+      {
+        heading: "Mengapa Plagiarisme Harus Dihindari?",
+        body: [
+          "Menyalin laporan orang lain atau contoh di internet dapat membuat laporan dinilai tidak asli dan merugikan siswa.",
+          "Gunakan contoh hanya sebagai pola susunan. Tulis isi dengan kalimat sendiri dan sesuaikan dengan kegiatan yang benar-benar dikerjakan.",
+          "Jika mengutip informasi dari sumber lain, cantumkan sumbernya sesuai ketentuan sekolah atau kampus.",
+        ],
+      },
+      {
+        heading: "Kapan Bimbingan Sebaiknya Dilakukan?",
+        body: [
+          "Bimbingan sebaiknya dilakukan sejak draf pertama, bukan setelah laporan selesai sepenuhnya. Masukan awal membantu mencegah revisi berulang.",
+          "PixxelPro Digital menyediakan bimbingan laporan PKL bagi peserta. Mentor dapat memeriksa draf dan memberi arahan tentang bagian yang perlu diperjelas. Rincian jadwal dapat ditanyakan kepada admin pada jam admin online.",
+        ],
+        bodyAfter: [
+          "Baca panduan lengkapnya di <a href=\"/blog/cara-membuat-laporan-pkl-siswa-smk-mahasiswa\">Cara Membuat Laporan PKL yang Benar untuk Siswa SMK dan Mahasiswa</a>.",
+        ],
+      },
+    ],
+    conclusion: "Hindari uraian umum, lengkapi logbook setiap hari, ikuti format resmi, dan tulis dengan kata-kata sendiri. Bimbingan sejak draf pertama membantu laporan lebih cepat selesai.",
+    conclusionClosing: [
+      "<strong>Laporan Anda Sudah Direvisi Berkali-kali?</strong> Bawa draf yang sudah ada, lalu minta masukan tim PixxelPro Digital sebelum dikumpulkan. Hubungi admin melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20revisi%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+      "<strong>Konsultasi Bimbingan Revisi Laporan PKL:</strong> Siswa atau mahasiswa yang laporannya perlu direvisi dapat menghubungi admin PixxelPro Digital melalui <a href=\"https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20revisi%20laporan%20PKL.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp resmi</a> pada jam admin online pukul 08.00 sampai 17.00 WIB.",
+    ],
+    faqs: [
+      {
+        question: "Apa kesalahan paling umum saat menulis laporan PKL?",
+        answer: "Uraian kegiatan yang terlalu umum dan logbook yang tidak lengkap adalah dua kesalahan yang paling sering terjadi.",
+      },
+      {
+        question: "Mengapa laporan PKL bisa dikembalikan untuk revisi?",
+        answer: "Penyebab umumnya adalah format tidak sesuai, uraian tidak spesifik, atau bagian yang tidak menjawab tujuan PKL.",
+      },
+      {
+        question: "Bagaimana cara memeriksa laporan sebelum dikumpulkan?",
+        answer: "Baca ulang setiap bab, cocokkan dengan logbook, dan pastikan format sesuai panduan sekolah atau kampus.",
+      },
+      {
+        question: "Apakah bimbingan dari PixxelPro Digital tersedia?",
+        answer: "Ya, tersedia bimbingan laporan PKL bagi peserta. Konfirmasi detailnya kepada admin.",
+      },
+    ],
+    ctaBox: {
+      badge: "🛠️ Bimbingan Revisi Laporan",
+      title: "Laporan Anda Sudah Direvisi Berkali-kali?",
+      desc: "Bawa draf yang sudah ada dan minta masukan tim PixxelPro Digital sebelum dikumpulkan. Admin online pukul 08.00–17.00 WIB.",
+      btnLabel: "Konsultasi via WhatsApp",
+      btnHref: "https://wa.me/62895639068080?text=Halo%20PixxelPro%2C%20saya%20ingin%20bimbingan%20revisi%20laporan%20PKL.",
+    },
+  },
+
+
   // post-61: lowongan-internship-mahasiswa-smk (Cluster, 3 Desember 2026)
   {
     id: "post-61",
